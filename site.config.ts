@@ -1,0 +1,44 @@
+/**
+ * ─────────────────────────────────────────────────────────────
+ *  SITE CONFIG — the ONE file to edit to rename / rebrand.
+ * ─────────────────────────────────────────────────────────────
+ */
+export const siteConfig = {
+  /** Brand name shown in the header, titles, share text, privacy page. */
+  name: "Daily Deal",
+  /** Short line under the logo on the home page. */
+  tagline: "Three quick games. One new deal every day.",
+  /** Emoji used as the logo mark and favicon-ish touches. */
+  logoEmoji: "🎲",
+  /** Public URL (no trailing slash). Used in share text, sitemap, metadata. */
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://daily-deal.vercel.app",
+  /** Contact email shown on the privacy page. */
+  contactEmail: "hello@example.com",
+
+  /** Puzzle #1 is this date (YYYY-MM-DD, in `timeZone`). */
+  launchDate: "2026-12-01",
+  /** New puzzles roll over at midnight in this IANA time zone. */
+  timeZone: "America/Los_Angeles",
+
+  /**
+   * localStorage key prefix. Do NOT change this when renaming the brand,
+   * or every player's stats/streaks will reset.
+   */
+  storagePrefix: "dailydeal",
+
+  /**
+   * Google AdSense. Leave clientId empty to show placeholder boxes.
+   * Once approved: set clientId ("ca-pub-XXXXXXXXXXXXXXXX") and the slot ids
+   * for each ad unit you create in AdSense, and update public/ads.txt.
+   */
+  adsense: {
+    clientId: process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID ?? "",
+    slots: {
+      top: "",
+      home: "",
+      result: "",
+    } as Record<string, string>,
+  },
+} as const;
+
+export type SiteConfig = typeof siteConfig;

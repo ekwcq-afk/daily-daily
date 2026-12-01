@@ -1,0 +1,422 @@
+[
+  {
+    "id": "q001",
+    "text": "Remembering that I'll be dead soon is the most important tool I've ever encountered to help me make the big choices in life.",
+    "isReal": true,
+    "attribution": "Steve Jobs, Apple (2005 Stanford commencement)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Steve_Jobs"
+  },
+  {
+    "id": "q002",
+    "text": "Every spreadsheet is a confession. Read enough of them and you'll know exactly what a company is afraid of.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q003",
+    "text": "If your roadmap doesn't scare your board a little, it isn't a roadmap. It's a weather report.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q004",
+    "text": "You can't connect the dots looking forward; you can only connect them looking backwards.",
+    "isReal": true,
+    "attribution": "Steve Jobs, Apple (2005 Stanford commencement)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Steve_Jobs"
+  },
+  {
+    "id": "q005",
+    "text": "My grandfather sold fence posts. He taught me that the customer never remembers the price, only whether the gate still swings.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q006",
+    "text": "Real artists ship.",
+    "isReal": true,
+    "attribution": "Steve Jobs, Apple (to the Macintosh team, 1983)",
+    "sourceUrl": "https://www.folklore.org/Real_Artists_Ship.html"
+  },
+  {
+    "id": "q007",
+    "text": "Design is not just what it looks like and feels like. Design is how it works.",
+    "isReal": true,
+    "attribution": "Steve Jobs, Apple (New York Times Magazine, 2003)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Steve_Jobs"
+  },
+  {
+    "id": "q008",
+    "text": "We don't hire for culture fit. We hire for culture add, then we get out of the way and let it compound.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q009",
+    "text": "We are stubborn on vision. We are flexible on details.",
+    "isReal": true,
+    "attribution": "Jeff Bezos, Amazon (2011 shareholder meeting)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Jeff_Bezos"
+  },
+  {
+    "id": "q010",
+    "text": "The best meeting is the one you cancel because the answer was already in the doc.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q011",
+    "text": "Speed is a feature. Probably the only one customers will thank you for without being asked.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q012",
+    "text": "Day 2 is stasis. Followed by irrelevance. Followed by excruciating, painful decline. Followed by death. And that is why it is always Day 1.",
+    "isReal": true,
+    "attribution": "Jeff Bezos, Amazon (2016 shareholder letter)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Jeff_Bezos"
+  },
+  {
+    "id": "q013",
+    "text": "I knew that if I failed I wouldn't regret that, but I knew the one thing I might regret is not trying.",
+    "isReal": true,
+    "attribution": "Jeff Bezos, Amazon (Academy of Achievement interview, 2001)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Jeff_Bezos"
+  },
+  {
+    "id": "q014",
+    "text": "Most companies die of indigestion, not starvation. Say no to good ideas so you have room for great ones.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q015",
+    "text": "Be fearful when others are greedy and greedy when others are fearful.",
+    "isReal": true,
+    "attribution": "Warren Buffett, Berkshire Hathaway (1986 shareholder letter)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Warren_Buffett"
+  },
+  {
+    "id": "q016",
+    "text": "I've never met a problem that got smaller by being discussed in a bigger room.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q017",
+    "text": "Price is what you pay; value is what you get.",
+    "isReal": true,
+    "attribution": "Warren Buffett, Berkshire Hathaway (2008 shareholder letter)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Warren_Buffett"
+  },
+  {
+    "id": "q018",
+    "text": "Margins are a lagging indicator of courage.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q019",
+    "text": "Don't fall in love with your product. Fall in love with the people who are annoyed by it.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q020",
+    "text": "Only when the tide goes out do you discover who's been swimming naked.",
+    "isReal": true,
+    "attribution": "Warren Buffett, Berkshire Hathaway (2001 shareholder letter)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Warren_Buffett"
+  },
+  {
+    "id": "q021",
+    "text": "The future isn't evenly distributed, but it is aggressively priced. Buy early.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q022",
+    "text": "Your most unhappy customers are your greatest source of learning.",
+    "isReal": true,
+    "attribution": "Bill Gates, Microsoft (Business @ the Speed of Thought, 1999)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Bill_Gates"
+  },
+  {
+    "id": "q023",
+    "text": "Success is a lousy teacher. It seduces smart people into thinking they can't lose.",
+    "isReal": true,
+    "attribution": "Bill Gates, Microsoft (The Road Ahead, 1995)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Bill_Gates"
+  },
+  {
+    "id": "q024",
+    "text": "If you can explain your strategy in one breath, your competitors can too. Hold your breath longer.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q025",
+    "text": "A startup is just a group of people agreeing to be wrong in the same direction for long enough to be right.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q026",
+    "text": "The biggest risk is not taking any risk. In a world that's changing really quickly, the only strategy that is guaranteed to fail is not taking risks.",
+    "isReal": true,
+    "attribution": "Mark Zuckerberg, Facebook (Y Combinator Startup School, 2011)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Mark_Zuckerberg"
+  },
+  {
+    "id": "q027",
+    "text": "You don't build trust in quarters. You build it in decades and lose it in afternoons.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q028",
+    "text": "Move fast and break things.",
+    "isReal": true,
+    "attribution": "Mark Zuckerberg, Facebook (company motto)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Mark_Zuckerberg"
+  },
+  {
+    "id": "q029",
+    "text": "Failure is an option here. If things are not failing, you are not innovating enough.",
+    "isReal": true,
+    "attribution": "Elon Musk, SpaceX (Fast Company interview, 2005)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Elon_Musk"
+  },
+  {
+    "id": "q030",
+    "text": "We leverage first-principles alignment to unlock asymmetric value across the whole customer journey.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q031",
+    "text": "Our industry does not respect tradition — it only respects innovation.",
+    "isReal": true,
+    "attribution": "Satya Nadella, Microsoft (first email to employees as CEO, 2014)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Satya_Nadella"
+  },
+  {
+    "id": "q032",
+    "text": "Hire people who are better than you at something you think you're good at. It's humbling and it's cheap.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q033",
+    "text": "Every 'no' from an investor is just a 'not yet' from someone who will be expensive later.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q034",
+    "text": "I wish upon you ample doses of pain and suffering.",
+    "isReal": true,
+    "attribution": "Jensen Huang, Nvidia (Stanford GSB talk, 2024)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Jensen_Huang"
+  },
+  {
+    "id": "q035",
+    "text": "Do not tolerate brilliant jerks. The cost to teamwork is too high.",
+    "isReal": true,
+    "attribution": "Reed Hastings, Netflix (Netflix culture deck, 2009)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Reed_Hastings"
+  },
+  {
+    "id": "q036",
+    "text": "I measure culture by what people do on a Friday at 4:59 when nobody is watching.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q037",
+    "text": "Adequate performance gets a generous severance package.",
+    "isReal": true,
+    "attribution": "Reed Hastings, Netflix (Netflix culture deck, 2009)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Reed_Hastings"
+  },
+  {
+    "id": "q038",
+    "text": "The factory floor will tell you the truth long before the quarterly report does.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q039",
+    "text": "The cowards never started and the weak died along the way. That leaves us.",
+    "isReal": true,
+    "attribution": "Phil Knight, Nike (Shoe Dog, 2016)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Phil_Knight"
+  },
+  {
+    "id": "q040",
+    "text": "Being early feels exactly like being wrong, right up until the day it doesn't.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q041",
+    "text": "Consensus is where good ideas go to retire.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q042",
+    "text": "We are not in the coffee business serving people, we are in the people business serving coffee.",
+    "isReal": true,
+    "attribution": "Howard Schultz, Starbucks (widely quoted)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Howard_Schultz"
+  },
+  {
+    "id": "q043",
+    "text": "Today is cruel. Tomorrow is crueler. And the day after tomorrow is beautiful.",
+    "isReal": true,
+    "attribution": "Jack Ma, Alibaba (widely quoted speeches)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Jack_Ma"
+  },
+  {
+    "id": "q044",
+    "text": "Your competitors are not the companies in your industry. They're the habits your customers already have.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q045",
+    "text": "There is only one boss. The customer. And he can fire everybody in the company from the chairman on down, simply by spending his money somewhere else.",
+    "isReal": true,
+    "attribution": "Sam Walton, Walmart",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Sam_Walton"
+  },
+  {
+    "id": "q046",
+    "text": "I don't believe in work-life balance. I believe in work-life honesty: know what you're trading and trade it on purpose.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q047",
+    "text": "If a product needs a manual, the manual is the product, and we built the wrong one.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q048",
+    "text": "Have a healthy disregard for the impossible.",
+    "isReal": true,
+    "attribution": "Larry Page, Google (2009 University of Michigan commencement)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Larry_Page"
+  },
+  {
+    "id": "q049",
+    "text": "Ship it on Tuesday, apologize on Wednesday, fix it by Thursday. That's a week most companies never have.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q050",
+    "text": "It is often easier to make progress on mega-ambitious dreams.",
+    "isReal": true,
+    "attribution": "Larry Page, Google (2009 University of Michigan commencement)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Larry_Page"
+  },
+  {
+    "id": "q051",
+    "text": "Success breeds complacency. Complacency breeds failure. Only the paranoid survive.",
+    "isReal": true,
+    "attribution": "Andy Grove, Intel (Only the Paranoid Survive, 1996)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Andrew_Grove"
+  },
+  {
+    "id": "q052",
+    "text": "Capital is a commodity. Conviction is not.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q053",
+    "text": "Train people well enough so they can leave, treat them well enough so they don't want to.",
+    "isReal": true,
+    "attribution": "Richard Branson, Virgin Group (Twitter, 2014)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Richard_Branson"
+  },
+  {
+    "id": "q054",
+    "text": "My mother ran a bakery. She said if you're proud of the bread, put it in the window. I've been putting things in windows ever since.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q055",
+    "text": "The org chart is a map of yesterday's problems.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q056",
+    "text": "Don't be intimidated by what you don't know. That can be your greatest strength and ensure that you do things differently from everyone else.",
+    "isReal": true,
+    "attribution": "Sara Blakely, Spanx (widely quoted interviews)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Sara_Blakely"
+  },
+  {
+    "id": "q057",
+    "text": "Scale doesn't fix a broken unit economics model. It just makes the funeral bigger.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q058",
+    "text": "Just because you are CEO, don't think you have landed. You must continually increase your learning, the way you think, and the way you approach the organization.",
+    "isReal": true,
+    "attribution": "Indra Nooyi, PepsiCo (widely quoted)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Indra_Nooyi"
+  },
+  {
+    "id": "q059",
+    "text": "The business of business is improving the state of the world.",
+    "isReal": true,
+    "attribution": "Marc Benioff, Salesforce (World Economic Forum, Davos)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Marc_Benioff"
+  },
+  {
+    "id": "q060",
+    "text": "The day you stop being embarrassed by your old work is the day you stopped learning.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  }
+]

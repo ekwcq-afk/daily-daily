@@ -1,0 +1,195 @@
+"use client";
+import Link from "next/link";
+import { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { siteConfig } from "@config";
+import { games, getGame } from "@/games/registry";
+import { GameContext } from "@/games/context";
+import type { GameContextValue, PuzzleResponse } from "@/games/types";
+import { getDay, getDayFor, recordResult, saveDay, type DayRecord } from "@/lib/stats";
+import { readJSON, writeJSON } from "@/lib/storage";
+import { useDayIndex } from "@/lib/hooks";
+import { Header } from "./Header";
+import { AdSlot } from "./AdSlot";
+import { StatsModal } from "./StatsModal";
+import { HowToPlayModal } from "./HowToPlayModal";
+import { ShareButton } from "./ShareButton";
+import { Countdown } from "./Countdown";
+import { useAuth } from "./AuthProvider";
+
+async function fetchPuzzle(slug: string, date: string | undefined, guesses: unknown[]): Promise<PuzzleResponse> {
+  const res = await fetch(`/api/puzzle/${slug}`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ date, guesses }),
+  });
+  const json = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(json.error ?? "Something went wrong");
+  return json as PuzzleResponse;
+}
+
+export function GameShell({ slug }: { slug: string }) {
+  const game = getGame(slug)!;
+  const Comp = useMemo(() => lazy(game.load), [game]);
+  const dayIndex = useDayIndex(); // changes at midnight PT → reload
+  const { enabled, user } = useAuth();
+
+  const [data, setData] = useState<PuzzleResponse | null>(null);
+  const [guesses, setGuesses] = useState<unknown[]>([]);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [helpOpen, setHelpOpen] = useState(false);
+  const [statsOpen, setStatsOpen] = useState(false);
+  const statsTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
+
+  const persist = useCallback(
+    (res: PuzzleResponse, g: unknown[], announce: boolean) => {
+      const rec: DayRecord = { date: res.date, puzzle: res.puzzle, guesses: g, result: res.result };
+      saveDay(slug, rec);
+      if (res.result) {
+        recordResult(slug, rec);
+        if (announce) statsTimer.current = setTimeout(() => setStatsOpen(true), 1400);
+      }
+    },
+    [slug],
+  );
+
+  // Load (or restore) today's puzzle.
+  useEffect(() => {
+    if (dayIndex === null) return;
+    let cancelled = false;
+    const saved = getDay(slug);
+    fetchPuzzle(slug, saved?.date, saved?.guesses ?? [])
+      .then((res) => {
+        if (cancelled) return;
+        const g = saved && saved.date === res.date ? saved.guesses : [];
+        setGuesses(g);
+        setData(res);
+        setError(null);
+        persist(res, g, false);
+      })
+      .catch((e) => !cancelled && setError(e.message));
+    return () => {
+      cancelled = true;
+    };
+  }, [slug, dayIndex, persist]);
+
+  // First visit → show how to play.
+  useEffect(() => {
+    if (!readJSON(`${slug}:seenHelp`, false)) {
+      setHelpOpen(true);
+      writeJSON(`${slug}:seenHelp`, true);
+    }
+    return () => clearTimeout(statsTimer.current);
+  }, [slug]);
+
+  const submit = useCallback(
+    async (guess: unknown) => {
+      if (!data || data.result || busy) return;
+      setBusy(true);
+      setError(null);
+      try {
+        const next = [...guesses, guess];
+        const res = await fetchPuzzle(slug, data.date, next);
+        if (res.date !== data.date) {
+          // Midnight passed while playing.
+          setGuesses([]);
+          setData(res);
+          persist(res, [], false);
+          setError("A new puzzle just dropped — here it is!");
+          return;
+        }
+        setGuesses(next);
+        setData(res);
+        persist(res, next, true);
+      } catch (e) {
+        setError((e as Error).message);
+      } finally {
+        setBusy(false);
+      }
+    },
+    [data, guesses, busy, slug, persist],
+  );
+
+  const ctx: GameContextValue | null = data
+    ? { puzzle: data.puzzle, date: data.date, view: data.view, guesses, result: data.result, submit, busy, error }
+    : null;
+
+  const share = data?.result ? `${game.name} #${data.puzzle} ${data.result.summary}\n${siteConfig.url}/${slug}` : undefined;
+  const others = games.filter((g) => g.slug !== slug);
+
+  return (
+    <>
+      <Header title={`${game.emoji} ${game.name}`} subtitle={data ? `#${data.puzzle}` : undefined} onHelp={() => setHelpOpen(true)} onStats={() => setStatsOpen(true)} />
+      <main className="mx-auto max-w-xl space-y-5 px-4 pb-16 pt-4">
+        <AdSlot placement="top" />
+        {!ctx ? (
+          error ? (
+            <div className="chunky p-6 text-center">
+              <p className="font-bold">{error}</p>
+              <button onClick={() => location.reload()} className="mt-3 underline">Try again</button>
+            </div>
+          ) : (
+            <GameSkeleton />
+          )
+        ) : (
+          <GameContext.Provider value={ctx}>
+            <Suspense fallback={<GameSkeleton />}>
+              <Comp />
+            </Suspense>
+          </GameContext.Provider>
+        )}
+
+        {data?.result && share && (
+          <section className="chunky space-y-4 p-5 text-center animate-rise">
+            <div className="font-display text-3xl font-extrabold">{data.result.won ? "🎉 Nailed it!" : "😅 Not today!"}</div>
+            <div className="font-display text-xl font-bold">{data.result.summary}</div>
+            <div className="flex flex-wrap items-center justify-center gap-4">
+              <ShareButton text={share} />
+              <Countdown />
+            </div>
+            {enabled && !user && (
+              <p className="text-sm">
+                <Link href="/login" className="font-bold underline">Sign in</Link> to save this result and get on the leaderboard.
+              </p>
+            )}
+            <div className="border-t-2 border-dashed border-ink/20 pt-4">
+              <div className="mb-2 text-xs font-bold uppercase tracking-wider text-muted">Keep the streak going</div>
+              <div className="grid gap-2 sm:grid-cols-2">
+                {others.map((g) => (
+                  <NextGameLink key={g.slug} slug={g.slug} puzzle={data.puzzle} />
+                ))}
+              </div>
+            </div>
+            <Link href={`/leaderboard?game=${slug}`} className="inline-block text-sm font-bold underline">See today&apos;s leaderboard 🏆</Link>
+          </section>
+        )}
+        {data?.result && <AdSlot placement="result" />}
+      </main>
+
+      <HowToPlayModal game={game} open={helpOpen} onClose={() => setHelpOpen(false)} />
+      <StatsModal open={statsOpen} onClose={() => setStatsOpen(false)} game={game} puzzle={data?.puzzle} result={data?.result} share={share} />
+    </>
+  );
+}
+
+function NextGameLink({ slug, puzzle }: { slug: string; puzzle: number }) {
+  const g = getGame(slug)!;
+  const [done, setDone] = useState(false);
+  useEffect(() => setDone(!!getDayFor(slug, puzzle)?.result), [slug, puzzle]);
+  return (
+    <Link href={`/${slug}`} className={`chunky-sm press flex items-center justify-between bg-gradient-to-r ${g.gradient} px-4 py-3 font-display font-extrabold text-white`}>
+      <span>{g.emoji} {g.name}</span>
+      <span>{done ? "✓" : "Play →"}</span>
+    </Link>
+  );
+}
+
+function GameSkeleton() {
+  return (
+    <div className="space-y-3" aria-busy="true" aria-label="Loading">
+      <div className="h-64 animate-pulse rounded-2xl bg-ink/10" />
+      <div className="h-12 animate-pulse rounded-xl bg-ink/10" />
+      <div className="h-12 animate-pulse rounded-xl bg-ink/10" />
+    </div>
+  );
+}

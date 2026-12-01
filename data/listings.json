@@ -1,0 +1,482 @@
+[
+  {
+    "id": "l001",
+    "city": "Austin",
+    "state": "TX",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1850,
+    "yearBuilt": 2004,
+    "price": 720000,
+    "photos": [
+      "/placeholders/exterior-1.svg",
+      "/placeholders/living-2.svg",
+      "/placeholders/kitchen-1.svg",
+      "/placeholders/backyard-2.svg"
+    ]
+  },
+  {
+    "id": "l002",
+    "city": "Boise",
+    "state": "ID",
+    "beds": 4,
+    "baths": 2.5,
+    "sqft": 2400,
+    "yearBuilt": 2016,
+    "price": 605000,
+    "photos": [
+      "/placeholders/exterior-2.svg",
+      "/placeholders/living-3.svg",
+      "/placeholders/kitchen-2.svg",
+      "/placeholders/backyard-3.svg"
+    ]
+  },
+  {
+    "id": "l003",
+    "city": "Cleveland",
+    "state": "OH",
+    "beds": 3,
+    "baths": 1.5,
+    "sqft": 1550,
+    "yearBuilt": 1928,
+    "price": 185000,
+    "photos": [
+      "/placeholders/exterior-3.svg",
+      "/placeholders/living-1.svg",
+      "/placeholders/kitchen-3.svg",
+      "/placeholders/backyard-1.svg"
+    ]
+  },
+  {
+    "id": "l004",
+    "city": "Seattle",
+    "state": "WA",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1720,
+    "yearBuilt": 1952,
+    "price": 975000,
+    "photos": [
+      "/placeholders/exterior-1.svg",
+      "/placeholders/living-2.svg",
+      "/placeholders/kitchen-1.svg",
+      "/placeholders/backyard-2.svg"
+    ]
+  },
+  {
+    "id": "l005",
+    "city": "Phoenix",
+    "state": "AZ",
+    "beds": 4,
+    "baths": 2,
+    "sqft": 2100,
+    "yearBuilt": 1998,
+    "price": 470000,
+    "photos": [
+      "/placeholders/exterior-2.svg",
+      "/placeholders/living-3.svg",
+      "/placeholders/kitchen-2.svg",
+      "/placeholders/backyard-3.svg"
+    ]
+  },
+  {
+    "id": "l006",
+    "city": "Brooklyn",
+    "state": "NY",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 950,
+    "yearBuilt": 1931,
+    "price": 970000,
+    "photos": [
+      "/placeholders/exterior-3.svg",
+      "/placeholders/living-1.svg",
+      "/placeholders/kitchen-3.svg",
+      "/placeholders/backyard-1.svg"
+    ]
+  },
+  {
+    "id": "l007",
+    "city": "Nashville",
+    "state": "TN",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 2050,
+    "yearBuilt": 2012,
+    "price": 485000,
+    "photos": [
+      "/placeholders/exterior-1.svg",
+      "/placeholders/living-2.svg",
+      "/placeholders/kitchen-1.svg",
+      "/placeholders/backyard-2.svg"
+    ]
+  },
+  {
+    "id": "l008",
+    "city": "Miami",
+    "state": "FL",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1200,
+    "yearBuilt": 2008,
+    "price": 685000,
+    "photos": [
+      "/placeholders/exterior-2.svg",
+      "/placeholders/living-3.svg",
+      "/placeholders/kitchen-2.svg",
+      "/placeholders/backyard-3.svg"
+    ]
+  },
+  {
+    "id": "l009",
+    "city": "Denver",
+    "state": "CO",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1650,
+    "yearBuilt": 1962,
+    "price": 680000,
+    "photos": [
+      "/placeholders/exterior-3.svg",
+      "/placeholders/living-1.svg",
+      "/placeholders/kitchen-3.svg",
+      "/placeholders/backyard-1.svg"
+    ]
+  },
+  {
+    "id": "l010",
+    "city": "Detroit",
+    "state": "MI",
+    "beds": 3,
+    "baths": 1,
+    "sqft": 1300,
+    "yearBuilt": 1925,
+    "price": 115000,
+    "photos": [
+      "/placeholders/exterior-1.svg",
+      "/placeholders/living-2.svg",
+      "/placeholders/kitchen-1.svg",
+      "/placeholders/backyard-2.svg"
+    ]
+  },
+  {
+    "id": "l011",
+    "city": "San Jose",
+    "state": "CA",
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1800,
+    "yearBuilt": 1965,
+    "price": 1550000,
+    "photos": [
+      "/placeholders/exterior-2.svg",
+      "/placeholders/living-3.svg",
+      "/placeholders/kitchen-2.svg",
+      "/placeholders/backyard-3.svg"
+    ]
+  },
+  {
+    "id": "l012",
+    "city": "Raleigh",
+    "state": "NC",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2600,
+    "yearBuilt": 2010,
+    "price": 485000,
+    "photos": [
+      "/placeholders/exterior-3.svg",
+      "/placeholders/living-1.svg",
+      "/placeholders/kitchen-3.svg",
+      "/placeholders/backyard-1.svg"
+    ]
+  },
+  {
+    "id": "l013",
+    "city": "Portland",
+    "state": "OR",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1700,
+    "yearBuilt": 1948,
+    "price": 540000,
+    "photos": [
+      "/placeholders/exterior-1.svg",
+      "/placeholders/living-2.svg",
+      "/placeholders/kitchen-1.svg",
+      "/placeholders/backyard-2.svg"
+    ]
+  },
+  {
+    "id": "l014",
+    "city": "Kansas City",
+    "state": "MO",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1600,
+    "yearBuilt": 1955,
+    "price": 225000,
+    "photos": [
+      "/placeholders/exterior-2.svg",
+      "/placeholders/living-3.svg",
+      "/placeholders/kitchen-2.svg",
+      "/placeholders/backyard-3.svg"
+    ]
+  },
+  {
+    "id": "l015",
+    "city": "Charleston",
+    "state": "SC",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1900,
+    "yearBuilt": 1890,
+    "price": 840000,
+    "photos": [
+      "/placeholders/exterior-3.svg",
+      "/placeholders/living-1.svg",
+      "/placeholders/kitchen-3.svg",
+      "/placeholders/backyard-1.svg"
+    ]
+  },
+  {
+    "id": "l016",
+    "city": "Salt Lake City",
+    "state": "UT",
+    "beds": 5,
+    "baths": 3,
+    "sqft": 3100,
+    "yearBuilt": 1978,
+    "price": 575000,
+    "photos": [
+      "/placeholders/exterior-1.svg",
+      "/placeholders/living-2.svg",
+      "/placeholders/kitchen-1.svg",
+      "/placeholders/backyard-2.svg"
+    ]
+  },
+  {
+    "id": "l017",
+    "city": "Chicago",
+    "state": "IL",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1500,
+    "yearBuilt": 1910,
+    "price": 395000,
+    "photos": [
+      "/placeholders/exterior-2.svg",
+      "/placeholders/living-3.svg",
+      "/placeholders/kitchen-2.svg",
+      "/placeholders/backyard-3.svg"
+    ]
+  },
+  {
+    "id": "l018",
+    "city": "Santa Fe",
+    "state": "NM",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1400,
+    "yearBuilt": 1985,
+    "price": 580000,
+    "photos": [
+      "/placeholders/exterior-3.svg",
+      "/placeholders/living-1.svg",
+      "/placeholders/kitchen-3.svg",
+      "/placeholders/backyard-1.svg"
+    ]
+  },
+  {
+    "id": "l019",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "beds": 4,
+    "baths": 2,
+    "sqft": 2000,
+    "yearBuilt": 1920,
+    "price": 205000,
+    "photos": [
+      "/placeholders/exterior-1.svg",
+      "/placeholders/living-2.svg",
+      "/placeholders/kitchen-1.svg",
+      "/placeholders/backyard-2.svg"
+    ]
+  },
+  {
+    "id": "l020",
+    "city": "Honolulu",
+    "state": "HI",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1300,
+    "yearBuilt": 1972,
+    "price": 940000,
+    "photos": [
+      "/placeholders/exterior-2.svg",
+      "/placeholders/living-3.svg",
+      "/placeholders/kitchen-2.svg",
+      "/placeholders/backyard-3.svg"
+    ]
+  },
+  {
+    "id": "l021",
+    "city": "Atlanta",
+    "state": "GA",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2900,
+    "yearBuilt": 2006,
+    "price": 630000,
+    "photos": [
+      "/placeholders/exterior-3.svg",
+      "/placeholders/living-1.svg",
+      "/placeholders/kitchen-3.svg",
+      "/placeholders/backyard-1.svg"
+    ]
+  },
+  {
+    "id": "l022",
+    "city": "Boston",
+    "state": "MA",
+    "beds": 3,
+    "baths": 1.5,
+    "sqft": 1450,
+    "yearBuilt": 1900,
+    "price": 965000,
+    "photos": [
+      "/placeholders/exterior-1.svg",
+      "/placeholders/living-2.svg",
+      "/placeholders/kitchen-1.svg",
+      "/placeholders/backyard-2.svg"
+    ]
+  },
+  {
+    "id": "l023",
+    "city": "Tulsa",
+    "state": "OK",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1750,
+    "yearBuilt": 1974,
+    "price": 225000,
+    "photos": [
+      "/placeholders/exterior-2.svg",
+      "/placeholders/living-3.svg",
+      "/placeholders/kitchen-2.svg",
+      "/placeholders/backyard-3.svg"
+    ]
+  },
+  {
+    "id": "l024",
+    "city": "San Diego",
+    "state": "CA",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1500,
+    "yearBuilt": 1979,
+    "price": 1035000,
+    "photos": [
+      "/placeholders/exterior-3.svg",
+      "/placeholders/living-1.svg",
+      "/placeholders/kitchen-3.svg",
+      "/placeholders/backyard-1.svg"
+    ]
+  },
+  {
+    "id": "l025",
+    "city": "Burlington",
+    "state": "VT",
+    "beds": 3,
+    "baths": 1.5,
+    "sqft": 1600,
+    "yearBuilt": 1938,
+    "price": 485000,
+    "photos": [
+      "/placeholders/exterior-1.svg",
+      "/placeholders/living-2.svg",
+      "/placeholders/kitchen-1.svg",
+      "/placeholders/backyard-2.svg"
+    ]
+  },
+  {
+    "id": "l026",
+    "city": "Las Vegas",
+    "state": "NV",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2450,
+    "yearBuilt": 2002,
+    "price": 470000,
+    "photos": [
+      "/placeholders/exterior-2.svg",
+      "/placeholders/living-3.svg",
+      "/placeholders/kitchen-2.svg",
+      "/placeholders/backyard-3.svg"
+    ]
+  },
+  {
+    "id": "l027",
+    "city": "Minneapolis",
+    "state": "MN",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1800,
+    "yearBuilt": 1924,
+    "price": 295000,
+    "photos": [
+      "/placeholders/exterior-3.svg",
+      "/placeholders/living-1.svg",
+      "/placeholders/kitchen-3.svg",
+      "/placeholders/backyard-1.svg"
+    ]
+  },
+  {
+    "id": "l028",
+    "city": "New Orleans",
+    "state": "LA",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1700,
+    "yearBuilt": 1905,
+    "price": 355000,
+    "photos": [
+      "/placeholders/exterior-1.svg",
+      "/placeholders/living-2.svg",
+      "/placeholders/kitchen-1.svg",
+      "/placeholders/backyard-2.svg"
+    ]
+  },
+  {
+    "id": "l029",
+    "city": "Bozeman",
+    "state": "MT",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2500,
+    "yearBuilt": 2018,
+    "price": 1030000,
+    "photos": [
+      "/placeholders/exterior-2.svg",
+      "/placeholders/living-3.svg",
+      "/placeholders/kitchen-2.svg",
+      "/placeholders/backyard-3.svg"
+    ]
+  },
+  {
+    "id": "l030",
+    "city": "Jackson",
+    "state": "MS",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1900,
+    "yearBuilt": 1981,
+    "price": 135000,
+    "photos": [
+      "/placeholders/exterior-3.svg",
+      "/placeholders/living-1.svg",
+      "/placeholders/kitchen-3.svg",
+      "/placeholders/backyard-1.svg"
+    ]
+  }
+]

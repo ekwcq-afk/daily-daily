@@ -1,0 +1,110 @@
+"use client";
+import { readJSON, writeJSON } from "./storage";
+import type { GameResult } from "@/games/types";
+
+/** Local (guest) stats — mirrors what the server computes for accounts. */
+export interface GameStats {
+  played: number;
+  wins: number;
+  currentStreak: number;
+  maxStreak: number;
+  lastPlayedPuzzle: number;
+  lastWonPuzzle: number;
+  /** bucket label → count */
+  distribution: Record<string, number>;
+}
+
+/** Saved progress for one game on one day. */
+export interface DayRecord {
+  date: string;
+  puzzle: number;
+  guesses: unknown[];
+  result: GameResult | null;
+}
+
+/** Finished games waiting to be sent to the server (or already sent). */
+export interface LogEntry {
+  game: string;
+  date: string;
+  guesses: unknown[];
+  synced: boolean;
+}
+
+export const emptyStats = (): GameStats => ({
+  played: 0,
+  wins: 0,
+  currentStreak: 0,
+  maxStreak: 0,
+  lastPlayedPuzzle: 0,
+  lastWonPuzzle: 0,
+  distribution: {},
+});
+
+export const getStats = (slug: string) => readJSON<GameStats>(`${slug}:stats`, emptyStats());
+
+/** Current streak, accounting for missed days since the last win. */
+export const liveStreak = (s: GameStats, todayPuzzle: number) => (s.lastWonPuzzle >= todayPuzzle - 1 ? s.currentStreak : 0);
+
+export const getDay = (slug: string) => readJSON<DayRecord | null>(`${slug}:day`, null);
+export const saveDay = (slug: string, rec: DayRecord) => writeJSON(`${slug}:day`, rec);
+/** Today's record, if the saved one is for `puzzle`. */
+export function getDayFor(slug: string, puzzle: number) {
+  const d = getDay(slug);
+  return d && d.puzzle === puzzle ? d : null;
+}
+
+export const getLog = () => readJSON<LogEntry[]>("log", []);
+export const setLog = (log: LogEntry[]) => writeJSON("log", log.slice(-400));
+
+/** Record a finished game locally. Idempotent per puzzle. */
+export function recordResult(slug: string, rec: DayRecord) {
+  const result = rec.result!;
+  const s = getStats(slug);
+  if (s.lastPlayedPuzzle === rec.puzzle) return;
+  s.played += 1;
+  s.lastPlayedPuzzle = rec.puzzle;
+  s.distribution[result.bucket] = (s.distribution[result.bucket] ?? 0) + 1;
+  if (result.won) {
+    s.wins += 1;
+    s.currentStreak = s.lastWonPuzzle === rec.puzzle - 1 ? s.currentStreak + 1 : 1;
+    s.lastWonPuzzle = rec.puzzle;
+    s.maxStreak = Math.max(s.maxStreak, s.currentStreak);
+  } else {
+    s.currentStreak = 0;
+  }
+  writeJSON(`${slug}:stats`, s);
+
+  const history = getHistory();
+  history[rec.puzzle] = [...new Set([...(history[rec.puzzle] ?? []), slug])];
+  writeJSON("history", history);
+
+  const log = getLog();
+  if (!log.some((l) => l.game === slug && l.date === rec.date)) {
+    log.push({ game: slug, date: rec.date, guesses: rec.guesses, synced: false });
+    setLog(log);
+  }
+}
+
+/** puzzle number → slugs completed that day */
+export const getHistory = () => readJSON<Record<number, string[]>>("history", {});
+
+/**
+ * Combined streak = consecutive days on which EVERY game was finished.
+ * If today isn't complete yet, the streak is still alive from yesterday.
+ */
+export function combinedStreak(allSlugs: string[], todayPuzzle: number) {
+  const history = getHistory();
+  const complete = (p: number) => allSlugs.every((s) => history[p]?.includes(s));
+  let current = 0;
+  let p = complete(todayPuzzle) ? todayPuzzle : todayPuzzle - 1;
+  while (p >= 1 && complete(p)) (current++, p--);
+  let max = 0;
+  let run = 0;
+  let prev = -1;
+  for (const d of Object.keys(history).map(Number).sort((a, b) => a - b)) {
+    run = complete(d) ? (prev === d - 1 && run > 0 ? run + 1 : 1) : 0;
+    max = Math.max(max, run);
+    prev = d;
+  }
+  return { current, max: Math.max(max, current) };
+}
