@@ -9,7 +9,7 @@ let admin: SupabaseClient | null = null;
  * Used for content, daily puzzle pinning, writing verified plays, leaderboards.
  */
 export function getAdminSupabase(): SupabaseClient | null {
-  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
+  const key = process.env.SUPABASE_SERVICE_ROLE_KEY?.trim();
   if (!SUPABASE_URL || !key) return null;
   admin ??= createClient(SUPABASE_URL, key, { auth: { persistSession: false, autoRefreshToken: false } });
   return admin;

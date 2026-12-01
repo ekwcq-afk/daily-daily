@@ -69,7 +69,7 @@ src/
 
 ### 3a. Create the project
 1. Go to <https://supabase.com> → **New project**. Pick a region near your players (e.g. *West US* for a Pacific-time game). Save the database password somewhere safe.
-2. When it's ready, open **SQL Editor → New query**. Paste the whole of `supabase/migrations/20261201000000_init.sql` and click **Run**. You should see "Success. No rows returned".
+2. When it's ready, open **SQL Editor → New query**. Paste the whole of `supabase/migrations/20261201000000_init.sql` and click **Run**. You should see "Success. No rows returned". Then do the same with `supabase/migrations/20261201000100_grants.sql` (newer Supabase projects need it, or the site gets "permission denied").
    - (If you use the Supabase CLI instead: `supabase link` then `supabase db push`.)
 3. Open **Project Settings → API Keys** (older dashboards call it **API**) and copy these into `.env.local`:
    - Project URL → `NEXT_PUBLIC_SUPABASE_URL`

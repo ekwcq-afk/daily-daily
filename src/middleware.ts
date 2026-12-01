@@ -1,8 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { createServerClient } from "@supabase/ssr";
-
-const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
-const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+import { SUPABASE_ANON_KEY as key, SUPABASE_URL as url } from "@/lib/supabase/env";
 
 /** Keeps the Supabase auth cookie fresh. No-op when Supabase isn't configured. */
 export async function middleware(request: NextRequest) {
