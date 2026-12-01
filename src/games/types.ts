@@ -79,6 +79,8 @@ export interface GameServer<G = unknown, V = unknown, C extends ContentData = Co
   fields: ContentField[];
   /** Column shown in the admin list. */
   titleOf: (c: C) => string;
+  /** Optional: rows that fail this are imported switched off (e.g. a listing with no photo yet). */
+  isPlayable?: (c: C) => boolean;
   /** Set true if parseGuesses/evaluate need every active item (e.g. Unicorn's autocomplete). */
   usesPool?: boolean;
   /** Validate the untrusted guesses array from the client. Return null if invalid. */

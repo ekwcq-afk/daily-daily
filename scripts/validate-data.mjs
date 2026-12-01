@@ -3,6 +3,7 @@ import fs from "node:fs";
 
 const load = (f) => JSON.parse(fs.readFileSync(new URL(`../data/${f}`, import.meta.url), "utf8"));
 let problems = 0;
+let noPhoto = 0;
 const fail = (file, item, msg) => (problems++, console.error(`✗ ${file} ${item?.id ?? "?"}: ${msg}`));
 
 function check(file, schema, extra = () => {}) {
@@ -22,10 +23,16 @@ function check(file, schema, extra = () => {}) {
   return items;
 }
 
-check("listings.json", { id: "string", city: "string", state: "string", beds: "number", baths: "number", sqft: "number", yearBuilt: "number", price: "number", photos: "array" }, (l, f) => {
-  if (!l.photos.length) fail(f, l, "needs at least one photo");
+check("listings.json", { id: "string", price: "number", photos: "array" }, (l, f) => {
+  if (!l.location && !l.city) fail(f, l, "needs a location");
+  if (l.currency !== undefined && !/^[A-Z]{3}$/.test(l.currency)) fail(f, l, "currency should be a 3-letter code like GBP");
+  if (l.details !== undefined && !(Array.isArray(l.details) && l.details.every((d) => typeof d === "string" && d.includes(":")))) fail(f, l, 'details should be "Label: value" lines');
+  if (!l.details && l.beds === undefined) fail(f, l, "needs details (clues)");
   if (l.price < 1000) fail(f, l, "price looks wrong");
+  if (!l.photos.length) noPhoto++;
+  if (l.photos.length && /wikimedia|geograph/.test(l.photos.join(" ")) && !l.photoCredit) fail(f, l, "Creative Commons photos need a photoCredit");
 });
+if (noPhoto) console.log(`  ${noPhoto} listing(s) have no photo yet: they import switched off until you add one in /admin`);
 const quotes = check("quotes.json", { id: "string", text: "string", isReal: "boolean", attribution: "string", sourceUrl: "string" }, (q, f) => {
   if (q.isReal && !q.sourceUrl) fail(f, q, "real quotes need a sourceUrl");
 });

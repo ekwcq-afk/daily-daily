@@ -1,48 +1,44 @@
 "use client";
 /* eslint-disable @next/next/no-img-element */
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { useGame } from "../context";
 import type { PriceleView } from "./types";
-
-const usd = (n: number) => "$" + Math.round(n).toLocaleString("en-US");
-
-/** "450k" → 450000, "1.2m" → 1200000, "$725,000" → 725000 */
-export function parsePrice(input: string): number | null {
-  const s = input.trim().toLowerCase().replace(/[$,\s]/g, "");
-  const m = s.match(/^(\d+(?:\.\d+)?)([km])?$/);
-  if (!m) return null;
-  const n = parseFloat(m[1]) * (m[2] === "m" ? 1e6 : m[2] === "k" ? 1e3 : 1);
-  return n >= 1000 ? Math.round(n) : null;
-}
-
-function formatTyping(raw: string) {
-  const s = raw.replace(/[^\d.kKmM]/g, "");
-  if (/[kKmM.]/.test(s)) return s ? "$" + s : "";
-  return s ? "$" + Number(s).toLocaleString("en-US") : "";
-}
+import { TIER_COUNT, tierLabel } from "./tiers";
 
 const toneCls = { good: "bg-good text-onbright", close: "bg-close text-onbright", bad: "bg-bad text-white" };
+const directionText = { exact: "🎯 Right tier!", near: "So close: one tier away", higher: "⬆️ Higher", lower: "⬇️ Lower" };
+
+/** Tiers still possible given the feedback so far (same rules as the server). */
+function possibleTiers(rows: PriceleView["rows"]) {
+  const ok: boolean[] = [];
+  for (let t = 0; t < TIER_COUNT; t++) {
+    ok.push(
+      rows.every((r) => {
+        const off = Math.abs(r.guess - t);
+        if (r.direction === "exact") return off === 0;
+        if (r.direction === "near") return off === 1;
+        return off >= 2 && (r.direction === "higher" ? t > r.guess : t < r.guess);
+      }),
+    );
+  }
+  return ok;
+}
 
 export default function Pricele() {
   const { view, submit, busy, result, error } = useGame<number, PriceleView>();
   const [photo, setPhoto] = useState(0);
-  const [input, setInput] = useState("");
-  const [shake, setShake] = useState(false);
+  const [picked, setPicked] = useState<number | null>(null);
 
   const current = Math.min(photo, view.photos.length - 1);
   const canGuess = !result && view.rows.length < view.maxGuesses;
+  const possible = useMemo(() => possibleTiers(view.rows), [view.rows]);
+  const guessed = new Set(view.rows.map((r) => r.guess));
 
-  async function onSubmit(e: React.FormEvent) {
-    e.preventDefault();
-    const n = parsePrice(input);
-    if (!n) {
-      setShake(true);
-      setTimeout(() => setShake(false), 400);
-      return;
-    }
+  async function onGuess() {
+    if (picked === null) return;
     const before = view.photos.length;
-    await submit(n);
-    setInput("");
+    await submit(picked);
+    setPicked(null);
     setPhoto(before); // jump to the newly revealed photo (clamped if none)
   }
 
@@ -51,29 +47,39 @@ export default function Pricele() {
       {/* Photo */}
       <div className="chunky overflow-hidden">
         <div className="relative aspect-[4/3] bg-black/5">
-          <img key={view.photos[current]} src={view.photos[current]} alt={`Listing photo ${current + 1}`} className="h-full w-full object-cover animate-pop" />
-          <span className="absolute right-3 top-3 rounded-full bg-black/70 px-2.5 py-1 text-xs font-bold text-white">
-            {current + 1}/{view.totalPhotos}
-          </span>
-        </div>
-        <div className="flex gap-2 overflow-x-auto p-2">
-          {Array.from({ length: view.totalPhotos }).map((_, i) =>
-            i < view.photos.length ? (
-              <button key={i} onClick={() => setPhoto(i)} aria-label={`Photo ${i + 1}`}
-                className={`h-12 w-16 shrink-0 overflow-hidden rounded-lg border-2 ${i === current ? "border-ink" : "border-transparent opacity-70"}`}>
-                <img src={view.photos[i]} alt="" className="h-full w-full object-cover" />
-              </button>
-            ) : (
-              <div key={i} className="grid h-12 w-16 shrink-0 place-items-center rounded-lg border-2 border-dashed border-ink/30 text-lg" title="Unlocks after a miss">🔒</div>
-            ),
+          {view.photos.length ? (
+            <img key={view.photos[current]} src={view.photos[current]} alt={`Photo ${current + 1} of the home`} className="h-full w-full object-cover animate-pop" />
+          ) : (
+            <div className="grid h-full w-full place-items-center bg-gradient-to-br from-emerald-300 via-teal-300 to-sky-300 text-7xl">🏙️</div>
+          )}
+          <span className="absolute left-3 top-3 rounded-full bg-black/70 px-3 py-1 text-sm font-bold text-white">📍 {view.location}</span>
+          {view.totalPhotos > 0 && (
+            <span className="absolute right-3 top-3 rounded-full bg-black/70 px-2.5 py-1 text-xs font-bold text-white">
+              {current + 1}/{view.totalPhotos}
+            </span>
           )}
         </div>
+        {view.totalPhotos > 1 && (
+          <div className="flex gap-2 overflow-x-auto p-2">
+            {Array.from({ length: view.totalPhotos }).map((_, i) =>
+              i < view.photos.length ? (
+                <button key={i} onClick={() => setPhoto(i)} aria-label={`Photo ${i + 1}`}
+                  className={`h-12 w-16 shrink-0 overflow-hidden rounded-lg border-2 ${i === current ? "border-ink" : "border-transparent opacity-70"}`}>
+                  <img src={view.photos[i]} alt="" className="h-full w-full object-cover" />
+                </button>
+              ) : (
+                <div key={i} className="grid h-12 w-16 shrink-0 place-items-center rounded-lg border-2 border-dashed border-ink/30 text-lg" title="Unlocks after a miss">🔒</div>
+              ),
+            )}
+          </div>
+        )}
+        {view.photoCredit && <p className="px-3 pb-2 text-[11px] text-muted">{view.photoCredit}</p>}
       </div>
 
-      {/* Details */}
+      {/* Clues */}
       <div className="grid grid-cols-2 gap-2">
         {view.details.map((d) => (
-          <div key={d.label} className="chunky-sm bg-card px-3 py-2 animate-rise">
+          <div key={d.label + d.value} className="chunky-sm bg-card px-3 py-2 animate-rise">
             <div className="text-[11px] font-bold uppercase tracking-wide text-muted">{d.label}</div>
             <div className="font-display text-lg font-extrabold">{d.value}</div>
           </div>
@@ -90,10 +96,8 @@ export default function Pricele() {
           if (!r) return <li key={i} className="h-12 rounded-xl border-2 border-dashed border-ink/20" />;
           return (
             <li key={i} className={`chunky-sm flex h-12 items-center justify-between px-3 font-bold animate-pop ${toneCls[r.tone]}`}>
-              <span className="font-display text-lg">{usd(r.guess)}</span>
-              <span className="text-sm">
-                {r.direction === "exact" ? "🎯 Exact!" : r.direction === "higher" ? "⬆️ Higher" : "⬇️ Lower"} · {r.pctOff}% off
-              </span>
+              <span className="font-display text-lg">{tierLabel(r.guess, view.currency)}</span>
+              <span className="text-sm">{directionText[r.direction]}</span>
             </li>
           );
         })}
@@ -101,29 +105,45 @@ export default function Pricele() {
 
       {view.answer !== null && (
         <div className="chunky bg-card p-4 text-center animate-pop">
-          <div className="text-sm font-bold uppercase text-muted">Sold for</div>
-          <div className="font-display text-4xl font-extrabold">{usd(view.answer)}</div>
+          <div className="text-sm font-bold uppercase text-muted">Sold in the range</div>
+          <div className="font-display text-4xl font-extrabold">{tierLabel(view.answer, view.currency)}</div>
         </div>
       )}
 
+      {/* Tier picker */}
       {canGuess && (
-        <form onSubmit={onSubmit} className={`flex gap-2 ${shake ? "animate-shake" : ""}`}>
-          <input
-            value={input}
-            onChange={(e) => setInput(formatTyping(e.target.value))}
-            inputMode="decimal"
-            autoComplete="off"
-            placeholder="$450,000 or 450k"
-            aria-label="Your price guess"
-            className="chunky-sm min-w-0 flex-1 bg-card px-4 py-3 font-display text-xl font-extrabold outline-none focus:ring-4 focus:ring-teal-300"
-          />
-          <button disabled={busy || !input} className="chunky-sm press bg-ink px-5 font-display text-lg font-extrabold text-paper disabled:opacity-50">
-            {busy ? "…" : "Guess"}
+        <div className="space-y-3">
+          <div className="grid grid-cols-4 gap-1.5 sm:gap-2">
+            {Array.from({ length: TIER_COUNT }).map((_, t) => {
+              const ruledOut = !possible[t] || guessed.has(t);
+              return (
+                <button
+                  key={t}
+                  type="button"
+                  disabled={busy || ruledOut}
+                  onClick={() => setPicked(t)}
+                  aria-pressed={picked === t}
+                  className={`rounded-xl border-2 px-1 py-2 text-xs font-bold transition sm:text-sm ${
+                    picked === t ? "border-ink bg-ink text-paper" : ruledOut ? "border-ink/10 text-muted/40 line-through" : "border-ink/30 bg-card hover:border-ink"
+                  }`}
+                >
+                  {tierLabel(t, view.currency)}
+                </button>
+              );
+            })}
+          </div>
+          <button
+            onClick={onGuess}
+            disabled={busy || picked === null}
+            className="chunky-sm press w-full bg-ink py-3 font-display text-lg font-extrabold text-paper disabled:opacity-50"
+          >
+            {busy ? "…" : picked === null ? "Pick a price range" : `Guess ${tierLabel(picked, view.currency)}`}
           </button>
-        </form>
+        </div>
       )}
       {error && <p className="text-center text-sm font-semibold text-bad">{error}</p>}
       {canGuess && <p className="text-center text-sm text-muted">Guess {view.rows.length + 1} of {view.maxGuesses}</p>}
+      {view.dataCredit && <p className="text-center text-[11px] text-muted">{view.dataCredit}</p>}
     </div>
   );
 }

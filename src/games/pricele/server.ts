@@ -1,68 +1,91 @@
 import "server-only";
 import type { GameServer } from "../types";
 import type { Listing, PriceleView, Tone } from "./types";
+import { TIER_COUNT, tierOf } from "./tiers";
 import seed from "@data/listings.json";
 
 const MAX = 5;
 const EMOJI: Record<Tone, string> = { good: "🟩", close: "🟨", bad: "🟥" };
 
-const tone = (pct: number): Tone => (pct <= 0.05 ? "good" : pct <= 0.15 ? "close" : "bad");
+const currencyOf = (l: Listing) => (typeof l.currency === "string" && l.currency ? l.currency.toUpperCase() : "USD");
+const locationOf = (l: Listing) => l.location || [l.city, l.state].filter(Boolean).join(", ") || "Somewhere";
 
-function detailsFor(l: Listing) {
-  return [
-    { label: "Beds / baths", value: `${l.beds} bd · ${l.baths} ba` },
-    { label: "Size", value: `${l.sqft.toLocaleString("en-US")} sq ft` },
-    { label: "Built", value: String(l.yearBuilt) },
-    { label: "Location", value: `${l.city}, ${l.state}` },
-  ];
+/** Clue cards, revealed one per miss. Location is always shown, so it isn't one of them. */
+function detailsFor(l: Listing): { label: string; value: string }[] {
+  if (Array.isArray(l.details) && l.details.length) {
+    return l.details.map((line) => {
+      const i = String(line).indexOf(":");
+      return i > 0 ? { label: line.slice(0, i).trim(), value: line.slice(i + 1).trim() } : { label: "Detail", value: String(line).trim() };
+    });
+  }
+  const out: { label: string; value: string }[] = [];
+  if (l.beds != null) out.push({ label: "Beds / baths", value: `${l.beds} bd · ${l.baths ?? "?"} ba` });
+  if (l.sqft != null) out.push({ label: "Size", value: `${Number(l.sqft).toLocaleString("en-US")} sq ft` });
+  if (l.yearBuilt != null) out.push({ label: "Built", value: String(l.yearBuilt) });
+  return out;
 }
 
 export const priceleServer: GameServer<number, PriceleView, Listing> = {
   slug: "pricele",
   itemsPerDay: 1,
   seed: seed as Listing[],
-  titleOf: (l) => `${l.city}, ${l.state} — $${Number(l.price).toLocaleString("en-US")}`,
+  titleOf: (l) => `${locationOf(l)} — ${currencyOf(l)} ${Number(l.price).toLocaleString("en-US")}${l.photos?.length ? "" : " · ⚠️ no photo"}`,
+  // A listing without a photo is imported switched off; add a photo in the editor, then switch it on.
+  isPlayable: (l) => Array.isArray(l.photos) && l.photos.length > 0,
   fields: [
-    { name: "city", label: "City", type: "text", required: true },
-    { name: "state", label: "State", type: "text", required: true, help: "2-letter code, e.g. TX" },
-    { name: "beds", label: "Beds", type: "number", required: true },
-    { name: "baths", label: "Baths", type: "number", required: true },
-    { name: "sqft", label: "Square feet", type: "number", required: true },
-    { name: "yearBuilt", label: "Year built", type: "number", required: true },
-    { name: "price", label: "Price (USD)", type: "number", required: true },
-    { name: "photos", label: "Photo URLs", type: "list", required: true, help: "One URL per line, best photo first. Only use photos you have rights to." },
+    { name: "location", label: "Location (shown)", type: "text", required: true, help: "Area only, e.g. \"Tampines, Singapore\" or \"Leeds (LS6), England\". Never a street or unit number." },
+    { name: "country", label: "Country code", type: "text", help: "SG, GB, US…" },
+    { name: "currency", label: "Currency", type: "text", required: true, help: "SGD, GBP, USD… Tiers are 100k steps in this currency." },
+    { name: "price", label: "Sale price", type: "number", required: true, help: "Exact price. Players only ever see its 100k tier." },
+    { name: "details", label: "Clues", type: "list", required: true, help: "One per line as \"Label: value\", e.g. \"Floor area: 92 m²\". Revealed one per wrong guess." },
+    { name: "photos", label: "Photo URLs", type: "list", required: true, help: "One URL per line, best photo first. Only photos you're allowed to use (your own, licensed, or CC with credit)." },
+    { name: "photoCredit", label: "Photo credit", type: "text", help: "Required for Creative Commons photos, e.g. \"Photo: Jane Doe, CC BY-SA 4.0, via Wikimedia Commons\"." },
+    { name: "dataCredit", label: "Data credit", type: "text", help: "Licence line for the price data (the importers fill this in)." },
+    { name: "internalRef", label: "Building (admin only)", type: "text", help: "To help you find a photo. Never shown to players." },
   ],
 
   parseGuesses(raw) {
     if (!Array.isArray(raw) || raw.length > MAX) return null;
-    if (!raw.every((g) => typeof g === "number" && Number.isFinite(g) && g >= 1 && g <= 1e9)) return null;
-    return raw.map((g) => Math.round(g as number));
+    const out: number[] = [];
+    for (const g of raw) {
+      if (typeof g !== "number" || !Number.isFinite(g) || g < 0) return null;
+      // Guesses made before the switch to tiers were prices; map them to their tier.
+      out.push(g >= TIER_COUNT ? tierOf(g) : Math.floor(g));
+    }
+    return out;
   },
 
   evaluate([listing], guesses) {
+    const answer = tierOf(listing.price);
     const rows: PriceleView["rows"] = [];
     let won = false;
     for (const g of guesses) {
       if (won) break; // ignore anything after a win
-      const pct = Math.abs(g - listing.price) / listing.price;
-      const t = tone(pct);
-      rows.push({ guess: g, pctOff: Math.round(pct * 1000) / 10, tone: t, direction: g === listing.price ? "exact" : g < listing.price ? "higher" : "lower" });
+      const off = Math.abs(g - answer);
+      const t: Tone = off === 0 ? "good" : off === 1 ? "close" : "bad";
+      rows.push({ guess: g, tone: t, direction: off === 0 ? "exact" : off === 1 ? "near" : g < answer ? "higher" : "lower" });
       if (t === "good") won = true;
     }
     const misses = rows.length - (won ? 1 : 0);
     const finished = won || rows.length >= MAX;
     const allDetails = detailsFor(listing);
+    const photos = Array.isArray(listing.photos) ? listing.photos : [];
     const shownDetails = finished ? allDetails.length : Math.min(allDetails.length, 1 + misses);
-    const shownPhotos = finished ? listing.photos.length : Math.min(listing.photos.length, 1 + misses);
+    const shownPhotos = finished ? photos.length : Math.min(photos.length, 1 + misses);
+    const currency = currencyOf(listing);
 
     const view: PriceleView = {
       maxGuesses: MAX,
-      photos: listing.photos.slice(0, shownPhotos),
-      totalPhotos: listing.photos.length,
+      currency,
+      location: locationOf(listing),
+      photos: photos.slice(0, shownPhotos),
+      totalPhotos: photos.length,
+      photoCredit: listing.photoCredit || null,
+      dataCredit: listing.dataCredit || null,
       details: allDetails.slice(0, shownDetails),
       hiddenDetails: allDetails.length - shownDetails,
       rows,
-      answer: finished ? listing.price : null,
+      answer: finished ? answer : null,
     };
     if (!finished) return { view, result: null };
     const n = rows.length;

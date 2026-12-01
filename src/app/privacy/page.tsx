@@ -45,7 +45,9 @@ export default function PrivacyPage() {
 
         <h2>Content</h2>
         <p>
-          Home listings, quotes and company details are for entertainment. Listing photos and details may be illustrative. Quotes marked as AI-generated
+          Home listings, quotes and company details are for entertainment. Home prices come from official open sale records (HM Land Registry Price
+          Paid Data for England and Wales; HDB resale prices from data.gov.sg for Singapore). We show only the town or district and a 100k price
+          range, never a street, unit number or exact price. Photos are our own, licensed, or Creative Commons images credited on the page. Quotes marked as AI-generated
           are invented and not attributed to any real person.
         </p>
 

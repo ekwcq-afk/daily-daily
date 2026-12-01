@@ -85,7 +85,7 @@ export async function importSeed(form: FormData) {
   const game = String(form.get("game"));
   const server = getGameServer(game);
   if (!server) return;
-  const rows = server.seed.map((item, i) => ({ game, id: item.id, data: item, active: true, sort_order: i }));
+  const rows = server.seed.map((item, i) => ({ game, id: item.id, data: item, active: server.isPlayable ? server.isPlayable(item) : true, sort_order: i }));
   for (let i = 0; i < rows.length; i += 500) {
     const { error } = await db.from("content_items").upsert(rows.slice(i, i + 500), { onConflict: "game,id", ignoreDuplicates: true });
     if (error) throw error;

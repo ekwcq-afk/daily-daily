@@ -4,7 +4,7 @@ Three Wordle-style daily games under one brand, with accounts, leaderboards and 
 
 | Game | Path | What you do |
 |---|---|---|
-| 🏡 **Pricele** | `/pricele` | Guess a home's price in 5 tries (higher/lower + % off) |
+| 🏡 **Pricele** | `/pricele` | Guess a real home's price range (100k tiers) in 5 tries |
 | 🎤 **Who Said It** | `/who-said-it` | 5 quotes a day: real CEO or AI made it up? |
 | 🦄 **Unicorn** | `/unicorn` | Name the startup from its clues in 6 tries |
 
@@ -168,9 +168,24 @@ When you're approved:
 
 | File | Fields |
 |---|---|
-| `listings.json` | `id, city, state, beds, baths, sqft, yearBuilt, price, photos[]` |
+| `listings.json` | `id, location, country, currency, price, details[] ("Label: value"), photos[], photoCredit, dataCredit, internalRef` (older rows with `city, state, beds, baths, sqft, yearBuilt` still work) |
 | `quotes.json` | `id, text, isReal, attribution, sourceUrl` (5 are used per day) |
 | `startups.json` | `id, name, aliases[], hq, foundedYear, sector, lastRound, lastRoundYear, leadInvestor, oneLiner, logoUrl` |
+
+### Real home prices (Pricele)
+
+Prices come from official open data, so they are real and free to reuse with a credit line (the importers add it):
+
+| Country | Download | Command |
+|---|---|---|
+| 🇸🇬 Singapore | [data.gov.sg](https://data.gov.sg): search "HDB resale flat prices", download the "from Jan-2017 onwards" CSV | `node scripts/import-sg-hdb.mjs <file.csv> --count 60` |
+| 🇬🇧 England & Wales | [Price Paid Data downloads](https://www.gov.uk/government/statistical-data-sets/price-paid-data-downloads): the current-month or one-year CSV | `node scripts/import-uk-ppd.mjs <file.csv> --count 60` (`--types F` for flats only) |
+
+Each importer picks homes spread across price tiers and areas, adds them to `data/listings.json` (re-running never duplicates), and you then deploy and click **Import** on `/admin`.
+
+- **Privacy:** players see only the town/postcode district, a 100k price range and general clues. Street, house/flat number and exact price never reach the browser. The building's address is kept in the admin-only `internalRef` field to help you find a photo.
+- **Photos:** imported listings arrive **switched off** (they have no photo yet). Open each one in `/admin`, use the photo-search link in "Building (admin only)" (Geograph for the UK, Wikimedia Commons for Singapore), paste the image URL(s) with the **front of the building first**, fill in **Photo credit** (CC licences require it), and switch it on. Each wrong guess reveals the next photo and clue.
+- Photos of a specific house plus its area and price range point to one household. Flats and apartment blocks (`--types F`, and all HDB data) are the safest, because nobody can tell which flat sold.
 
 The seed content is enough for 30 days of Pricele, 12 days of Who Said It and 40 days of Unicorn.
 
