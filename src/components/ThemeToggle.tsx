@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { writeJSON } from "@/lib/storage";
 import { MoonIcon, SunIcon } from "./icons";
 
-export function ThemeToggle() {
+export function ThemeToggle({ className = "" }: { className?: string }) {
   const [dark, setDark] = useState<boolean | null>(null);
   useEffect(() => setDark(document.documentElement.classList.contains("dark")), []);
   function toggle() {
@@ -13,7 +13,7 @@ export function ThemeToggle() {
     setDark(next);
   }
   return (
-    <button onClick={toggle} aria-label="Toggle dark mode" className="icon-btn">
+    <button onClick={toggle} aria-label="Toggle dark mode" className={`icon-btn ${className}`}>
       {dark ? <SunIcon /> : <MoonIcon />}
     </button>
   );

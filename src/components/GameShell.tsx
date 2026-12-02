@@ -6,6 +6,7 @@ import { games, getGame } from "@/games/registry";
 import { GameContext } from "@/games/context";
 import type { GameContextValue, PuzzleResponse } from "@/games/types";
 import { getDay, getDayFor, recordResult, saveDay, type DayRecord } from "@/lib/stats";
+import { resultHeadline } from "@/lib/result-label";
 import { readJSON, writeJSON } from "@/lib/storage";
 import { useDayIndex } from "@/lib/hooks";
 import { Header } from "./Header";
@@ -42,19 +43,28 @@ export function GameShell({ slug }: { slug: string }) {
   const [error, setError] = useState<string | null>(null);
   const [helpOpen, setHelpOpen] = useState(false);
   const [statsOpen, setStatsOpen] = useState(false);
-  const statsTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
+  const prevDay = useRef<number | null>(null);
 
   const persist = useCallback(
-    (res: PuzzleResponse, g: unknown[], announce: boolean) => {
+    (res: PuzzleResponse, g: unknown[]) => {
       const rec: DayRecord = { date: res.date, puzzle: res.puzzle, guesses: g, result: res.result };
       saveDay(slug, rec);
-      if (res.result) {
-        recordResult(slug, rec);
-        if (announce) statsTimer.current = setTimeout(() => setStatsOpen(true), 1400);
-      }
+      if (res.result) recordResult(slug, rec);
     },
     [slug],
   );
+
+  // A tab left open past midnight should not keep yesterday's puzzle on screen.
+  useEffect(() => {
+    if (dayIndex === null) return;
+    if (prevDay.current !== null && prevDay.current !== dayIndex) {
+      setData(null);
+      setGuesses([]);
+      setError(null);
+      setStatsOpen(false);
+    }
+    prevDay.current = dayIndex;
+  }, [dayIndex]);
 
   // Load (or restore) today's puzzle.
   useEffect(() => {
@@ -68,7 +78,7 @@ export function GameShell({ slug }: { slug: string }) {
         setGuesses(g);
         setData(res);
         setError(null);
-        persist(res, g, false);
+        persist(res, g);
       })
       .catch((e) => !cancelled && setError(e.message));
     return () => {
@@ -82,7 +92,6 @@ export function GameShell({ slug }: { slug: string }) {
       setHelpOpen(true);
       writeJSON(`${slug}:seenHelp`, true);
     }
-    return () => clearTimeout(statsTimer.current);
   }, [slug]);
 
   const submit = useCallback(
@@ -97,13 +106,13 @@ export function GameShell({ slug }: { slug: string }) {
           // Midnight passed while playing.
           setGuesses([]);
           setData(res);
-          persist(res, [], false);
+          persist(res, []);
           setError("A new puzzle just dropped — here it is!");
           return;
         }
         setGuesses(next);
         setData(res);
-        persist(res, next, true);
+        persist(res, next);
       } catch (e) {
         setError((e as Error).message);
       } finally {
@@ -129,7 +138,7 @@ export function GameShell({ slug }: { slug: string }) {
 
   return (
     <>
-      <Header title={`${game.emoji} ${game.name}`} subtitle={data ? `#${data.puzzle}` : undefined} onHelp={() => setHelpOpen(true)} onStats={() => setStatsOpen(true)} />
+      <Header title={game.name} subtitle={data ? `#${data.puzzle}` : undefined} onHelp={() => setHelpOpen(true)} onStats={() => setStatsOpen(true)} />
       <main className="mx-auto max-w-xl space-y-5 px-4 pb-16 pt-4">
         {/* No banner above skill games: fast tapping near an ad invites accidental clicks. */}
         {game.group !== "skill" && <AdSlot placement="top" />}
@@ -145,14 +154,14 @@ export function GameShell({ slug }: { slug: string }) {
         ) : (
           <GameContext.Provider value={ctx}>
             <Suspense fallback={<GameSkeleton />}>
-              <Comp />
+              <Comp key={ctx.date} />
             </Suspense>
           </GameContext.Provider>
         )}
 
         {data?.result && share && (
           <section className="chunky space-y-4 p-5 text-center animate-rise">
-            <div className="text-sm font-medium text-muted">{data.result.won ? "Nailed it" : "Not today"}</div>
+            <div className="text-sm font-medium text-muted">{resultHeadline(slug, data.result)}</div>
             <Summary text={data.result.summary} className="justify-center font-display text-2xl font-semibold tabular-nums" />
             <div className="flex flex-wrap items-center justify-center gap-4">
               <ShareButton text={share} />

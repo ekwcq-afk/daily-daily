@@ -9,6 +9,8 @@ export interface GameResult {
   summary: string;
   /** Leaderboard points for the day (higher is better). */
   score: number;
+  /** "Spot on" | "You won" | "Close" | "Not today". Absent on results saved before this field. */
+  label?: string;
 }
 
 /** Response of POST /api/puzzle/<slug>. `V` is the game-specific view. */

@@ -17,7 +17,7 @@ interface Props {
 }
 
 export function Header({ title, subtitle, onHelp, onStats }: Props) {
-  const { user } = useAuth();
+  const { enabled, user } = useAuth();
   // Stats card for signed-in players: hover the logo (mouse) or tap the avatar.
   const [card, setCard] = useState<null | "logo" | "avatar">(null);
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
@@ -60,7 +60,7 @@ export function Header({ title, subtitle, onHelp, onStats }: Props) {
         <div className="min-w-0 flex-1 text-center">
           {title && (
             <>
-              <div className="truncate font-display text-[17px] font-semibold leading-tight">{title}</div>
+              <div className="truncate font-display text-[16px] font-semibold leading-tight sm:text-[17px]">{title}</div>
               {subtitle && <div className="text-[11px] font-medium tabular-nums text-muted">{subtitle}</div>}
             </>
           )}
@@ -73,7 +73,10 @@ export function Header({ title, subtitle, onHelp, onStats }: Props) {
             <button onClick={onStats} aria-label="Statistics" className="icon-btn"><ChartIcon /></button>
           )}
           <Link href="/leaderboard" aria-label="Leaderboards" className="icon-btn"><TrophyIcon /></Link>
-          <ThemeToggle />
+          {/* On a phone the theme toggle lives in the profile card (or the sign-in menu). */}
+          <span className={enabled ? "hidden sm:contents" : "contents"}>
+            <ThemeToggle />
+          </span>
           <UserMenu open={card === "avatar"} onOpen={user ? () => setCard((c) => (c === "avatar" ? null : "avatar")) : undefined} />
         </nav>
       </div>
