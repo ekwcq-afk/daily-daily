@@ -40,7 +40,12 @@ export function LoginForm() {
     e.preventDefault();
     setState("sending");
     setError(null);
-    const { error } = await getBrowserSupabase()!.auth.signInWithOtp({ email, options: { emailRedirectTo: callback(), shouldCreateUser: true } });
+    // Our own email (with the code) when the server is set up for it; otherwise Supabase's.
+    const res = await fetch("/api/auth/send-code", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email, next }) }).catch(() => null);
+    let error: { message: string } | null = null;
+    if (res?.ok) error = null;
+    else if (res && res.status !== 501) error = { message: (await res.json().catch(() => null))?.error ?? "Couldn't send the email." };
+    else error = (await getBrowserSupabase()!.auth.signInWithOtp({ email, options: { emailRedirectTo: callback(), shouldCreateUser: true } })).error;
     if (error) {
       setError(error.message);
       setState("idle");
