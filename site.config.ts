@@ -7,7 +7,7 @@ export const siteConfig = {
   /** Brand name shown in the header, titles, share text, privacy page. */
   name: "Daily Deal",
   /** Short line under the logo on the home page. */
-  tagline: "12 quick games. New puzzles every day.",
+  tagline: "Quick games. New puzzles every day.",
   /** Emoji used as the logo mark and favicon-ish touches. */
   logoEmoji: "🎲",
   /** Public URL (no trailing slash). Used in share text, sitemap, metadata. */
