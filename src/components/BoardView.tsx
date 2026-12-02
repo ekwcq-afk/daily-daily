@@ -8,7 +8,7 @@ interface Props {
   game: string;
   board: Board;
   rows: BoardRow[];
-  /** Path the tabs link to, e.g. "/leaderboard" or "/leagues/abc". */
+  /** Path the tabs link to, e.g. "/leaderboard". */
   basePath: string;
   meId?: string | null;
 }

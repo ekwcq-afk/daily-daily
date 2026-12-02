@@ -64,6 +64,14 @@ check("howold.json", { id: "string", name: "string", born: "string", photo: "str
   if (!/^\d{4}-\d{2}-\d{2}$/.test(h.photoDate ?? "") || h.photoDate <= h.born) fail(f, h, "photoDate must be YYYY-MM-DD, after the birth date");
 });
 
+check("crowdguess.json", { id: "string", question: "string", answer: "number", source: "string" }, (q, f) => {
+  if (q.answer < 0 || q.answer > 100) fail(f, q, "answer must be 0–100");
+});
+
+check("halfway.json", { id: "string", a: "object", b: "object" }, (p, f) => {
+  if (Math.abs(p.a.year - p.b.year) < 20) fail(f, p, "events should be at least 20 years apart");
+});
+
 if (problems) {
   console.error(`\n${problems} problem(s)`);
   process.exit(1);

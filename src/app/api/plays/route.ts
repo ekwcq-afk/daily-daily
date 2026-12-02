@@ -1,3 +1,5 @@
+import { revalidateTag } from "next/cache";
+import { boardTag } from "@/lib/leaderboard";
 import { NextResponse } from "next/server";
 import { siteConfig } from "@config";
 import { getUser } from "@/lib/supabase/server";
@@ -62,7 +64,10 @@ export async function POST(req: Request) {
       guess_count: guesses.length,
       bucket: evaluated.result.bucket,
     });
-    if (!error) r("saved");
+    if (!error) {
+      r("saved");
+      revalidateTag(boardTag(game.slug));
+    }
     else if (error.code === "23505") r("duplicate");
     else {
       console.error("plays insert", error);

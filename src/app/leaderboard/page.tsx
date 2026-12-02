@@ -17,7 +17,6 @@ export default async function LeaderboardPage({ searchParams }: { searchParams: 
     <Page>
       <div className="mb-5 flex items-end justify-between gap-3">
         <h1 className="font-display text-3xl font-semibold tracking-tight">Leaderboards</h1>
-        <Link href="/leagues" className="text-sm font-medium text-muted underline-offset-4 hover:text-ink hover:underline">Friend leagues</Link>
       </div>
       <BoardView game={game} board={board} rows={rows} basePath="/leaderboard" meId={user?.id} />
       {!user && (

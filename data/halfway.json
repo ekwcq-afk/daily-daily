@@ -1,0 +1,3302 @@
+[
+ {
+  "id": "h001",
+  "a": {
+   "event": "The US Declaration of Independence",
+   "year": 1776
+  },
+  "b": {
+   "event": "The Korean War armistice",
+   "year": 1953
+  }
+ },
+ {
+  "id": "h002",
+  "a": {
+   "event": "Roger Bannister runs the first sub-4-minute mile",
+   "year": 1954
+  },
+  "b": {
+   "event": "The Great Fire of London",
+   "year": 1666
+  }
+ },
+ {
+  "id": "h003",
+  "a": {
+   "event": "The first Tour de France",
+   "year": 1903
+  },
+  "b": {
+   "event": "The Golden Gate Bridge opens",
+   "year": 1937
+  }
+ },
+ {
+  "id": "h004",
+  "a": {
+   "event": "The Vietnam War ends (fall of Saigon)",
+   "year": 1975
+  },
+  "b": {
+   "event": "Dolly the sheep is cloned (born)",
+   "year": 1996
+  }
+ },
+ {
+  "id": "h005",
+  "a": {
+   "event": "The first Academy Awards ceremony",
+   "year": 1929
+  },
+  "b": {
+   "event": "The first text message is sent",
+   "year": 1992
+  }
+ },
+ {
+  "id": "h006",
+  "a": {
+   "event": "Queen Elizabeth II is crowned",
+   "year": 1953
+  },
+  "b": {
+   "event": "The Panama Canal opens",
+   "year": 1914
+  }
+ },
+ {
+  "id": "h007",
+  "a": {
+   "event": "The Mona Lisa is stolen from the Louvre",
+   "year": 1911
+  },
+  "b": {
+   "event": "The California Gold Rush begins",
+   "year": 1848
+  }
+ },
+ {
+  "id": "h008",
+  "a": {
+   "event": "Amazon is founded",
+   "year": 1994
+  },
+  "b": {
+   "event": "The Mayflower lands at Plymouth",
+   "year": 1620
+  }
+ },
+ {
+  "id": "h009",
+  "a": {
+   "event": "Columbus reaches the Americas",
+   "year": 1492
+  },
+  "b": {
+   "event": "The first PlayStation launches in Japan",
+   "year": 1994
+  }
+ },
+ {
+  "id": "h010",
+  "a": {
+   "event": "Instagram launches",
+   "year": 2010
+  },
+  "b": {
+   "event": "The Berlin Wall falls",
+   "year": 1989
+  }
+ },
+ {
+  "id": "h011",
+  "a": {
+   "event": "The World Wide Web is invented",
+   "year": 1989
+  },
+  "b": {
+   "event": "The first Olympic Games of the modern era (Athens)",
+   "year": 1896
+  }
+ },
+ {
+  "id": "h012",
+  "a": {
+   "event": "The Beatles break up",
+   "year": 1970
+  },
+  "b": {
+   "event": "Hong Kong is handed back to China",
+   "year": 1997
+  }
+ },
+ {
+  "id": "h013",
+  "a": {
+   "event": "YouTube launches",
+   "year": 2005
+  },
+  "b": {
+   "event": "The Empire State Building opens",
+   "year": 1931
+  }
+ },
+ {
+  "id": "h014",
+  "a": {
+   "event": "World War I begins",
+   "year": 1914
+  },
+  "b": {
+   "event": "The first Harry Potter book",
+   "year": 1997
+  }
+ },
+ {
+  "id": "h015",
+  "a": {
+   "event": "The first Star Wars film",
+   "year": 1977
+  },
+  "b": {
+   "event": "Queen Elizabeth II dies",
+   "year": 2022
+  }
+ },
+ {
+  "id": "h016",
+  "a": {
+   "event": "Windows 95 is released",
+   "year": 1995
+  },
+  "b": {
+   "event": "The UK votes for Brexit",
+   "year": 2016
+  }
+ },
+ {
+  "id": "h017",
+  "a": {
+   "event": "The Mayflower lands at Plymouth",
+   "year": 1620
+  },
+  "b": {
+   "event": "Twitter launches",
+   "year": 2006
+  }
+ },
+ {
+  "id": "h018",
+  "a": {
+   "event": "Edison's light bulb patent",
+   "year": 1880
+  },
+  "b": {
+   "event": "Titanic (the film) is released",
+   "year": 1997
+  }
+ },
+ {
+  "id": "h019",
+  "a": {
+   "event": "JFK is assassinated",
+   "year": 1963
+  },
+  "b": {
+   "event": "The Simpsons premieres as a series",
+   "year": 1989
+  }
+ },
+ {
+  "id": "h020",
+  "a": {
+   "event": "The Channel Tunnel opens",
+   "year": 1994
+  },
+  "b": {
+   "event": "Shakespeare dies",
+   "year": 1616
+  }
+ },
+ {
+  "id": "h021",
+  "a": {
+   "event": "Disneyland opens",
+   "year": 1955
+  },
+  "b": {
+   "event": "The first text message is sent",
+   "year": 1992
+  }
+ },
+ {
+  "id": "h022",
+  "a": {
+   "event": "Napoleon is defeated at Waterloo",
+   "year": 1815
+  },
+  "b": {
+   "event": "Michael Jackson's Thriller is released",
+   "year": 1982
+  }
+ },
+ {
+  "id": "h023",
+  "a": {
+   "event": "Instagram launches",
+   "year": 2010
+  },
+  "b": {
+   "event": "Penicillin is discovered",
+   "year": 1928
+  }
+ },
+ {
+  "id": "h024",
+  "a": {
+   "event": "Elvis Presley dies",
+   "year": 1977
+  },
+  "b": {
+   "event": "The Gutenberg Bible is printed (about)",
+   "year": 1455
+  }
+ },
+ {
+  "id": "h025",
+  "a": {
+   "event": "The Mayflower lands at Plymouth",
+   "year": 1620
+  },
+  "b": {
+   "event": "The telephone is patented by Bell",
+   "year": 1876
+  }
+ },
+ {
+  "id": "h026",
+  "a": {
+   "event": "Netflix is founded",
+   "year": 1997
+  },
+  "b": {
+   "event": "Sputnik, the first satellite, is launched",
+   "year": 1957
+  }
+ },
+ {
+  "id": "h027",
+  "a": {
+   "event": "Charles Darwin publishes On the Origin of Species",
+   "year": 1859
+  },
+  "b": {
+   "event": "The first Model T Ford",
+   "year": 1908
+  }
+ },
+ {
+  "id": "h028",
+  "a": {
+   "event": "The Golden Gate Bridge opens",
+   "year": 1937
+  },
+  "b": {
+   "event": "The first PlayStation launches in Japan",
+   "year": 1994
+  }
+ },
+ {
+  "id": "h029",
+  "a": {
+   "event": "The US buys Alaska",
+   "year": 1867
+  },
+  "b": {
+   "event": "Women win the vote in the US (19th Amendment)",
+   "year": 1920
+  }
+ },
+ {
+  "id": "h030",
+  "a": {
+   "event": "The first Olympic Games of the modern era (Athens)",
+   "year": 1896
+  },
+  "b": {
+   "event": "Avatar (the first film) is released",
+   "year": 2009
+  }
+ },
+ {
+  "id": "h031",
+  "a": {
+   "event": "The Wizard of Oz (the film) is released",
+   "year": 1939
+  },
+  "b": {
+   "event": "Hong Kong is handed back to China",
+   "year": 1997
+  }
+ },
+ {
+  "id": "h032",
+  "a": {
+   "event": "The Hubble Space Telescope launches",
+   "year": 1990
+  },
+  "b": {
+   "event": "Napoleon is defeated at Waterloo",
+   "year": 1815
+  }
+ },
+ {
+  "id": "h033",
+  "a": {
+   "event": "Princess Diana dies",
+   "year": 1997
+  },
+  "b": {
+   "event": "The first atomic bomb is used (Hiroshima)",
+   "year": 1945
+  }
+ },
+ {
+  "id": "h034",
+  "a": {
+   "event": "World War II ends",
+   "year": 1945
+  },
+  "b": {
+   "event": "Pokémon Red and Green launch in Japan",
+   "year": 1996
+  }
+ },
+ {
+  "id": "h035",
+  "a": {
+   "event": "Bitcoin's first block is mined",
+   "year": 2009
+  },
+  "b": {
+   "event": "The Suez Canal opens",
+   "year": 1869
+  }
+ },
+ {
+  "id": "h036",
+  "a": {
+   "event": "World War I begins",
+   "year": 1914
+  },
+  "b": {
+   "event": "Nelson Mandela is released from prison",
+   "year": 1990
+  }
+ },
+ {
+  "id": "h037",
+  "a": {
+   "event": "The first Super Bowl",
+   "year": 1967
+  },
+  "b": {
+   "event": "Minecraft is first released publicly",
+   "year": 2009
+  }
+ },
+ {
+  "id": "h038",
+  "a": {
+   "event": "The September 11 attacks",
+   "year": 2001
+  },
+  "b": {
+   "event": "Martin Luther King Jr.'s \"I Have a Dream\" speech",
+   "year": 1963
+  }
+ },
+ {
+  "id": "h039",
+  "a": {
+   "event": "Sputnik, the first satellite, is launched",
+   "year": 1957
+  },
+  "b": {
+   "event": "The Panama Canal opens",
+   "year": 1914
+  }
+ },
+ {
+  "id": "h040",
+  "a": {
+   "event": "Windows 95 is released",
+   "year": 1995
+  },
+  "b": {
+   "event": "The first Mickey Mouse cartoon, Steamboat Willie",
+   "year": 1928
+  }
+ },
+ {
+  "id": "h041",
+  "a": {
+   "event": "The Wizard of Oz (the film) is released",
+   "year": 1939
+  },
+  "b": {
+   "event": "The French Revolution begins",
+   "year": 1789
+  }
+ },
+ {
+  "id": "h042",
+  "a": {
+   "event": "Napoleon is defeated at Waterloo",
+   "year": 1815
+  },
+  "b": {
+   "event": "Google is founded",
+   "year": 1998
+  }
+ },
+ {
+  "id": "h043",
+  "a": {
+   "event": "The first Jurassic Park film",
+   "year": 1993
+  },
+  "b": {
+   "event": "The first Moon landing",
+   "year": 1969
+  }
+ },
+ {
+  "id": "h044",
+  "a": {
+   "event": "Hong Kong is handed back to China",
+   "year": 1997
+  },
+  "b": {
+   "event": "The telephone is patented by Bell",
+   "year": 1876
+  }
+ },
+ {
+  "id": "h045",
+  "a": {
+   "event": "The World Wide Web is invented",
+   "year": 1989
+  },
+  "b": {
+   "event": "The American Civil War ends",
+   "year": 1865
+  }
+ },
+ {
+  "id": "h046",
+  "a": {
+   "event": "The California Gold Rush begins",
+   "year": 1848
+  },
+  "b": {
+   "event": "World War I begins",
+   "year": 1914
+  }
+ },
+ {
+  "id": "h047",
+  "a": {
+   "event": "Yuri Gagarin becomes the first person in space",
+   "year": 1961
+  },
+  "b": {
+   "event": "TikTok launches internationally",
+   "year": 2017
+  }
+ },
+ {
+  "id": "h048",
+  "a": {
+   "event": "The Statue of Liberty is dedicated",
+   "year": 1886
+  },
+  "b": {
+   "event": "The Gutenberg Bible is printed (about)",
+   "year": 1455
+  }
+ },
+ {
+  "id": "h049",
+  "a": {
+   "event": "The Panama Canal opens",
+   "year": 1914
+  },
+  "b": {
+   "event": "The Hubble Space Telescope launches",
+   "year": 1990
+  }
+ },
+ {
+  "id": "h050",
+  "a": {
+   "event": "Netflix is founded",
+   "year": 1997
+  },
+  "b": {
+   "event": "The first Model T Ford",
+   "year": 1908
+  }
+ },
+ {
+  "id": "h051",
+  "a": {
+   "event": "The first Game Boy launches in Japan",
+   "year": 1989
+  },
+  "b": {
+   "event": "Magna Carta is sealed",
+   "year": 1215
+  }
+ },
+ {
+  "id": "h052",
+  "a": {
+   "event": "Avatar (the first film) is released",
+   "year": 2009
+  },
+  "b": {
+   "event": "The American Civil War ends",
+   "year": 1865
+  }
+ },
+ {
+  "id": "h053",
+  "a": {
+   "event": "The Suez Canal opens",
+   "year": 1869
+  },
+  "b": {
+   "event": "The first Jurassic Park film",
+   "year": 1993
+  }
+ },
+ {
+  "id": "h054",
+  "a": {
+   "event": "The US Declaration of Independence",
+   "year": 1776
+  },
+  "b": {
+   "event": "The Mayflower lands at Plymouth",
+   "year": 1620
+  }
+ },
+ {
+  "id": "h055",
+  "a": {
+   "event": "The first Harry Potter book",
+   "year": 1997
+  },
+  "b": {
+   "event": "The first atomic bomb is used (Hiroshima)",
+   "year": 1945
+  }
+ },
+ {
+  "id": "h056",
+  "a": {
+   "event": "Woodstock music festival",
+   "year": 1969
+  },
+  "b": {
+   "event": "The first Olympic Games of the modern era (Athens)",
+   "year": 1896
+  }
+ },
+ {
+  "id": "h057",
+  "a": {
+   "event": "The first Model T Ford",
+   "year": 1908
+  },
+  "b": {
+   "event": "The Space Shuttle's first flight",
+   "year": 1981
+  }
+ },
+ {
+  "id": "h058",
+  "a": {
+   "event": "Napoleon is defeated at Waterloo",
+   "year": 1815
+  },
+  "b": {
+   "event": "Dolly the sheep is cloned (born)",
+   "year": 1996
+  }
+ },
+ {
+  "id": "h059",
+  "a": {
+   "event": "The Gutenberg Bible is printed (about)",
+   "year": 1455
+  },
+  "b": {
+   "event": "The Eiffel Tower opens",
+   "year": 1889
+  }
+ },
+ {
+  "id": "h060",
+  "a": {
+   "event": "The Great Fire of London",
+   "year": 1666
+  },
+  "b": {
+   "event": "Amazon is founded",
+   "year": 1994
+  }
+ },
+ {
+  "id": "h061",
+  "a": {
+   "event": "Barack Obama is first elected president",
+   "year": 2008
+  },
+  "b": {
+   "event": "The first Live Aid concert",
+   "year": 1985
+  }
+ },
+ {
+  "id": "h062",
+  "a": {
+   "event": "The Mona Lisa is stolen from the Louvre",
+   "year": 1911
+  },
+  "b": {
+   "event": "Queen Elizabeth II dies",
+   "year": 2022
+  }
+ },
+ {
+  "id": "h063",
+  "a": {
+   "event": "The Suez Canal opens",
+   "year": 1869
+  },
+  "b": {
+   "event": "The Soviet Union dissolves",
+   "year": 1991
+  }
+ },
+ {
+  "id": "h064",
+  "a": {
+   "event": "The French Revolution begins",
+   "year": 1789
+  },
+  "b": {
+   "event": "The first human heart transplant",
+   "year": 1967
+  }
+ },
+ {
+  "id": "h065",
+  "a": {
+   "event": "Mozart is born",
+   "year": 1756
+  },
+  "b": {
+   "event": "The Channel Tunnel opens",
+   "year": 1994
+  }
+ },
+ {
+  "id": "h066",
+  "a": {
+   "event": "Instagram launches",
+   "year": 2010
+  },
+  "b": {
+   "event": "Roger Bannister runs the first sub-4-minute mile",
+   "year": 1954
+  }
+ },
+ {
+  "id": "h067",
+  "a": {
+   "event": "The UK votes for Brexit",
+   "year": 2016
+  },
+  "b": {
+   "event": "Friends premieres",
+   "year": 1994
+  }
+ },
+ {
+  "id": "h068",
+  "a": {
+   "event": "The Gutenberg Bible is printed (about)",
+   "year": 1455
+  },
+  "b": {
+   "event": "Wikipedia launches",
+   "year": 2001
+  }
+ },
+ {
+  "id": "h069",
+  "a": {
+   "event": "Shakespeare dies",
+   "year": 1616
+  },
+  "b": {
+   "event": "The Eiffel Tower opens",
+   "year": 1889
+  }
+ },
+ {
+  "id": "h070",
+  "a": {
+   "event": "The Wright brothers' first flight",
+   "year": 1903
+  },
+  "b": {
+   "event": "The first iPhone is released",
+   "year": 2007
+  }
+ },
+ {
+  "id": "h071",
+  "a": {
+   "event": "Apple is founded",
+   "year": 1976
+  },
+  "b": {
+   "event": "The first Mickey Mouse cartoon, Steamboat Willie",
+   "year": 1928
+  }
+ },
+ {
+  "id": "h072",
+  "a": {
+   "event": "Mount Everest is first climbed",
+   "year": 1953
+  },
+  "b": {
+   "event": "The Suez Canal opens",
+   "year": 1869
+  }
+ },
+ {
+  "id": "h073",
+  "a": {
+   "event": "The first Star Wars film",
+   "year": 1977
+  },
+  "b": {
+   "event": "The first Olympic Games of the modern era (Athens)",
+   "year": 1896
+  }
+ },
+ {
+  "id": "h074",
+  "a": {
+   "event": "The September 11 attacks",
+   "year": 2001
+  },
+  "b": {
+   "event": "Elvis Presley dies",
+   "year": 1977
+  }
+ },
+ {
+  "id": "h075",
+  "a": {
+   "event": "Edison's light bulb patent",
+   "year": 1880
+  },
+  "b": {
+   "event": "The Beatles break up",
+   "year": 1970
+  }
+ },
+ {
+  "id": "h076",
+  "a": {
+   "event": "Charles Darwin publishes On the Origin of Species",
+   "year": 1859
+  },
+  "b": {
+   "event": "YouTube launches",
+   "year": 2005
+  }
+ },
+ {
+  "id": "h077",
+  "a": {
+   "event": "The first Model T Ford",
+   "year": 1908
+  },
+  "b": {
+   "event": "The first Toy Story film (Pixar's first feature)",
+   "year": 1995
+  }
+ },
+ {
+  "id": "h078",
+  "a": {
+   "event": "The first Moon landing",
+   "year": 1969
+  },
+  "b": {
+   "event": "Usain Bolt sets the 100 m world record (9.58)",
+   "year": 2009
+  }
+ },
+ {
+  "id": "h079",
+  "a": {
+   "event": "The California Gold Rush begins",
+   "year": 1848
+  },
+  "b": {
+   "event": "The Nintendo Entertainment System launches in North America",
+   "year": 1985
+  }
+ },
+ {
+  "id": "h080",
+  "a": {
+   "event": "The Great Fire of London",
+   "year": 1666
+  },
+  "b": {
+   "event": "The Space Shuttle's first flight",
+   "year": 1981
+  }
+ },
+ {
+  "id": "h081",
+  "a": {
+   "event": "Friends premieres",
+   "year": 1994
+  },
+  "b": {
+   "event": "Napoleon is defeated at Waterloo",
+   "year": 1815
+  }
+ },
+ {
+  "id": "h082",
+  "a": {
+   "event": "The Golden Gate Bridge opens",
+   "year": 1937
+  },
+  "b": {
+   "event": "Bitcoin's first block is mined",
+   "year": 2009
+  }
+ },
+ {
+  "id": "h083",
+  "a": {
+   "event": "Michael Jordan's first NBA season",
+   "year": 1984
+  },
+  "b": {
+   "event": "Yuri Gagarin becomes the first person in space",
+   "year": 1961
+  }
+ },
+ {
+  "id": "h084",
+  "a": {
+   "event": "The UK votes for Brexit",
+   "year": 2016
+  },
+  "b": {
+   "event": "Disneyland opens",
+   "year": 1955
+  }
+ },
+ {
+  "id": "h085",
+  "a": {
+   "event": "The first Toy Story film (Pixar's first feature)",
+   "year": 1995
+  },
+  "b": {
+   "event": "The US buys Alaska",
+   "year": 1867
+  }
+ },
+ {
+  "id": "h086",
+  "a": {
+   "event": "Abraham Lincoln is assassinated",
+   "year": 1865
+  },
+  "b": {
+   "event": "Instagram launches",
+   "year": 2010
+  }
+ },
+ {
+  "id": "h087",
+  "a": {
+   "event": "Facebook launches",
+   "year": 2004
+  },
+  "b": {
+   "event": "The first Moon landing",
+   "year": 1969
+  }
+ },
+ {
+  "id": "h088",
+  "a": {
+   "event": "The American Civil War ends",
+   "year": 1865
+  },
+  "b": {
+   "event": "The first Super Bowl",
+   "year": 1967
+  }
+ },
+ {
+  "id": "h089",
+  "a": {
+   "event": "The French Revolution begins",
+   "year": 1789
+  },
+  "b": {
+   "event": "Mozart is born",
+   "year": 1756
+  }
+ },
+ {
+  "id": "h090",
+  "a": {
+   "event": "The first Olympic Games of the modern era (Athens)",
+   "year": 1896
+  },
+  "b": {
+   "event": "The Vietnam War ends (fall of Saigon)",
+   "year": 1975
+  }
+ },
+ {
+  "id": "h091",
+  "a": {
+   "event": "Martin Luther King Jr.'s \"I Have a Dream\" speech",
+   "year": 1963
+  },
+  "b": {
+   "event": "The COVID-19 pandemic is declared",
+   "year": 2020
+  }
+ },
+ {
+  "id": "h092",
+  "a": {
+   "event": "Magna Carta is sealed",
+   "year": 1215
+  },
+  "b": {
+   "event": "Minecraft is first released publicly",
+   "year": 2009
+  }
+ },
+ {
+  "id": "h093",
+  "a": {
+   "event": "Abraham Lincoln is assassinated",
+   "year": 1865
+  },
+  "b": {
+   "event": "Roger Bannister runs the first sub-4-minute mile",
+   "year": 1954
+  }
+ },
+ {
+  "id": "h094",
+  "a": {
+   "event": "The first Tour de France",
+   "year": 1903
+  },
+  "b": {
+   "event": "The Nintendo Entertainment System launches in North America",
+   "year": 1985
+  }
+ },
+ {
+  "id": "h095",
+  "a": {
+   "event": "The Titanic sinks",
+   "year": 1912
+  },
+  "b": {
+   "event": "The Suez Canal opens",
+   "year": 1869
+  }
+ },
+ {
+  "id": "h096",
+  "a": {
+   "event": "The Wright brothers' first flight",
+   "year": 1903
+  },
+  "b": {
+   "event": "Pokémon Red and Green launch in Japan",
+   "year": 1996
+  }
+ },
+ {
+  "id": "h097",
+  "a": {
+   "event": "Apple is founded",
+   "year": 1976
+  },
+  "b": {
+   "event": "Penicillin is discovered",
+   "year": 1928
+  }
+ },
+ {
+  "id": "h098",
+  "a": {
+   "event": "The Channel Tunnel opens",
+   "year": 1994
+  },
+  "b": {
+   "event": "The Panama Canal opens",
+   "year": 1914
+  }
+ },
+ {
+  "id": "h099",
+  "a": {
+   "event": "YouTube launches",
+   "year": 2005
+  },
+  "b": {
+   "event": "The first email is sent",
+   "year": 1971
+  }
+ },
+ {
+  "id": "h100",
+  "a": {
+   "event": "The Battle of Hastings",
+   "year": 1066
+  },
+  "b": {
+   "event": "Dolly the sheep is cloned (born)",
+   "year": 1996
+  }
+ },
+ {
+  "id": "h101",
+  "a": {
+   "event": "The first Harry Potter book",
+   "year": 1997
+  },
+  "b": {
+   "event": "Elvis Presley dies",
+   "year": 1977
+  }
+ },
+ {
+  "id": "h102",
+  "a": {
+   "event": "The Soviet Union dissolves",
+   "year": 1991
+  },
+  "b": {
+   "event": "The Titanic sinks",
+   "year": 1912
+  }
+ },
+ {
+  "id": "h103",
+  "a": {
+   "event": "The Golden Gate Bridge opens",
+   "year": 1937
+  },
+  "b": {
+   "event": "Magna Carta is sealed",
+   "year": 1215
+  }
+ },
+ {
+  "id": "h104",
+  "a": {
+   "event": "The Vietnam War ends (fall of Saigon)",
+   "year": 1975
+  },
+  "b": {
+   "event": "Roger Bannister runs the first sub-4-minute mile",
+   "year": 1954
+  }
+ },
+ {
+  "id": "h105",
+  "a": {
+   "event": "Yuri Gagarin becomes the first person in space",
+   "year": 1961
+  },
+  "b": {
+   "event": "Friends premieres",
+   "year": 1994
+  }
+ },
+ {
+  "id": "h106",
+  "a": {
+   "event": "Bitcoin's first block is mined",
+   "year": 2009
+  },
+  "b": {
+   "event": "The Sydney Opera House opens",
+   "year": 1973
+  }
+ },
+ {
+  "id": "h107",
+  "a": {
+   "event": "The first Game Boy launches in Japan",
+   "year": 1989
+  },
+  "b": {
+   "event": "The Suez Canal opens",
+   "year": 1869
+  }
+ },
+ {
+  "id": "h108",
+  "a": {
+   "event": "The first human heart transplant",
+   "year": 1967
+  },
+  "b": {
+   "event": "The World Wide Web is invented",
+   "year": 1989
+  }
+ },
+ {
+  "id": "h109",
+  "a": {
+   "event": "The first Tour de France",
+   "year": 1903
+  },
+  "b": {
+   "event": "Sputnik, the first satellite, is launched",
+   "year": 1957
+  }
+ },
+ {
+  "id": "h110",
+  "a": {
+   "event": "The first Super Bowl",
+   "year": 1967
+  },
+  "b": {
+   "event": "The Hubble Space Telescope launches",
+   "year": 1990
+  }
+ },
+ {
+  "id": "h111",
+  "a": {
+   "event": "Martin Luther King Jr.'s \"I Have a Dream\" speech",
+   "year": 1963
+  },
+  "b": {
+   "event": "The first Model T Ford",
+   "year": 1908
+  }
+ },
+ {
+  "id": "h112",
+  "a": {
+   "event": "Charles Darwin publishes On the Origin of Species",
+   "year": 1859
+  },
+  "b": {
+   "event": "Apple is founded",
+   "year": 1976
+  }
+ },
+ {
+  "id": "h113",
+  "a": {
+   "event": "Bitcoin's first block is mined",
+   "year": 2009
+  },
+  "b": {
+   "event": "The first Mickey Mouse cartoon, Steamboat Willie",
+   "year": 1928
+  }
+ },
+ {
+  "id": "h114",
+  "a": {
+   "event": "The first iPhone is released",
+   "year": 2007
+  },
+  "b": {
+   "event": "Women win the vote in the US (19th Amendment)",
+   "year": 1920
+  }
+ },
+ {
+  "id": "h115",
+  "a": {
+   "event": "The US buys Alaska",
+   "year": 1867
+  },
+  "b": {
+   "event": "The Mayflower lands at Plymouth",
+   "year": 1620
+  }
+ },
+ {
+  "id": "h116",
+  "a": {
+   "event": "The Golden Gate Bridge opens",
+   "year": 1937
+  },
+  "b": {
+   "event": "The Statue of Liberty is dedicated",
+   "year": 1886
+  }
+ },
+ {
+  "id": "h117",
+  "a": {
+   "event": "The Titanic sinks",
+   "year": 1912
+  },
+  "b": {
+   "event": "Woodstock music festival",
+   "year": 1969
+  }
+ },
+ {
+  "id": "h118",
+  "a": {
+   "event": "The California Gold Rush begins",
+   "year": 1848
+  },
+  "b": {
+   "event": "JFK is assassinated",
+   "year": 1963
+  }
+ },
+ {
+  "id": "h119",
+  "a": {
+   "event": "World War I begins",
+   "year": 1914
+  },
+  "b": {
+   "event": "The Chernobyl disaster",
+   "year": 1986
+  }
+ },
+ {
+  "id": "h120",
+  "a": {
+   "event": "Michael Jordan's first NBA season",
+   "year": 1984
+  },
+  "b": {
+   "event": "Instagram launches",
+   "year": 2010
+  }
+ },
+ {
+  "id": "h121",
+  "a": {
+   "event": "The first Academy Awards ceremony",
+   "year": 1929
+  },
+  "b": {
+   "event": "The first Star Wars film",
+   "year": 1977
+  }
+ },
+ {
+  "id": "h122",
+  "a": {
+   "event": "The first Harry Potter book",
+   "year": 1997
+  },
+  "b": {
+   "event": "Microsoft is founded",
+   "year": 1975
+  }
+ },
+ {
+  "id": "h123",
+  "a": {
+   "event": "The Gutenberg Bible is printed (about)",
+   "year": 1455
+  },
+  "b": {
+   "event": "The first PlayStation launches in Japan",
+   "year": 1994
+  }
+ },
+ {
+  "id": "h124",
+  "a": {
+   "event": "The first Game Boy launches in Japan",
+   "year": 1989
+  },
+  "b": {
+   "event": "The Golden Gate Bridge opens",
+   "year": 1937
+  }
+ },
+ {
+  "id": "h125",
+  "a": {
+   "event": "Abraham Lincoln is assassinated",
+   "year": 1865
+  },
+  "b": {
+   "event": "The Wright brothers' first flight",
+   "year": 1903
+  }
+ },
+ {
+  "id": "h126",
+  "a": {
+   "event": "Shakespeare dies",
+   "year": 1616
+  },
+  "b": {
+   "event": "Friends premieres",
+   "year": 1994
+  }
+ },
+ {
+  "id": "h127",
+  "a": {
+   "event": "The Simpsons premieres as a series",
+   "year": 1989
+  },
+  "b": {
+   "event": "The Mayflower lands at Plymouth",
+   "year": 1620
+  }
+ },
+ {
+  "id": "h128",
+  "a": {
+   "event": "Apple is founded",
+   "year": 1976
+  },
+  "b": {
+   "event": "Roger Bannister runs the first sub-4-minute mile",
+   "year": 1954
+  }
+ },
+ {
+  "id": "h129",
+  "a": {
+   "event": "The Titanic sinks",
+   "year": 1912
+  },
+  "b": {
+   "event": "The first Moon landing",
+   "year": 1969
+  }
+ },
+ {
+  "id": "h130",
+  "a": {
+   "event": "The Sydney Opera House opens",
+   "year": 1973
+  },
+  "b": {
+   "event": "The Suez Canal opens",
+   "year": 1869
+  }
+ },
+ {
+  "id": "h131",
+  "a": {
+   "event": "Beethoven dies",
+   "year": 1827
+  },
+  "b": {
+   "event": "Edison's light bulb patent",
+   "year": 1880
+  }
+ },
+ {
+  "id": "h132",
+  "a": {
+   "event": "Woodstock music festival",
+   "year": 1969
+  },
+  "b": {
+   "event": "Minecraft is first released publicly",
+   "year": 2009
+  }
+ },
+ {
+  "id": "h133",
+  "a": {
+   "event": "Mozart is born",
+   "year": 1756
+  },
+  "b": {
+   "event": "Abraham Lincoln is assassinated",
+   "year": 1865
+  }
+ },
+ {
+  "id": "h134",
+  "a": {
+   "event": "Shakespeare dies",
+   "year": 1616
+  },
+  "b": {
+   "event": "The first Super Bowl",
+   "year": 1967
+  }
+ },
+ {
+  "id": "h135",
+  "a": {
+   "event": "Sputnik, the first satellite, is launched",
+   "year": 1957
+  },
+  "b": {
+   "event": "Usain Bolt sets the 100 m world record (9.58)",
+   "year": 2009
+  }
+ },
+ {
+  "id": "h136",
+  "a": {
+   "event": "Avatar (the first film) is released",
+   "year": 2009
+  },
+  "b": {
+   "event": "The Space Shuttle's first flight",
+   "year": 1981
+  }
+ },
+ {
+  "id": "h137",
+  "a": {
+   "event": "YouTube launches",
+   "year": 2005
+  },
+  "b": {
+   "event": "Mount Everest is first climbed",
+   "year": 1953
+  }
+ },
+ {
+  "id": "h138",
+  "a": {
+   "event": "The Wright brothers' first flight",
+   "year": 1903
+  },
+  "b": {
+   "event": "Martin Luther King Jr.'s \"I Have a Dream\" speech",
+   "year": 1963
+  }
+ },
+ {
+  "id": "h139",
+  "a": {
+   "event": "JFK is assassinated",
+   "year": 1963
+  },
+  "b": {
+   "event": "Titanic (the film) is released",
+   "year": 1997
+  }
+ },
+ {
+  "id": "h140",
+  "a": {
+   "event": "The first Model T Ford",
+   "year": 1908
+  },
+  "b": {
+   "event": "The American Civil War ends",
+   "year": 1865
+  }
+ },
+ {
+  "id": "h141",
+  "a": {
+   "event": "The Nintendo Entertainment System launches in North America",
+   "year": 1985
+  },
+  "b": {
+   "event": "Yuri Gagarin becomes the first person in space",
+   "year": 1961
+  }
+ },
+ {
+  "id": "h142",
+  "a": {
+   "event": "Edison's light bulb patent",
+   "year": 1880
+  },
+  "b": {
+   "event": "The Panama Canal opens",
+   "year": 1914
+  }
+ },
+ {
+  "id": "h143",
+  "a": {
+   "event": "The Vietnam War ends (fall of Saigon)",
+   "year": 1975
+  },
+  "b": {
+   "event": "Windows 95 is released",
+   "year": 1995
+  }
+ },
+ {
+  "id": "h144",
+  "a": {
+   "event": "Pokémon Red and Green launch in Japan",
+   "year": 1996
+  },
+  "b": {
+   "event": "Mozart is born",
+   "year": 1756
+  }
+ },
+ {
+  "id": "h145",
+  "a": {
+   "event": "The first Jurassic Park film",
+   "year": 1993
+  },
+  "b": {
+   "event": "World War I begins",
+   "year": 1914
+  }
+ },
+ {
+  "id": "h146",
+  "a": {
+   "event": "Wikipedia launches",
+   "year": 2001
+  },
+  "b": {
+   "event": "The first Academy Awards ceremony",
+   "year": 1929
+  }
+ },
+ {
+  "id": "h147",
+  "a": {
+   "event": "Women win the vote in the US (19th Amendment)",
+   "year": 1920
+  },
+  "b": {
+   "event": "The Chernobyl disaster",
+   "year": 1986
+  }
+ },
+ {
+  "id": "h148",
+  "a": {
+   "event": "Sputnik, the first satellite, is launched",
+   "year": 1957
+  },
+  "b": {
+   "event": "Minecraft is first released publicly",
+   "year": 2009
+  }
+ },
+ {
+  "id": "h149",
+  "a": {
+   "event": "The Gutenberg Bible is printed (about)",
+   "year": 1455
+  },
+  "b": {
+   "event": "The first McDonald's franchise opens (Des Plaines)",
+   "year": 1955
+  }
+ },
+ {
+  "id": "h150",
+  "a": {
+   "event": "The first FIFA World Cup",
+   "year": 1930
+  },
+  "b": {
+   "event": "The American Civil War ends",
+   "year": 1865
+  }
+ },
+ {
+  "id": "h151",
+  "a": {
+   "event": "The Panama Canal opens",
+   "year": 1914
+  },
+  "b": {
+   "event": "The telephone is patented by Bell",
+   "year": 1876
+  }
+ },
+ {
+  "id": "h152",
+  "a": {
+   "event": "The Beatles break up",
+   "year": 1970
+  },
+  "b": {
+   "event": "Napoleon is defeated at Waterloo",
+   "year": 1815
+  }
+ },
+ {
+  "id": "h153",
+  "a": {
+   "event": "The first Olympic Games of the modern era (Athens)",
+   "year": 1896
+  },
+  "b": {
+   "event": "The September 11 attacks",
+   "year": 2001
+  }
+ },
+ {
+  "id": "h154",
+  "a": {
+   "event": "The Hubble Space Telescope launches",
+   "year": 1990
+  },
+  "b": {
+   "event": "The Titanic sinks",
+   "year": 1912
+  }
+ },
+ {
+  "id": "h155",
+  "a": {
+   "event": "Columbus reaches the Americas",
+   "year": 1492
+  },
+  "b": {
+   "event": "The first atomic bomb is used (Hiroshima)",
+   "year": 1945
+  }
+ },
+ {
+  "id": "h156",
+  "a": {
+   "event": "The first McDonald's franchise opens (Des Plaines)",
+   "year": 1955
+  },
+  "b": {
+   "event": "Minecraft is first released publicly",
+   "year": 2009
+  }
+ },
+ {
+  "id": "h157",
+  "a": {
+   "event": "The euro coins and notes enter circulation",
+   "year": 2002
+  },
+  "b": {
+   "event": "The Sydney Opera House opens",
+   "year": 1973
+  }
+ },
+ {
+  "id": "h158",
+  "a": {
+   "event": "The Gutenberg Bible is printed (about)",
+   "year": 1455
+  },
+  "b": {
+   "event": "Martin Luther King Jr.'s \"I Have a Dream\" speech",
+   "year": 1963
+  }
+ },
+ {
+  "id": "h159",
+  "a": {
+   "event": "Shakespeare dies",
+   "year": 1616
+  },
+  "b": {
+   "event": "Microsoft is founded",
+   "year": 1975
+  }
+ },
+ {
+  "id": "h160",
+  "a": {
+   "event": "The American Civil War ends",
+   "year": 1865
+  },
+  "b": {
+   "event": "Wikipedia launches",
+   "year": 2001
+  }
+ },
+ {
+  "id": "h161",
+  "a": {
+   "event": "The first Model T Ford",
+   "year": 1908
+  },
+  "b": {
+   "event": "Twitter launches",
+   "year": 2006
+  }
+ },
+ {
+  "id": "h162",
+  "a": {
+   "event": "Columbus reaches the Americas",
+   "year": 1492
+  },
+  "b": {
+   "event": "The first Star Wars film",
+   "year": 1977
+  }
+ },
+ {
+  "id": "h163",
+  "a": {
+   "event": "The Vietnam War ends (fall of Saigon)",
+   "year": 1975
+  },
+  "b": {
+   "event": "The September 11 attacks",
+   "year": 2001
+  }
+ },
+ {
+  "id": "h164",
+  "a": {
+   "event": "The first PlayStation launches in Japan",
+   "year": 1994
+  },
+  "b": {
+   "event": "The first Super Bowl",
+   "year": 1967
+  }
+ },
+ {
+  "id": "h165",
+  "a": {
+   "event": "Mount Everest is first climbed",
+   "year": 1953
+  },
+  "b": {
+   "event": "The Hubble Space Telescope launches",
+   "year": 1990
+  }
+ },
+ {
+  "id": "h166",
+  "a": {
+   "event": "Mozart is born",
+   "year": 1756
+  },
+  "b": {
+   "event": "The first Jurassic Park film",
+   "year": 1993
+  }
+ },
+ {
+  "id": "h167",
+  "a": {
+   "event": "The Suez Canal opens",
+   "year": 1869
+  },
+  "b": {
+   "event": "The California Gold Rush begins",
+   "year": 1848
+  }
+ },
+ {
+  "id": "h168",
+  "a": {
+   "event": "The first McDonald's franchise opens (Des Plaines)",
+   "year": 1955
+  },
+  "b": {
+   "event": "The UK votes for Brexit",
+   "year": 2016
+  }
+ },
+ {
+  "id": "h169",
+  "a": {
+   "event": "The Empire State Building opens",
+   "year": 1931
+  },
+  "b": {
+   "event": "The first Live Aid concert",
+   "year": 1985
+  }
+ },
+ {
+  "id": "h170",
+  "a": {
+   "event": "The first Game Boy launches in Japan",
+   "year": 1989
+  },
+  "b": {
+   "event": "The first Moon landing",
+   "year": 1969
+  }
+ },
+ {
+  "id": "h171",
+  "a": {
+   "event": "The first Toy Story film (Pixar's first feature)",
+   "year": 1995
+  },
+  "b": {
+   "event": "The Panama Canal opens",
+   "year": 1914
+  }
+ },
+ {
+  "id": "h172",
+  "a": {
+   "event": "Magna Carta is sealed",
+   "year": 1215
+  },
+  "b": {
+   "event": "Charles Darwin publishes On the Origin of Species",
+   "year": 1859
+  }
+ },
+ {
+  "id": "h173",
+  "a": {
+   "event": "The September 11 attacks",
+   "year": 2001
+  },
+  "b": {
+   "event": "The first Tour de France",
+   "year": 1903
+  }
+ },
+ {
+  "id": "h174",
+  "a": {
+   "event": "The US Declaration of Independence",
+   "year": 1776
+  },
+  "b": {
+   "event": "The California Gold Rush begins",
+   "year": 1848
+  }
+ },
+ {
+  "id": "h175",
+  "a": {
+   "event": "The first human heart transplant",
+   "year": 1967
+  },
+  "b": {
+   "event": "Shakespeare dies",
+   "year": 1616
+  }
+ },
+ {
+  "id": "h176",
+  "a": {
+   "event": "TikTok launches internationally",
+   "year": 2017
+  },
+  "b": {
+   "event": "The first Live Aid concert",
+   "year": 1985
+  }
+ },
+ {
+  "id": "h177",
+  "a": {
+   "event": "Queen Elizabeth II dies",
+   "year": 2022
+  },
+  "b": {
+   "event": "The first text message is sent",
+   "year": 1992
+  }
+ },
+ {
+  "id": "h178",
+  "a": {
+   "event": "Abraham Lincoln is assassinated",
+   "year": 1865
+  },
+  "b": {
+   "event": "The first Toy Story film (Pixar's first feature)",
+   "year": 1995
+  }
+ },
+ {
+  "id": "h179",
+  "a": {
+   "event": "Magna Carta is sealed",
+   "year": 1215
+  },
+  "b": {
+   "event": "Michael Jackson's Thriller is released",
+   "year": 1982
+  }
+ },
+ {
+  "id": "h180",
+  "a": {
+   "event": "The first Harry Potter book",
+   "year": 1997
+  },
+  "b": {
+   "event": "The Panama Canal opens",
+   "year": 1914
+  }
+ },
+ {
+  "id": "h181",
+  "a": {
+   "event": "The first Game Boy launches in Japan",
+   "year": 1989
+  },
+  "b": {
+   "event": "World War I begins",
+   "year": 1914
+  }
+ },
+ {
+  "id": "h182",
+  "a": {
+   "event": "Amazon is founded",
+   "year": 1994
+  },
+  "b": {
+   "event": "Napoleon is defeated at Waterloo",
+   "year": 1815
+  }
+ },
+ {
+  "id": "h183",
+  "a": {
+   "event": "The telephone is patented by Bell",
+   "year": 1876
+  },
+  "b": {
+   "event": "Mount Everest is first climbed",
+   "year": 1953
+  }
+ },
+ {
+  "id": "h184",
+  "a": {
+   "event": "The first Model T Ford",
+   "year": 1908
+  },
+  "b": {
+   "event": "The Burj Khalifa opens",
+   "year": 2010
+  }
+ },
+ {
+  "id": "h185",
+  "a": {
+   "event": "Pokémon Red and Green launch in Japan",
+   "year": 1996
+  },
+  "b": {
+   "event": "TikTok launches internationally",
+   "year": 2017
+  }
+ },
+ {
+  "id": "h186",
+  "a": {
+   "event": "Windows 95 is released",
+   "year": 1995
+  },
+  "b": {
+   "event": "The Beatles break up",
+   "year": 1970
+  }
+ },
+ {
+  "id": "h187",
+  "a": {
+   "event": "Michael Jackson's Thriller is released",
+   "year": 1982
+  },
+  "b": {
+   "event": "The first McDonald's franchise opens (Des Plaines)",
+   "year": 1955
+  }
+ },
+ {
+  "id": "h188",
+  "a": {
+   "event": "The Statue of Liberty is dedicated",
+   "year": 1886
+  },
+  "b": {
+   "event": "Mozart is born",
+   "year": 1756
+  }
+ },
+ {
+  "id": "h189",
+  "a": {
+   "event": "The first Mickey Mouse cartoon, Steamboat Willie",
+   "year": 1928
+  },
+  "b": {
+   "event": "The Vietnam War ends (fall of Saigon)",
+   "year": 1975
+  }
+ },
+ {
+  "id": "h190",
+  "a": {
+   "event": "Shakespeare dies",
+   "year": 1616
+  },
+  "b": {
+   "event": "The first Jurassic Park film",
+   "year": 1993
+  }
+ },
+ {
+  "id": "h191",
+  "a": {
+   "event": "The first Star Wars film",
+   "year": 1977
+  },
+  "b": {
+   "event": "Usain Bolt sets the 100 m world record (9.58)",
+   "year": 2009
+  }
+ },
+ {
+  "id": "h192",
+  "a": {
+   "event": "Hong Kong is handed back to China",
+   "year": 1997
+  },
+  "b": {
+   "event": "Beethoven dies",
+   "year": 1827
+  }
+ },
+ {
+  "id": "h193",
+  "a": {
+   "event": "The Battle of Hastings",
+   "year": 1066
+  },
+  "b": {
+   "event": "The California Gold Rush begins",
+   "year": 1848
+  }
+ },
+ {
+  "id": "h194",
+  "a": {
+   "event": "The first Super Bowl",
+   "year": 1967
+  },
+  "b": {
+   "event": "Avatar (the first film) is released",
+   "year": 2009
+  }
+ },
+ {
+  "id": "h195",
+  "a": {
+   "event": "The Soviet Union dissolves",
+   "year": 1991
+  },
+  "b": {
+   "event": "The first FIFA World Cup",
+   "year": 1930
+  }
+ },
+ {
+  "id": "h196",
+  "a": {
+   "event": "The Panama Canal opens",
+   "year": 1914
+  },
+  "b": {
+   "event": "The Great Fire of London",
+   "year": 1666
+  }
+ },
+ {
+  "id": "h197",
+  "a": {
+   "event": "The Suez Canal opens",
+   "year": 1869
+  },
+  "b": {
+   "event": "The first Academy Awards ceremony",
+   "year": 1929
+  }
+ },
+ {
+  "id": "h198",
+  "a": {
+   "event": "Google is founded",
+   "year": 1998
+  },
+  "b": {
+   "event": "Albert Einstein publishes special relativity",
+   "year": 1905
+  }
+ },
+ {
+  "id": "h199",
+  "a": {
+   "event": "The first Live Aid concert",
+   "year": 1985
+  },
+  "b": {
+   "event": "World War II ends",
+   "year": 1945
+  }
+ },
+ {
+  "id": "h200",
+  "a": {
+   "event": "The Vietnam War ends (fall of Saigon)",
+   "year": 1975
+  },
+  "b": {
+   "event": "The Korean War armistice",
+   "year": 1953
+  }
+ },
+ {
+  "id": "h201",
+  "a": {
+   "event": "Magna Carta is sealed",
+   "year": 1215
+  },
+  "b": {
+   "event": "The Titanic sinks",
+   "year": 1912
+  }
+ },
+ {
+  "id": "h202",
+  "a": {
+   "event": "The first McDonald's franchise opens (Des Plaines)",
+   "year": 1955
+  },
+  "b": {
+   "event": "The first Game Boy launches in Japan",
+   "year": 1989
+  }
+ },
+ {
+  "id": "h203",
+  "a": {
+   "event": "The Soviet Union dissolves",
+   "year": 1991
+  },
+  "b": {
+   "event": "Napoleon is defeated at Waterloo",
+   "year": 1815
+  }
+ },
+ {
+  "id": "h204",
+  "a": {
+   "event": "The first Academy Awards ceremony",
+   "year": 1929
+  },
+  "b": {
+   "event": "The Channel Tunnel opens",
+   "year": 1994
+  }
+ },
+ {
+  "id": "h205",
+  "a": {
+   "event": "Queen Elizabeth II dies",
+   "year": 2022
+  },
+  "b": {
+   "event": "The Eiffel Tower opens",
+   "year": 1889
+  }
+ },
+ {
+  "id": "h206",
+  "a": {
+   "event": "Elvis Presley dies",
+   "year": 1977
+  },
+  "b": {
+   "event": "Charles Darwin publishes On the Origin of Species",
+   "year": 1859
+  }
+ },
+ {
+  "id": "h207",
+  "a": {
+   "event": "Windows 95 is released",
+   "year": 1995
+  },
+  "b": {
+   "event": "World War II ends",
+   "year": 1945
+  }
+ },
+ {
+  "id": "h208",
+  "a": {
+   "event": "The Titanic sinks",
+   "year": 1912
+  },
+  "b": {
+   "event": "YouTube launches",
+   "year": 2005
+  }
+ },
+ {
+  "id": "h209",
+  "a": {
+   "event": "The COVID-19 pandemic is declared",
+   "year": 2020
+  },
+  "b": {
+   "event": "The Great Fire of London",
+   "year": 1666
+  }
+ },
+ {
+  "id": "h210",
+  "a": {
+   "event": "The Space Shuttle's first flight",
+   "year": 1981
+  },
+  "b": {
+   "event": "Beethoven dies",
+   "year": 1827
+  }
+ },
+ {
+  "id": "h211",
+  "a": {
+   "event": "The first Harry Potter book",
+   "year": 1997
+  },
+  "b": {
+   "event": "The first Academy Awards ceremony",
+   "year": 1929
+  }
+ },
+ {
+  "id": "h212",
+  "a": {
+   "event": "The Chernobyl disaster",
+   "year": 1986
+  },
+  "b": {
+   "event": "The French Revolution begins",
+   "year": 1789
+  }
+ },
+ {
+  "id": "h213",
+  "a": {
+   "event": "The Gutenberg Bible is printed (about)",
+   "year": 1455
+  },
+  "b": {
+   "event": "Edison's light bulb patent",
+   "year": 1880
+  }
+ },
+ {
+  "id": "h214",
+  "a": {
+   "event": "The Suez Canal opens",
+   "year": 1869
+  },
+  "b": {
+   "event": "The Vietnam War ends (fall of Saigon)",
+   "year": 1975
+  }
+ },
+ {
+  "id": "h215",
+  "a": {
+   "event": "The Battle of Hastings",
+   "year": 1066
+  },
+  "b": {
+   "event": "Pokémon Red and Green launch in Japan",
+   "year": 1996
+  }
+ },
+ {
+  "id": "h216",
+  "a": {
+   "event": "The US buys Alaska",
+   "year": 1867
+  },
+  "b": {
+   "event": "Woodstock music festival",
+   "year": 1969
+  }
+ },
+ {
+  "id": "h217",
+  "a": {
+   "event": "Charles Darwin publishes On the Origin of Species",
+   "year": 1859
+  },
+  "b": {
+   "event": "The Empire State Building opens",
+   "year": 1931
+  }
+ },
+ {
+  "id": "h218",
+  "a": {
+   "event": "The first Super Bowl",
+   "year": 1967
+  },
+  "b": {
+   "event": "The Mayflower lands at Plymouth",
+   "year": 1620
+  }
+ },
+ {
+  "id": "h219",
+  "a": {
+   "event": "Penicillin is discovered",
+   "year": 1928
+  },
+  "b": {
+   "event": "Disneyland opens",
+   "year": 1955
+  }
+ },
+ {
+  "id": "h220",
+  "a": {
+   "event": "Twitter launches",
+   "year": 2006
+  },
+  "b": {
+   "event": "The first Moon landing",
+   "year": 1969
+  }
+ },
+ {
+  "id": "h221",
+  "a": {
+   "event": "The first iPhone is released",
+   "year": 2007
+  },
+  "b": {
+   "event": "Napoleon is defeated at Waterloo",
+   "year": 1815
+  }
+ },
+ {
+  "id": "h222",
+  "a": {
+   "event": "The first Live Aid concert",
+   "year": 1985
+  },
+  "b": {
+   "event": "Abraham Lincoln is assassinated",
+   "year": 1865
+  }
+ },
+ {
+  "id": "h223",
+  "a": {
+   "event": "The first McDonald's franchise opens (Des Plaines)",
+   "year": 1955
+  },
+  "b": {
+   "event": "Wikipedia launches",
+   "year": 2001
+  }
+ },
+ {
+  "id": "h224",
+  "a": {
+   "event": "Michael Jordan's first NBA season",
+   "year": 1984
+  },
+  "b": {
+   "event": "The telephone is patented by Bell",
+   "year": 1876
+  }
+ },
+ {
+  "id": "h225",
+  "a": {
+   "event": "The US Declaration of Independence",
+   "year": 1776
+  },
+  "b": {
+   "event": "The Burj Khalifa opens",
+   "year": 2010
+  }
+ },
+ {
+  "id": "h226",
+  "a": {
+   "event": "Mount Everest is first climbed",
+   "year": 1953
+  },
+  "b": {
+   "event": "The first Academy Awards ceremony",
+   "year": 1929
+  }
+ },
+ {
+  "id": "h227",
+  "a": {
+   "event": "Edison's light bulb patent",
+   "year": 1880
+  },
+  "b": {
+   "event": "TikTok launches internationally",
+   "year": 2017
+  }
+ },
+ {
+  "id": "h228",
+  "a": {
+   "event": "The Mona Lisa is stolen from the Louvre",
+   "year": 1911
+  },
+  "b": {
+   "event": "The Battle of Hastings",
+   "year": 1066
+  }
+ },
+ {
+  "id": "h229",
+  "a": {
+   "event": "Disneyland opens",
+   "year": 1955
+  },
+  "b": {
+   "event": "The first PlayStation launches in Japan",
+   "year": 1994
+  }
+ },
+ {
+  "id": "h230",
+  "a": {
+   "event": "The Channel Tunnel opens",
+   "year": 1994
+  },
+  "b": {
+   "event": "Magna Carta is sealed",
+   "year": 1215
+  }
+ },
+ {
+  "id": "h231",
+  "a": {
+   "event": "Queen Elizabeth II dies",
+   "year": 2022
+  },
+  "b": {
+   "event": "The World Wide Web is invented",
+   "year": 1989
+  }
+ },
+ {
+  "id": "h232",
+  "a": {
+   "event": "The Great Fire of London",
+   "year": 1666
+  },
+  "b": {
+   "event": "Wikipedia launches",
+   "year": 2001
+  }
+ },
+ {
+  "id": "h233",
+  "a": {
+   "event": "The first Olympic Games of the modern era (Athens)",
+   "year": 1896
+  },
+  "b": {
+   "event": "Mount Everest is first climbed",
+   "year": 1953
+  }
+ },
+ {
+  "id": "h234",
+  "a": {
+   "event": "The Sydney Opera House opens",
+   "year": 1973
+  },
+  "b": {
+   "event": "Netflix is founded",
+   "year": 1997
+  }
+ },
+ {
+  "id": "h235",
+  "a": {
+   "event": "World War II ends",
+   "year": 1945
+  },
+  "b": {
+   "event": "Microsoft is founded",
+   "year": 1975
+  }
+ },
+ {
+  "id": "h236",
+  "a": {
+   "event": "Albert Einstein publishes special relativity",
+   "year": 1905
+  },
+  "b": {
+   "event": "The first Game Boy launches in Japan",
+   "year": 1989
+  }
+ },
+ {
+  "id": "h237",
+  "a": {
+   "event": "The Mona Lisa is stolen from the Louvre",
+   "year": 1911
+  },
+  "b": {
+   "event": "Abraham Lincoln is assassinated",
+   "year": 1865
+  }
+ },
+ {
+  "id": "h238",
+  "a": {
+   "event": "Queen Elizabeth II dies",
+   "year": 2022
+  },
+  "b": {
+   "event": "The Statue of Liberty is dedicated",
+   "year": 1886
+  }
+ },
+ {
+  "id": "h239",
+  "a": {
+   "event": "The Chernobyl disaster",
+   "year": 1986
+  },
+  "b": {
+   "event": "The first Model T Ford",
+   "year": 1908
+  }
+ },
+ {
+  "id": "h240",
+  "a": {
+   "event": "The first text message is sent",
+   "year": 1992
+  },
+  "b": {
+   "event": "TikTok launches internationally",
+   "year": 2017
+  }
+ },
+ {
+  "id": "h241",
+  "a": {
+   "event": "Hong Kong is handed back to China",
+   "year": 1997
+  },
+  "b": {
+   "event": "The Empire State Building opens",
+   "year": 1931
+  }
+ },
+ {
+  "id": "h242",
+  "a": {
+   "event": "Usain Bolt sets the 100 m world record (9.58)",
+   "year": 2009
+  },
+  "b": {
+   "event": "The Suez Canal opens",
+   "year": 1869
+  }
+ },
+ {
+  "id": "h243",
+  "a": {
+   "event": "The Korean War armistice",
+   "year": 1953
+  },
+  "b": {
+   "event": "Penicillin is discovered",
+   "year": 1928
+  }
+ },
+ {
+  "id": "h244",
+  "a": {
+   "event": "Elvis Presley dies",
+   "year": 1977
+  },
+  "b": {
+   "event": "The US buys Alaska",
+   "year": 1867
+  }
+ },
+ {
+  "id": "h245",
+  "a": {
+   "event": "The US Declaration of Independence",
+   "year": 1776
+  },
+  "b": {
+   "event": "Nelson Mandela is released from prison",
+   "year": 1990
+  }
+ },
+ {
+  "id": "h246",
+  "a": {
+   "event": "The Wall Street Crash",
+   "year": 1929
+  },
+  "b": {
+   "event": "The UK votes for Brexit",
+   "year": 2016
+  }
+ },
+ {
+  "id": "h247",
+  "a": {
+   "event": "Disneyland opens",
+   "year": 1955
+  },
+  "b": {
+   "event": "Columbus reaches the Americas",
+   "year": 1492
+  }
+ },
+ {
+  "id": "h248",
+  "a": {
+   "event": "The Burj Khalifa opens",
+   "year": 2010
+  },
+  "b": {
+   "event": "The Mona Lisa is stolen from the Louvre",
+   "year": 1911
+  }
+ },
+ {
+  "id": "h249",
+  "a": {
+   "event": "The first Academy Awards ceremony",
+   "year": 1929
+  },
+  "b": {
+   "event": "The Statue of Liberty is dedicated",
+   "year": 1886
+  }
+ },
+ {
+  "id": "h250",
+  "a": {
+   "event": "Abraham Lincoln is assassinated",
+   "year": 1865
+  },
+  "b": {
+   "event": "The Channel Tunnel opens",
+   "year": 1994
+  }
+ },
+ {
+  "id": "h251",
+  "a": {
+   "event": "The first human heart transplant",
+   "year": 1967
+  },
+  "b": {
+   "event": "TikTok launches internationally",
+   "year": 2017
+  }
+ },
+ {
+  "id": "h252",
+  "a": {
+   "event": "The first Star Wars film",
+   "year": 1977
+  },
+  "b": {
+   "event": "The first Tour de France",
+   "year": 1903
+  }
+ },
+ {
+  "id": "h253",
+  "a": {
+   "event": "The first Super Bowl",
+   "year": 1967
+  },
+  "b": {
+   "event": "The Titanic sinks",
+   "year": 1912
+  }
+ },
+ {
+  "id": "h254",
+  "a": {
+   "event": "Columbus reaches the Americas",
+   "year": 1492
+  },
+  "b": {
+   "event": "The Suez Canal opens",
+   "year": 1869
+  }
+ },
+ {
+  "id": "h255",
+  "a": {
+   "event": "The Wizard of Oz (the film) is released",
+   "year": 1939
+  },
+  "b": {
+   "event": "The Battle of Hastings",
+   "year": 1066
+  }
+ },
+ {
+  "id": "h256",
+  "a": {
+   "event": "The Chernobyl disaster",
+   "year": 1986
+  },
+  "b": {
+   "event": "Instagram launches",
+   "year": 2010
+  }
+ },
+ {
+  "id": "h257",
+  "a": {
+   "event": "The Gutenberg Bible is printed (about)",
+   "year": 1455
+  },
+  "b": {
+   "event": "Twitter launches",
+   "year": 2006
+  }
+ },
+ {
+  "id": "h258",
+  "a": {
+   "event": "The Golden Gate Bridge opens",
+   "year": 1937
+  },
+  "b": {
+   "event": "The first Olympic Games of the modern era (Athens)",
+   "year": 1896
+  }
+ },
+ {
+  "id": "h259",
+  "a": {
+   "event": "World War II ends",
+   "year": 1945
+  },
+  "b": {
+   "event": "Avatar (the first film) is released",
+   "year": 2009
+  }
+ },
+ {
+  "id": "h260",
+  "a": {
+   "event": "Apple is founded",
+   "year": 1976
+  },
+  "b": {
+   "event": "Facebook launches",
+   "year": 2004
+  }
+ },
+ {
+  "id": "h261",
+  "a": {
+   "event": "Mozart is born",
+   "year": 1756
+  },
+  "b": {
+   "event": "Disneyland opens",
+   "year": 1955
+  }
+ },
+ {
+  "id": "h262",
+  "a": {
+   "event": "The first Tour de France",
+   "year": 1903
+  },
+  "b": {
+   "event": "The first PlayStation launches in Japan",
+   "year": 1994
+  }
+ },
+ {
+  "id": "h263",
+  "a": {
+   "event": "The first Academy Awards ceremony",
+   "year": 1929
+  },
+  "b": {
+   "event": "Dolly the sheep is cloned (born)",
+   "year": 1996
+  }
+ },
+ {
+  "id": "h264",
+  "a": {
+   "event": "The Hubble Space Telescope launches",
+   "year": 1990
+  },
+  "b": {
+   "event": "World War I begins",
+   "year": 1914
+  }
+ },
+ {
+  "id": "h265",
+  "a": {
+   "event": "The first atomic bomb is used (Hiroshima)",
+   "year": 1945
+  },
+  "b": {
+   "event": "Michael Jackson's Thriller is released",
+   "year": 1982
+  }
+ },
+ {
+  "id": "h266",
+  "a": {
+   "event": "YouTube launches",
+   "year": 2005
+  },
+  "b": {
+   "event": "The French Revolution begins",
+   "year": 1789
+  }
+ },
+ {
+  "id": "h267",
+  "a": {
+   "event": "Bitcoin's first block is mined",
+   "year": 2009
+  },
+  "b": {
+   "event": "Woodstock music festival",
+   "year": 1969
+  }
+ },
+ {
+  "id": "h268",
+  "a": {
+   "event": "The US Declaration of Independence",
+   "year": 1776
+  },
+  "b": {
+   "event": "The first Model T Ford",
+   "year": 1908
+  }
+ },
+ {
+  "id": "h269",
+  "a": {
+   "event": "The first email is sent",
+   "year": 1971
+  },
+  "b": {
+   "event": "The euro coins and notes enter circulation",
+   "year": 2002
+  }
+ },
+ {
+  "id": "h270",
+  "a": {
+   "event": "The California Gold Rush begins",
+   "year": 1848
+  },
+  "b": {
+   "event": "The Titanic sinks",
+   "year": 1912
+  }
+ },
+ {
+  "id": "h271",
+  "a": {
+   "event": "Abraham Lincoln is assassinated",
+   "year": 1865
+  },
+  "b": {
+   "event": "The Soviet Union dissolves",
+   "year": 1991
+  }
+ },
+ {
+  "id": "h272",
+  "a": {
+   "event": "The Suez Canal opens",
+   "year": 1869
+  },
+  "b": {
+   "event": "Princess Diana dies",
+   "year": 1997
+  }
+ },
+ {
+  "id": "h273",
+  "a": {
+   "event": "Usain Bolt sets the 100 m world record (9.58)",
+   "year": 2009
+  },
+  "b": {
+   "event": "Mount Everest is first climbed",
+   "year": 1953
+  }
+ },
+ {
+  "id": "h274",
+  "a": {
+   "event": "The Panama Canal opens",
+   "year": 1914
+  },
+  "b": {
+   "event": "TikTok launches internationally",
+   "year": 2017
+  }
+ },
+ {
+  "id": "h275",
+  "a": {
+   "event": "The first Tour de France",
+   "year": 1903
+  },
+  "b": {
+   "event": "The first FIFA World Cup",
+   "year": 1930
+  }
+ },
+ {
+  "id": "h276",
+  "a": {
+   "event": "The Beatles break up",
+   "year": 1970
+  },
+  "b": {
+   "event": "Barack Obama is first elected president",
+   "year": 2008
+  }
+ },
+ {
+  "id": "h277",
+  "a": {
+   "event": "Pokémon Red and Green launch in Japan",
+   "year": 1996
+  },
+  "b": {
+   "event": "The Wall Street Crash",
+   "year": 1929
+  }
+ },
+ {
+  "id": "h278",
+  "a": {
+   "event": "Magna Carta is sealed",
+   "year": 1215
+  },
+  "b": {
+   "event": "Queen Elizabeth II is crowned",
+   "year": 1953
+  }
+ },
+ {
+  "id": "h279",
+  "a": {
+   "event": "Instagram launches",
+   "year": 2010
+  },
+  "b": {
+   "event": "The French Revolution begins",
+   "year": 1789
+  }
+ },
+ {
+  "id": "h280",
+  "a": {
+   "event": "Friends premieres",
+   "year": 1994
+  },
+  "b": {
+   "event": "JFK is assassinated",
+   "year": 1963
+  }
+ },
+ {
+  "id": "h281",
+  "a": {
+   "event": "The Burj Khalifa opens",
+   "year": 2010
+  },
+  "b": {
+   "event": "Edison's light bulb patent",
+   "year": 1880
+  }
+ },
+ {
+  "id": "h282",
+  "a": {
+   "event": "Queen Elizabeth II dies",
+   "year": 2022
+  },
+  "b": {
+   "event": "The first Toy Story film (Pixar's first feature)",
+   "year": 1995
+  }
+ },
+ {
+  "id": "h283",
+  "a": {
+   "event": "The California Gold Rush begins",
+   "year": 1848
+  },
+  "b": {
+   "event": "The telephone is patented by Bell",
+   "year": 1876
+  }
+ },
+ {
+  "id": "h284",
+  "a": {
+   "event": "Albert Einstein publishes special relativity",
+   "year": 1905
+  },
+  "b": {
+   "event": "The first Jurassic Park film",
+   "year": 1993
+  }
+ },
+ {
+  "id": "h285",
+  "a": {
+   "event": "The first Moon landing",
+   "year": 1969
+  },
+  "b": {
+   "event": "The Mona Lisa is stolen from the Louvre",
+   "year": 1911
+  }
+ },
+ {
+  "id": "h286",
+  "a": {
+   "event": "Michael Jackson's Thriller is released",
+   "year": 1982
+  },
+  "b": {
+   "event": "The first Model T Ford",
+   "year": 1908
+  }
+ },
+ {
+  "id": "h287",
+  "a": {
+   "event": "Barack Obama is first elected president",
+   "year": 2008
+  },
+  "b": {
+   "event": "The first Super Bowl",
+   "year": 1967
+  }
+ },
+ {
+  "id": "h288",
+  "a": {
+   "event": "JFK is assassinated",
+   "year": 1963
+  },
+  "b": {
+   "event": "The Golden Gate Bridge opens",
+   "year": 1937
+  }
+ },
+ {
+  "id": "h289",
+  "a": {
+   "event": "The World Wide Web is invented",
+   "year": 1989
+  },
+  "b": {
+   "event": "The first Tour de France",
+   "year": 1903
+  }
+ },
+ {
+  "id": "h290",
+  "a": {
+   "event": "Princess Diana dies",
+   "year": 1997
+  },
+  "b": {
+   "event": "The Sydney Opera House opens",
+   "year": 1973
+  }
+ },
+ {
+  "id": "h291",
+  "a": {
+   "event": "The first Olympic Games of the modern era (Athens)",
+   "year": 1896
+  },
+  "b": {
+   "event": "The telephone is patented by Bell",
+   "year": 1876
+  }
+ },
+ {
+  "id": "h292",
+  "a": {
+   "event": "Women win the vote in the US (19th Amendment)",
+   "year": 1920
+  },
+  "b": {
+   "event": "Google is founded",
+   "year": 1998
+  }
+ },
+ {
+  "id": "h293",
+  "a": {
+   "event": "Titanic (the film) is released",
+   "year": 1997
+  },
+  "b": {
+   "event": "Roger Bannister runs the first sub-4-minute mile",
+   "year": 1954
+  }
+ },
+ {
+  "id": "h294",
+  "a": {
+   "event": "The Wizard of Oz (the film) is released",
+   "year": 1939
+  },
+  "b": {
+   "event": "The Berlin Wall falls",
+   "year": 1989
+  }
+ },
+ {
+  "id": "h295",
+  "a": {
+   "event": "Amazon is founded",
+   "year": 1994
+  },
+  "b": {
+   "event": "The Korean War armistice",
+   "year": 1953
+  }
+ },
+ {
+  "id": "h296",
+  "a": {
+   "event": "The first text message is sent",
+   "year": 1992
+  },
+  "b": {
+   "event": "The Empire State Building opens",
+   "year": 1931
+  }
+ },
+ {
+  "id": "h297",
+  "a": {
+   "event": "The first atomic bomb is used (Hiroshima)",
+   "year": 1945
+  },
+  "b": {
+   "event": "The Chernobyl disaster",
+   "year": 1986
+  }
+ },
+ {
+  "id": "h298",
+  "a": {
+   "event": "Hong Kong is handed back to China",
+   "year": 1997
+  },
+  "b": {
+   "event": "Columbus reaches the Americas",
+   "year": 1492
+  }
+ },
+ {
+  "id": "h299",
+  "a": {
+   "event": "The Beatles break up",
+   "year": 1970
+  },
+  "b": {
+   "event": "Instagram launches",
+   "year": 2010
+  }
+ },
+ {
+  "id": "h300",
+  "a": {
+   "event": "The first Game Boy launches in Japan",
+   "year": 1989
+  },
+  "b": {
+   "event": "The California Gold Rush begins",
+   "year": 1848
+  }
+ }
+]

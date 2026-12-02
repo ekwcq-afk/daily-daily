@@ -16,6 +16,8 @@ import { sweetSpot } from "./sweet-spot/meta";
 import { whoSaidIt } from "./who-said-it/meta";
 import { ranked } from "./ranked/meta";
 import { howOld } from "./how-old/meta";
+import { crowdGuess } from "./crowd-guess/meta";
+import { halfway } from "./halfway/meta";
 
 export const games: GameDefinition[] = [
   { ...ten, load: () => import("./ten/Game") },
@@ -28,6 +30,8 @@ export const games: GameDefinition[] = [
   { ...whoSaidIt, load: () => import("./who-said-it/Game") },
   { ...ranked, load: () => import("./ranked/Game") },
   { ...howOld, load: () => import("./how-old/Game") },
+  { ...crowdGuess, load: () => import("./crowd-guess/Game") },
+  { ...halfway, load: () => import("./halfway/Game") },
 ];
 
 export const getGame = (slug: string) => games.find((g) => g.slug === slug);

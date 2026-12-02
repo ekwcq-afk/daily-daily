@@ -37,7 +37,6 @@ export default async function ProfilePage() {
       <div className="mt-4 space-y-4">
         <ProfileForm username={profile.username} displayName={profile.display_name ?? ""} avatarUrl={profile.avatar_url ?? ""} />
         <div className="flex flex-wrap gap-3">
-          <Link href="/leagues" className="chunky-sm press bg-card px-4 py-2 text-sm font-semibold">My leagues</Link>
           {isAdmin(user) && <Link href="/admin" className="chunky-sm press bg-card px-4 py-2 text-sm font-semibold">Admin</Link>}
           <form action="/auth/signout" method="post">
             <button className="chunky-sm press bg-card px-4 py-2 text-sm font-semibold text-muted">Sign out</button>

@@ -18,7 +18,7 @@ export function SetupNotice() {
       <div className="text-4xl">🛠️</div>
       <h1 className="mt-2 font-display text-2xl font-bold">Accounts aren&apos;t set up yet</h1>
       <p className="mt-2 text-muted">
-        Add your Supabase keys to <code>.env.local</code> (see README → “Set up Supabase”) to turn on sign-in, profiles, leaderboards and leagues.
+        Add your Supabase keys to <code>.env.local</code> (see README → “Set up Supabase”) to turn on sign-in, profiles and leaderboards.
       </p>
     </div>
   );

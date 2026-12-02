@@ -36,10 +36,9 @@ export default function AboutPage() {
           ))}
         </ul>
 
-        <h2>Streaks, stats and leagues</h2>
+        <h2>Streaks and stats</h2>
         <p>
-          Your stats and streaks are saved on your device. Sign in to keep them across devices, appear on the leaderboards and start a private league
-          with friends. Streaks count the days you play, so a hard puzzle never breaks one.
+          Your stats and streaks are saved on your device. Sign in to keep them across devices and appear on the leaderboards. Streaks count the days you play, so a hard puzzle never breaks one.
         </p>
 
         <h2>Where the content comes from</h2>

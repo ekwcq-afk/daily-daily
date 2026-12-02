@@ -1,0 +1,310 @@
+[
+ {
+  "id": "c001",
+  "question": "What % of US adults say they ever use Pinterest?",
+  "answer": 35,
+  "source": "Pew Research Center",
+  "year": 2024,
+  "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/",
+  "checked": false
+ },
+ {
+  "id": "c002",
+  "question": "What % of US teens (13–17) say they're online \"almost constantly\"?",
+  "answer": 46,
+  "source": "Pew Research Center",
+  "year": 2024,
+  "checked": false
+ },
+ {
+  "id": "c003",
+  "question": "What % of Americans say they're vegetarian?",
+  "answer": 5,
+  "source": "Gallup",
+  "year": 2018,
+  "checked": false
+ },
+ {
+  "id": "c004",
+  "question": "What % of US adults say they ever use Instagram?",
+  "answer": 50,
+  "source": "Pew Research Center",
+  "year": 2024,
+  "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/",
+  "checked": false
+ },
+ {
+  "id": "c005",
+  "question": "What % of US adults identify as LGBTQ+?",
+  "answer": 9,
+  "source": "Gallup",
+  "year": 2024,
+  "checked": false
+ },
+ {
+  "id": "c006",
+  "question": "What % of Americans say they drink alcohol at all?",
+  "answer": 58,
+  "source": "Gallup",
+  "year": 2024,
+  "checked": false
+ },
+ {
+  "id": "c007",
+  "question": "What % of US adults listened to an audiobook in the past year?",
+  "answer": 23,
+  "source": "Pew Research Center",
+  "year": 2021,
+  "checked": false
+ },
+ {
+  "id": "c008",
+  "question": "What % of US teens (13–17) use YouTube?",
+  "answer": 90,
+  "source": "Pew Research Center",
+  "year": 2024,
+  "checked": false
+ },
+ {
+  "id": "c009",
+  "question": "What % of US adults say they ever use Facebook?",
+  "answer": 68,
+  "source": "Pew Research Center",
+  "year": 2024,
+  "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/",
+  "checked": false
+ },
+ {
+  "id": "c010",
+  "question": "What % of US adults say they ever use YouTube?",
+  "answer": 83,
+  "source": "Pew Research Center",
+  "year": 2024,
+  "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/",
+  "checked": false
+ },
+ {
+  "id": "c011",
+  "question": "What % of Earth's surface is covered by water?",
+  "answer": 71,
+  "source": "US Geological Survey",
+  "checked": false
+ },
+ {
+  "id": "c012",
+  "question": "What % of US teens (13–17) use TikTok?",
+  "answer": 63,
+  "source": "Pew Research Center",
+  "year": 2024,
+  "checked": false
+ },
+ {
+  "id": "c013",
+  "question": "What % of US households own a pet?",
+  "answer": 66,
+  "source": "American Pet Products Association",
+  "year": 2023,
+  "checked": false
+ },
+ {
+  "id": "c014",
+  "question": "What % of the world's people live in Asia?",
+  "answer": 59,
+  "source": "United Nations",
+  "year": 2023,
+  "checked": false
+ },
+ {
+  "id": "c015",
+  "question": "What % of US adults read at least one book (any format) in the past year?",
+  "answer": 75,
+  "source": "Pew Research Center",
+  "year": 2021,
+  "checked": false
+ },
+ {
+  "id": "c016",
+  "question": "What % of US adults (25+) have a bachelor's degree or higher?",
+  "answer": 38,
+  "source": "US Census Bureau",
+  "year": 2022,
+  "checked": false
+ },
+ {
+  "id": "c017",
+  "question": "What % of the world's people live in cities?",
+  "answer": 57,
+  "source": "United Nations, via Our World in Data",
+  "year": 2023,
+  "checked": false
+ },
+ {
+  "id": "c018",
+  "question": "What % of Earth's fresh water is locked in ice caps and glaciers?",
+  "answer": 69,
+  "source": "US Geological Survey",
+  "checked": false
+ },
+ {
+  "id": "c019",
+  "question": "What % of US teens (13–17) use Snapchat?",
+  "answer": 55,
+  "source": "Pew Research Center",
+  "year": 2024,
+  "checked": false
+ },
+ {
+  "id": "c020",
+  "question": "What % of US electricity came from renewables (wind, solar, hydro and more) in 2023?",
+  "answer": 21,
+  "source": "US Energy Information Administration",
+  "year": 2023,
+  "checked": false
+ },
+ {
+  "id": "c021",
+  "question": "What % of US homes are lived in by their owner (the homeownership rate)?",
+  "answer": 66,
+  "source": "US Census Bureau",
+  "year": 2023,
+  "checked": false
+ },
+ {
+  "id": "c022",
+  "question": "What % of an adult human body is water (about)?",
+  "answer": 60,
+  "source": "US Geological Survey",
+  "checked": false
+ },
+ {
+  "id": "c023",
+  "question": "What % of the world's people are under 15 years old?",
+  "answer": 25,
+  "source": "United Nations, via Our World in Data",
+  "year": 2023,
+  "checked": false
+ },
+ {
+  "id": "c024",
+  "question": "What % of the US population is 65 or older?",
+  "answer": 18,
+  "source": "US Census Bureau",
+  "year": 2023,
+  "checked": false
+ },
+ {
+  "id": "c025",
+  "question": "What % of US adults say they ever use Reddit?",
+  "answer": 24,
+  "source": "Pew Research Center",
+  "year": 2024,
+  "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/",
+  "checked": false
+ },
+ {
+  "id": "c026",
+  "question": "What % of US adults say they ever use LinkedIn?",
+  "answer": 30,
+  "source": "Pew Research Center",
+  "year": 2024,
+  "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/",
+  "checked": false
+ },
+ {
+  "id": "c027",
+  "question": "What % of Americans say they believe in God?",
+  "answer": 81,
+  "source": "Gallup",
+  "year": 2022,
+  "checked": false
+ },
+ {
+  "id": "c028",
+  "question": "What % of US electricity came from nuclear power in 2023?",
+  "answer": 19,
+  "source": "US Energy Information Administration",
+  "year": 2023,
+  "checked": false
+ },
+ {
+  "id": "c029",
+  "question": "What % of the world's electricity came from coal in 2023?",
+  "answer": 35,
+  "source": "Ember",
+  "year": 2023,
+  "checked": false
+ },
+ {
+  "id": "c030",
+  "question": "What % of the world's people use the internet?",
+  "answer": 67,
+  "source": "International Telecommunication Union",
+  "year": 2023,
+  "checked": false
+ },
+ {
+  "id": "c031",
+  "question": "What % of the world's people live in either India or China?",
+  "answer": 35,
+  "source": "United Nations",
+  "year": 2023,
+  "checked": false
+ },
+ {
+  "id": "c032",
+  "question": "What % of US adults own a smartphone?",
+  "answer": 91,
+  "source": "Pew Research Center",
+  "year": 2024,
+  "url": "https://www.pewresearch.org/internet/fact-sheet/mobile/",
+  "checked": false
+ },
+ {
+  "id": "c033",
+  "question": "What % of US adults say they ever use TikTok?",
+  "answer": 33,
+  "source": "Pew Research Center",
+  "year": 2024,
+  "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/",
+  "checked": false
+ },
+ {
+  "id": "c034",
+  "question": "What % of people are left-handed?",
+  "answer": 10,
+  "source": "Scientific studies (meta-analysis)",
+  "year": 2020,
+  "checked": false
+ },
+ {
+  "id": "c035",
+  "question": "What % of people living in the US were born in another country?",
+  "answer": 14,
+  "source": "US Census Bureau",
+  "year": 2023,
+  "checked": false
+ },
+ {
+  "id": "c036",
+  "question": "What % of US adults have at least one tattoo?",
+  "answer": 32,
+  "source": "Pew Research Center",
+  "year": 2023,
+  "checked": false
+ },
+ {
+  "id": "c037",
+  "question": "About what % of the oxygen we breathe comes from the ocean?",
+  "answer": 50,
+  "source": "NOAA",
+  "checked": false
+ },
+ {
+  "id": "c038",
+  "question": "What % of US adults had used ChatGPT, as of early 2024?",
+  "answer": 23,
+  "source": "Pew Research Center",
+  "year": 2024,
+  "checked": false
+ }
+]

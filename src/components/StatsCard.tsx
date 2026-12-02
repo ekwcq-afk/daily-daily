@@ -117,7 +117,6 @@ export function StatsCard({ onClose }: { onClose: () => void }) {
       <div className="flex items-center justify-between border-t border-line pt-3 text-sm">
         <div className="flex gap-4">
           <Link href="/leaderboard" onClick={onClose} className="font-medium text-muted hover:text-ink">Leaderboards</Link>
-          <Link href="/leagues" onClick={onClose} className="font-medium text-muted hover:text-ink">Leagues</Link>
         </div>
         <form action="/auth/signout" method="post">
           <button className="font-medium text-muted hover:text-ink">Sign out</button>

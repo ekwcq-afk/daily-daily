@@ -29,8 +29,6 @@ export default function PrivacyPage() {
         </p>
         <p>Authentication and the database are provided by Supabase; the site is hosted on Vercel.</p>
 
-        <h2>Friend leagues</h2>
-        <p>Anyone with a league&apos;s invite link can join it and see the members&apos; usernames and scores for that league.</p>
 
         <h2>Advertising and cookies</h2>
         <p>

@@ -145,8 +145,9 @@ export async function getProfileStats(userId: string, slugs: string[]): Promise<
 }
 
 /**
- * Public leaderboards change slowly, so cache each one for a minute.
- * (League boards and profiles stay live.)
+ * Cached leaderboard. Saving a play clears that game's boards (boardTag), so new
+ * scores show up straight away; the 60 s limit is only a safety net.
  */
+export const boardTag = (game: string) => `board:${game}`;
 export const getBoardCached = (game: string, board: Board) =>
-  unstable_cache(() => getBoard(game, board), ["board", game, board, todayKey()], { revalidate: 60 })();
+  unstable_cache(() => getBoard(game, board), ["board", game, board, todayKey()], { revalidate: 60, tags: [boardTag(game)] })();

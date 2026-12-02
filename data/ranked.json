@@ -2079,6 +2079,40 @@
   ]
  },
  {
+  "id": "r241",
+  "prompt": "Sort these animals by top running speed, fastest first",
+  "unit": "km/h",
+  "asc": false,
+  "items": [
+   {
+    "name": "Cheetah",
+    "value": 110,
+    "source": "https://en.wikipedia.org/wiki/Fastest_animals"
+   },
+   {
+    "name": "Pronghorn",
+    "value": 88,
+    "source": "https://en.wikipedia.org/wiki/Fastest_animals"
+   },
+   {
+    "name": "Grizzly bear",
+    "value": 56,
+    "source": "https://en.wikipedia.org/wiki/Fastest_animals"
+   },
+   {
+    "name": "Hippopotamus",
+    "value": 30,
+    "source": "https://en.wikipedia.org/wiki/Fastest_animals"
+   },
+   {
+    "name": "Human (Usain Bolt)",
+    "value": 44,
+    "source": "https://en.wikipedia.org/wiki/Fastest_animals"
+   }
+  ],
+  "checked": false
+ },
+ {
   "id": "r064",
   "prompt": "Sort these musicians by age, oldest first",
   "unit": "year",
@@ -2176,6 +2210,40 @@
     "source": "https://www.wikidata.org/wiki/Q724"
    }
   ]
+ },
+ {
+  "id": "r242",
+  "prompt": "Sort these animals by top speed, fastest first",
+  "unit": "km/h",
+  "asc": false,
+  "items": [
+   {
+    "name": "Peregrine falcon (diving)",
+    "value": 390,
+    "source": "https://en.wikipedia.org/wiki/Fastest_animals"
+   },
+   {
+    "name": "Sailfish",
+    "value": 110,
+    "source": "https://en.wikipedia.org/wiki/Fastest_animals"
+   },
+   {
+    "name": "Ostrich",
+    "value": 70,
+    "source": "https://en.wikipedia.org/wiki/Fastest_animals"
+   },
+   {
+    "name": "House cat",
+    "value": 48,
+    "source": "https://en.wikipedia.org/wiki/Fastest_animals"
+   },
+   {
+    "name": "Chicken",
+    "value": 14,
+    "source": "https://en.wikipedia.org/wiki/Chicken"
+   }
+  ],
+  "checked": false
  },
  {
   "id": "r067",
@@ -2277,6 +2345,40 @@
   ]
  },
  {
+  "id": "r243",
+  "prompt": "Sort these animals by typical lifespan, longest first",
+  "unit": "years",
+  "asc": false,
+  "items": [
+   {
+    "name": "Galápagos tortoise",
+    "value": 100,
+    "source": "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_tortoise"
+   },
+   {
+    "name": "African elephant",
+    "value": 65,
+    "source": "https://en.wikipedia.org/wiki/African_elephant"
+   },
+   {
+    "name": "Horse",
+    "value": 28,
+    "source": "https://en.wikipedia.org/wiki/Horse"
+   },
+   {
+    "name": "Domestic dog",
+    "value": 12,
+    "source": "https://en.wikipedia.org/wiki/Dog"
+   },
+   {
+    "name": "House mouse",
+    "value": 2,
+    "source": "https://en.wikipedia.org/wiki/House_mouse"
+   }
+  ],
+  "checked": false
+ },
+ {
   "id": "r070",
   "prompt": "Sort these mountains by height, tallest first",
   "unit": "m",
@@ -2374,6 +2476,40 @@
     "source": "https://www.wikidata.org/wiki/Q35591"
    }
   ]
+ },
+ {
+  "id": "r244",
+  "prompt": "Sort these animals by adult weight, heaviest first",
+  "unit": "kg",
+  "asc": false,
+  "items": [
+   {
+    "name": "Blue whale",
+    "value": 150000,
+    "source": "https://en.wikipedia.org/wiki/Blue_whale"
+   },
+   {
+    "name": "African elephant",
+    "value": 6000,
+    "source": "https://en.wikipedia.org/wiki/African_bush_elephant"
+   },
+   {
+    "name": "Giraffe",
+    "value": 1200,
+    "source": "https://en.wikipedia.org/wiki/Giraffe"
+   },
+   {
+    "name": "Polar bear",
+    "value": 450,
+    "source": "https://en.wikipedia.org/wiki/Polar_bear"
+   },
+   {
+    "name": "Emperor penguin",
+    "value": 30,
+    "source": "https://en.wikipedia.org/wiki/Emperor_penguin"
+   }
+  ],
+  "checked": false
  },
  {
   "id": "r073",
@@ -2475,6 +2611,40 @@
   ]
  },
  {
+  "id": "r245",
+  "prompt": "Sort these animals by number of legs, most first",
+  "unit": "legs",
+  "asc": false,
+  "items": [
+   {
+    "name": "Millipede (Illacme plenipes)",
+    "value": 750,
+    "source": "https://en.wikipedia.org/wiki/Illacme_plenipes"
+   },
+   {
+    "name": "Spider",
+    "value": 8,
+    "source": "https://en.wikipedia.org/wiki/Spider"
+   },
+   {
+    "name": "Ant",
+    "value": 6,
+    "source": "https://en.wikipedia.org/wiki/Ant"
+   },
+   {
+    "name": "Dog",
+    "value": 4,
+    "source": "https://en.wikipedia.org/wiki/Dog"
+   },
+   {
+    "name": "Ostrich",
+    "value": 2,
+    "source": "https://en.wikipedia.org/wiki/Common_ostrich"
+   }
+  ],
+  "checked": false
+ },
+ {
   "id": "r076",
   "prompt": "Sort these islands by area, biggest first",
   "unit": "km²",
@@ -2572,6 +2742,40 @@
     "source": "https://www.wikidata.org/wiki/Q414"
    }
   ]
+ },
+ {
+  "id": "r246",
+  "prompt": "Sort these animals by how long they're pregnant, longest first",
+  "unit": "days",
+  "asc": false,
+  "items": [
+   {
+    "name": "African elephant",
+    "value": 660,
+    "source": "https://en.wikipedia.org/wiki/African_elephant"
+   },
+   {
+    "name": "Giraffe",
+    "value": 450,
+    "source": "https://en.wikipedia.org/wiki/Giraffe"
+   },
+   {
+    "name": "Human",
+    "value": 280,
+    "source": "https://en.wikipedia.org/wiki/Pregnancy"
+   },
+   {
+    "name": "Dog",
+    "value": 63,
+    "source": "https://en.wikipedia.org/wiki/Dog"
+   },
+   {
+    "name": "Hamster",
+    "value": 16,
+    "source": "https://en.wikipedia.org/wiki/Golden_hamster"
+   }
+  ],
+  "checked": false
  },
  {
   "id": "r079",
@@ -2673,6 +2877,40 @@
   ]
  },
  {
+  "id": "r247",
+  "prompt": "Sort these planets by size (diameter), biggest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Jupiter",
+    "value": 139820,
+    "source": "https://en.wikipedia.org/wiki/Jupiter"
+   },
+   {
+    "name": "Neptune",
+    "value": 49244,
+    "source": "https://en.wikipedia.org/wiki/Neptune"
+   },
+   {
+    "name": "Earth",
+    "value": 12742,
+    "source": "https://en.wikipedia.org/wiki/Earth"
+   },
+   {
+    "name": "Mars",
+    "value": 6779,
+    "source": "https://en.wikipedia.org/wiki/Mars"
+   },
+   {
+    "name": "Mercury",
+    "value": 4879,
+    "source": "https://en.wikipedia.org/wiki/Mercury_(planet)"
+   }
+  ],
+  "checked": false
+ },
+ {
   "id": "r082",
   "prompt": "Sort these buildings by height, tallest first",
   "unit": "m",
@@ -2770,6 +3008,40 @@
     "source": "https://www.wikidata.org/wiki/Q6383"
    }
   ]
+ },
+ {
+  "id": "r248",
+  "prompt": "Sort these planets by distance from the Sun, closest first",
+  "unit": "million km",
+  "asc": true,
+  "items": [
+   {
+    "name": "Venus",
+    "value": 108,
+    "source": "https://en.wikipedia.org/wiki/Venus"
+   },
+   {
+    "name": "Mars",
+    "value": 228,
+    "source": "https://en.wikipedia.org/wiki/Mars"
+   },
+   {
+    "name": "Saturn",
+    "value": 1434,
+    "source": "https://en.wikipedia.org/wiki/Saturn"
+   },
+   {
+    "name": "Uranus",
+    "value": 2871,
+    "source": "https://en.wikipedia.org/wiki/Uranus"
+   },
+   {
+    "name": "Neptune",
+    "value": 4495,
+    "source": "https://en.wikipedia.org/wiki/Neptune"
+   }
+  ],
+  "checked": false
  },
  {
   "id": "r085",
@@ -2871,6 +3143,40 @@
   ]
  },
  {
+  "id": "r249",
+  "prompt": "Sort these planets by number of known moons, fewest first",
+  "unit": "moons",
+  "asc": true,
+  "items": [
+   {
+    "name": "Venus",
+    "value": 0,
+    "source": "https://en.wikipedia.org/wiki/Venus"
+   },
+   {
+    "name": "Earth",
+    "value": 1,
+    "source": "https://en.wikipedia.org/wiki/Earth"
+   },
+   {
+    "name": "Mars",
+    "value": 2,
+    "source": "https://en.wikipedia.org/wiki/Mars"
+   },
+   {
+    "name": "Neptune",
+    "value": 16,
+    "source": "https://en.wikipedia.org/wiki/Neptune"
+   },
+   {
+    "name": "Uranus",
+    "value": 28,
+    "source": "https://en.wikipedia.org/wiki/Uranus"
+   }
+  ],
+  "checked": false
+ },
+ {
   "id": "r088",
   "prompt": "Sort these US states by population, biggest first",
   "unit": "people",
@@ -2968,6 +3274,40 @@
     "source": "https://www.wikidata.org/wiki/Q145"
    }
   ]
+ },
+ {
+  "id": "r250",
+  "prompt": "Sort these by calories in a typical serving, most first",
+  "unit": "kcal",
+  "asc": false,
+  "items": [
+   {
+    "name": "Big Mac",
+    "value": 590,
+    "source": "https://en.wikipedia.org/wiki/Big_Mac"
+   },
+   {
+    "name": "Slice of pepperoni pizza",
+    "value": 300,
+    "source": "https://en.wikipedia.org/wiki/Pizza"
+   },
+   {
+    "name": "Banana",
+    "value": 105,
+    "source": "https://en.wikipedia.org/wiki/Banana"
+   },
+   {
+    "name": "Apple",
+    "value": 95,
+    "source": "https://en.wikipedia.org/wiki/Apple"
+   },
+   {
+    "name": "Cup of black coffee",
+    "value": 2,
+    "source": "https://en.wikipedia.org/wiki/Coffee"
+   }
+  ],
+  "checked": false
  },
  {
   "id": "r091",
@@ -3069,6 +3409,40 @@
   ]
  },
  {
+  "id": "r251",
+  "prompt": "Sort these by caffeine per typical serving, most first",
+  "unit": "mg",
+  "asc": false,
+  "items": [
+   {
+    "name": "Starbucks grande brewed coffee (16 oz)",
+    "value": 310,
+    "source": "https://en.wikipedia.org/wiki/Caffeine"
+   },
+   {
+    "name": "Red Bull (250 ml)",
+    "value": 80,
+    "source": "https://en.wikipedia.org/wiki/Caffeine"
+   },
+   {
+    "name": "Espresso shot",
+    "value": 63,
+    "source": "https://en.wikipedia.org/wiki/Caffeine"
+   },
+   {
+    "name": "Coca-Cola (12 oz can)",
+    "value": 34,
+    "source": "https://en.wikipedia.org/wiki/Caffeine"
+   },
+   {
+    "name": "Decaf coffee (8 oz)",
+    "value": 2,
+    "source": "https://en.wikipedia.org/wiki/Caffeine"
+   }
+  ],
+  "checked": false
+ },
+ {
   "id": "r094",
   "prompt": "Sort these rivers by length, longest first",
   "unit": "km",
@@ -3166,6 +3540,40 @@
     "source": "https://www.wikidata.org/wiki/Q23365"
    }
   ]
+ },
+ {
+  "id": "r252",
+  "prompt": "Sort these by melting point, highest first",
+  "unit": "°C",
+  "asc": false,
+  "items": [
+   {
+    "name": "Tungsten",
+    "value": 3422,
+    "source": "https://en.wikipedia.org/wiki/Tungsten"
+   },
+   {
+    "name": "Iron",
+    "value": 1538,
+    "source": "https://en.wikipedia.org/wiki/Iron"
+   },
+   {
+    "name": "Gold",
+    "value": 1064,
+    "source": "https://en.wikipedia.org/wiki/Gold"
+   },
+   {
+    "name": "Lead",
+    "value": 327,
+    "source": "https://en.wikipedia.org/wiki/Lead"
+   },
+   {
+    "name": "Mercury",
+    "value": -39,
+    "source": "https://en.wikipedia.org/wiki/Mercury_(element)"
+   }
+  ],
+  "checked": false
  },
  {
   "id": "r097",
@@ -3267,6 +3675,40 @@
   ]
  },
  {
+  "id": "r253",
+  "prompt": "Sort these by founding year, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Nintendo",
+    "value": 1889,
+    "source": "https://en.wikipedia.org/wiki/Nintendo"
+   },
+   {
+    "name": "Coca-Cola",
+    "value": 1886,
+    "source": "https://en.wikipedia.org/wiki/The_Coca-Cola_Company"
+   },
+   {
+    "name": "Ford",
+    "value": 1903,
+    "source": "https://en.wikipedia.org/wiki/Ford_Motor_Company"
+   },
+   {
+    "name": "Apple",
+    "value": 1976,
+    "source": "https://en.wikipedia.org/wiki/Apple_Inc."
+   },
+   {
+    "name": "Google",
+    "value": 1998,
+    "source": "https://en.wikipedia.org/wiki/Google"
+   }
+  ],
+  "checked": false
+ },
+ {
   "id": "r100",
   "prompt": "Sort these countries by population, biggest first",
   "unit": "people",
@@ -3364,6 +3806,40 @@
     "source": "https://www.wikidata.org/wiki/Q1361"
    }
   ]
+ },
+ {
+  "id": "r254",
+  "prompt": "Sort these brands by founding year, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Levi Strauss & Co.",
+    "value": 1853,
+    "source": "https://en.wikipedia.org/wiki/Levi_Strauss_%26_Co."
+   },
+   {
+    "name": "Adidas",
+    "value": 1949,
+    "source": "https://en.wikipedia.org/wiki/Adidas"
+   },
+   {
+    "name": "Nike",
+    "value": 1964,
+    "source": "https://en.wikipedia.org/wiki/Nike,_Inc."
+   },
+   {
+    "name": "Starbucks",
+    "value": 1971,
+    "source": "https://en.wikipedia.org/wiki/Starbucks"
+   },
+   {
+    "name": "Tesla",
+    "value": 2003,
+    "source": "https://en.wikipedia.org/wiki/Tesla,_Inc."
+   }
+  ],
+  "checked": false
  },
  {
   "id": "r103",
@@ -3465,6 +3941,40 @@
   ]
  },
  {
+  "id": "r255",
+  "prompt": "Sort these inventions by year, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Telephone",
+    "value": 1876,
+    "source": "https://en.wikipedia.org/wiki/Telephone"
+   },
+   {
+    "name": "Airplane (first powered flight)",
+    "value": 1903,
+    "source": "https://en.wikipedia.org/wiki/Wright_Flyer"
+   },
+   {
+    "name": "Television (first demonstration)",
+    "value": 1926,
+    "source": "https://en.wikipedia.org/wiki/Television"
+   },
+   {
+    "name": "Microwave oven",
+    "value": 1945,
+    "source": "https://en.wikipedia.org/wiki/Microwave_oven"
+   },
+   {
+    "name": "Smartphone (iPhone)",
+    "value": 2007,
+    "source": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)"
+   }
+  ],
+  "checked": false
+ },
+ {
   "id": "r106",
   "prompt": "Sort these lakes by area, biggest first",
   "unit": "km²",
@@ -3562,6 +4072,40 @@
     "source": "https://www.wikidata.org/wiki/Q151892"
    }
   ]
+ },
+ {
+  "id": "r256",
+  "prompt": "Sort these buildings by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Burj Khalifa",
+    "value": 828,
+    "source": "https://en.wikipedia.org/wiki/Burj_Khalifa"
+   },
+   {
+    "name": "Empire State Building",
+    "value": 443,
+    "source": "https://en.wikipedia.org/wiki/Empire_State_Building"
+   },
+   {
+    "name": "Eiffel Tower",
+    "value": 330,
+    "source": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+   },
+   {
+    "name": "Great Pyramid of Giza",
+    "value": 139,
+    "source": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+   },
+   {
+    "name": "Leaning Tower of Pisa",
+    "value": 56,
+    "source": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"
+   }
+  ],
+  "checked": false
  },
  {
   "id": "r109",
@@ -3663,6 +4207,40 @@
   ]
  },
  {
+  "id": "r257",
+  "prompt": "Sort these stadiums by capacity, biggest first",
+  "unit": "seats",
+  "asc": false,
+  "items": [
+   {
+    "name": "Rungrado 1st of May Stadium",
+    "value": 114000,
+    "source": "https://en.wikipedia.org/wiki/Rungrado_1st_of_May_Stadium"
+   },
+   {
+    "name": "Michigan Stadium",
+    "value": 107601,
+    "source": "https://en.wikipedia.org/wiki/Michigan_Stadium"
+   },
+   {
+    "name": "Wembley Stadium",
+    "value": 90000,
+    "source": "https://en.wikipedia.org/wiki/Wembley_Stadium"
+   },
+   {
+    "name": "Camp Nou",
+    "value": 99354,
+    "source": "https://en.wikipedia.org/wiki/Camp_Nou"
+   },
+   {
+    "name": "Fenway Park",
+    "value": 37755,
+    "source": "https://en.wikipedia.org/wiki/Fenway_Park"
+   }
+  ],
+  "checked": false
+ },
+ {
   "id": "r112",
   "prompt": "Sort these countries by area, biggest first",
   "unit": "km²",
@@ -3760,6 +4338,40 @@
     "source": "https://www.wikidata.org/wiki/Q39231"
    }
   ]
+ },
+ {
+  "id": "r258",
+  "prompt": "Sort these by length (giraffe: height), biggest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Blue whale",
+    "value": 30,
+    "source": "https://en.wikipedia.org/wiki/Blue_whale"
+   },
+   {
+    "name": "Tyrannosaurus rex",
+    "value": 12,
+    "source": "https://en.wikipedia.org/wiki/Tyrannosaurus"
+   },
+   {
+    "name": "Giraffe (height)",
+    "value": 5.5,
+    "source": "https://en.wikipedia.org/wiki/Giraffe"
+   },
+   {
+    "name": "Saltwater crocodile",
+    "value": 6.3,
+    "source": "https://en.wikipedia.org/wiki/Saltwater_crocodile"
+   },
+   {
+    "name": "Great white shark",
+    "value": 4.5,
+    "source": "https://en.wikipedia.org/wiki/Great_white_shark"
+   }
+  ],
+  "checked": false
  },
  {
   "id": "r115",
@@ -3861,6 +4473,40 @@
   ]
  },
  {
+  "id": "r259",
+  "prompt": "Sort these films by worldwide box office, highest first",
+  "unit": "USD",
+  "asc": false,
+  "items": [
+   {
+    "name": "Avatar (2009)",
+    "value": 2923706026,
+    "source": "https://en.wikipedia.org/wiki/Avatar_(2009_film)"
+   },
+   {
+    "name": "Titanic (1997)",
+    "value": 2264743305,
+    "source": "https://en.wikipedia.org/wiki/Titanic_(1997_film)"
+   },
+   {
+    "name": "The Lion King (2019)",
+    "value": 1662020819,
+    "source": "https://en.wikipedia.org/wiki/The_Lion_King_(2019_film)"
+   },
+   {
+    "name": "Frozen (2013)",
+    "value": 1290000000,
+    "source": "https://en.wikipedia.org/wiki/Frozen_(2013_film)"
+   },
+   {
+    "name": "Shrek 2",
+    "value": 932000000,
+    "source": "https://en.wikipedia.org/wiki/Shrek_2"
+   }
+  ],
+  "checked": false
+ },
+ {
   "id": "r118",
   "prompt": "Sort these famous people by age, oldest first",
   "unit": "year",
@@ -3958,6 +4604,40 @@
     "source": "https://www.wikidata.org/wiki/Q156882"
    }
   ]
+ },
+ {
+  "id": "r260",
+  "prompt": "Sort these by release year, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Snow White and the Seven Dwarfs",
+    "value": 1937,
+    "source": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)"
+   },
+   {
+    "name": "The Lion King",
+    "value": 1994,
+    "source": "https://en.wikipedia.org/wiki/The_Lion_King"
+   },
+   {
+    "name": "Toy Story",
+    "value": 1995,
+    "source": "https://en.wikipedia.org/wiki/Toy_Story"
+   },
+   {
+    "name": "Frozen",
+    "value": 2013,
+    "source": "https://en.wikipedia.org/wiki/Frozen_(2013_film)"
+   },
+   {
+    "name": "Encanto",
+    "value": 2021,
+    "source": "https://en.wikipedia.org/wiki/Encanto"
+   }
+  ],
+  "checked": false
  },
  {
   "id": "r121",
@@ -4059,6 +4739,40 @@
   ]
  },
  {
+  "id": "r261",
+  "prompt": "Sort these video game consoles by release year, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Atari 2600",
+    "value": 1977,
+    "source": "https://en.wikipedia.org/wiki/Atari_2600"
+   },
+   {
+    "name": "Game Boy",
+    "value": 1989,
+    "source": "https://en.wikipedia.org/wiki/Game_Boy"
+   },
+   {
+    "name": "PlayStation 2",
+    "value": 2000,
+    "source": "https://en.wikipedia.org/wiki/PlayStation_2"
+   },
+   {
+    "name": "Wii",
+    "value": 2006,
+    "source": "https://en.wikipedia.org/wiki/Wii"
+   },
+   {
+    "name": "Nintendo Switch",
+    "value": 2017,
+    "source": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+   }
+  ],
+  "checked": false
+ },
+ {
   "id": "r124",
   "prompt": "Sort these cities by population (within city limits), biggest first",
   "unit": "people",
@@ -4156,6 +4870,40 @@
     "source": "https://www.wikidata.org/wiki/Q206435"
    }
   ]
+ },
+ {
+  "id": "r262",
+  "prompt": "Sort these rivers by length, longest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Nile",
+    "value": 6650,
+    "source": "https://en.wikipedia.org/wiki/Nile"
+   },
+   {
+    "name": "Mississippi–Missouri",
+    "value": 6275,
+    "source": "https://en.wikipedia.org/wiki/Mississippi_River_System"
+   },
+   {
+    "name": "Danube",
+    "value": 2850,
+    "source": "https://en.wikipedia.org/wiki/Danube"
+   },
+   {
+    "name": "Rhine",
+    "value": 1233,
+    "source": "https://en.wikipedia.org/wiki/Rhine"
+   },
+   {
+    "name": "Thames",
+    "value": 346,
+    "source": "https://en.wikipedia.org/wiki/River_Thames"
+   }
+  ],
+  "checked": false
  },
  {
   "id": "r127",
@@ -4257,6 +5005,40 @@
   ]
  },
  {
+  "id": "r263",
+  "prompt": "Sort these mountains by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Mount Everest",
+    "value": 8849,
+    "source": "https://en.wikipedia.org/wiki/Mount_Everest"
+   },
+   {
+    "name": "Aconcagua",
+    "value": 6961,
+    "source": "https://en.wikipedia.org/wiki/Aconcagua"
+   },
+   {
+    "name": "Kilimanjaro",
+    "value": 5895,
+    "source": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro"
+   },
+   {
+    "name": "Mont Blanc",
+    "value": 4806,
+    "source": "https://en.wikipedia.org/wiki/Mont_Blanc"
+   },
+   {
+    "name": "Mount Fuji",
+    "value": 3776,
+    "source": "https://en.wikipedia.org/wiki/Mount_Fuji"
+   }
+  ],
+  "checked": false
+ },
+ {
   "id": "r130",
   "prompt": "Sort these musicians by age, oldest first",
   "unit": "year",
@@ -4354,6 +5136,40 @@
     "source": "https://www.wikidata.org/wiki/Q1581"
    }
   ]
+ },
+ {
+  "id": "r264",
+  "prompt": "Sort these by speed, fastest first",
+  "unit": "km/h",
+  "asc": false,
+  "items": [
+   {
+    "name": "Speed of sound (at sea level)",
+    "value": 1235,
+    "source": "https://en.wikipedia.org/wiki/Speed_of_sound"
+   },
+   {
+    "name": "Concorde (cruising)",
+    "value": 2180,
+    "source": "https://en.wikipedia.org/wiki/Concorde"
+   },
+   {
+    "name": "Commercial jet (cruising)",
+    "value": 900,
+    "source": "https://en.wikipedia.org/wiki/Jet_airliner"
+   },
+   {
+    "name": "Bullet train (Shinkansen, max in service)",
+    "value": 320,
+    "source": "https://en.wikipedia.org/wiki/Shinkansen"
+   },
+   {
+    "name": "Formula 1 car (top speed)",
+    "value": 370,
+    "source": "https://en.wikipedia.org/wiki/Formula_One_car"
+   }
+  ],
+  "checked": false
  },
  {
   "id": "r133",
@@ -4455,6 +5271,40 @@
   ]
  },
  {
+  "id": "r265",
+  "prompt": "Sort these by how long ago they lived, longest ago first",
+  "unit": "years ago",
+  "asc": false,
+  "items": [
+   {
+    "name": "First dinosaurs",
+    "value": 230000000,
+    "source": "https://en.wikipedia.org/wiki/Dinosaur"
+   },
+   {
+    "name": "Tyrannosaurus rex",
+    "value": 67000000,
+    "source": "https://en.wikipedia.org/wiki/Tyrannosaurus"
+   },
+   {
+    "name": "Last ice age ends",
+    "value": 11700,
+    "source": "https://en.wikipedia.org/wiki/Last_Glacial_Period"
+   },
+   {
+    "name": "Homo sapiens appear",
+    "value": 300000,
+    "source": "https://en.wikipedia.org/wiki/Homo_sapiens"
+   },
+   {
+    "name": "Great Pyramid built",
+    "value": 4500,
+    "source": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+   }
+  ],
+  "checked": false
+ },
+ {
   "id": "r136",
   "prompt": "Sort these mountains by height, tallest first",
   "unit": "m",
@@ -4552,6 +5402,40 @@
     "source": "https://www.wikidata.org/wiki/Q35827"
    }
   ]
+ },
+ {
+  "id": "r266",
+  "prompt": "Sort these by how many bones they have, most first",
+  "unit": "bones",
+  "asc": false,
+  "items": [
+   {
+    "name": "Human baby (at birth, about)",
+    "value": 270,
+    "source": "https://en.wikipedia.org/wiki/Human_skeleton"
+   },
+   {
+    "name": "Adult human",
+    "value": 206,
+    "source": "https://en.wikipedia.org/wiki/Human_skeleton"
+   },
+   {
+    "name": "Human hand and wrist",
+    "value": 27,
+    "source": "https://en.wikipedia.org/wiki/Hand"
+   },
+   {
+    "name": "Human foot (one)",
+    "value": 26,
+    "source": "https://en.wikipedia.org/wiki/Foot"
+   },
+   {
+    "name": "Human skull",
+    "value": 22,
+    "source": "https://en.wikipedia.org/wiki/Human_skull"
+   }
+  ],
+  "checked": false
  },
  {
   "id": "r139",
@@ -4653,6 +5537,40 @@
   ]
  },
  {
+  "id": "r267",
+  "prompt": "Sort these sports by players per team on the field, most first",
+  "unit": "players",
+  "asc": false,
+  "items": [
+   {
+    "name": "Rugby union",
+    "value": 15,
+    "source": "https://en.wikipedia.org/wiki/Rugby_union"
+   },
+   {
+    "name": "Soccer",
+    "value": 11,
+    "source": "https://en.wikipedia.org/wiki/Association_football"
+   },
+   {
+    "name": "Baseball",
+    "value": 9,
+    "source": "https://en.wikipedia.org/wiki/Baseball"
+   },
+   {
+    "name": "Ice hockey",
+    "value": 6,
+    "source": "https://en.wikipedia.org/wiki/Ice_hockey"
+   },
+   {
+    "name": "Basketball",
+    "value": 5,
+    "source": "https://en.wikipedia.org/wiki/Basketball"
+   }
+  ],
+  "checked": false
+ },
+ {
   "id": "r142",
   "prompt": "Sort these islands by area, biggest first",
   "unit": "km²",
@@ -4750,6 +5668,40 @@
     "source": "https://www.wikidata.org/wiki/Q16"
    }
   ]
+ },
+ {
+  "id": "r268",
+  "prompt": "Sort these by Olympic gold medals won (career), most first",
+  "unit": "golds",
+  "asc": false,
+  "items": [
+   {
+    "name": "Michael Phelps",
+    "value": 23,
+    "source": "https://en.wikipedia.org/wiki/Michael_Phelps"
+   },
+   {
+    "name": "Usain Bolt",
+    "value": 8,
+    "source": "https://en.wikipedia.org/wiki/Usain_Bolt"
+   },
+   {
+    "name": "Simone Biles",
+    "value": 7,
+    "source": "https://en.wikipedia.org/wiki/Simone_Biles"
+   },
+   {
+    "name": "Katie Ledecky",
+    "value": 9,
+    "source": "https://en.wikipedia.org/wiki/Katie_Ledecky"
+   },
+   {
+    "name": "Nadia Comăneci",
+    "value": 5,
+    "source": "https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci"
+   }
+  ],
+  "checked": false
  },
  {
   "id": "r145",
@@ -4851,6 +5803,40 @@
   ]
  },
  {
+  "id": "r269",
+  "prompt": "Sort these by temperature, hottest first",
+  "unit": "°C",
+  "asc": false,
+  "items": [
+   {
+    "name": "Surface of the Sun",
+    "value": 5500,
+    "source": "https://en.wikipedia.org/wiki/Sun"
+   },
+   {
+    "name": "Lava (typical)",
+    "value": 1100,
+    "source": "https://en.wikipedia.org/wiki/Lava"
+   },
+   {
+    "name": "Water boils (sea level)",
+    "value": 100,
+    "source": "https://en.wikipedia.org/wiki/Boiling_point"
+   },
+   {
+    "name": "Hottest air temperature recorded on Earth",
+    "value": 57,
+    "source": "https://en.wikipedia.org/wiki/Highest_temperature_recorded_on_Earth"
+   },
+   {
+    "name": "Normal human body",
+    "value": 37,
+    "source": "https://en.wikipedia.org/wiki/Human_body_temperature"
+   }
+  ],
+  "checked": false
+ },
+ {
   "id": "r148",
   "prompt": "Sort these buildings by height, tallest first",
   "unit": "m",
@@ -4948,6 +5934,40 @@
     "source": "https://www.wikidata.org/wiki/Q34460"
    }
   ]
+ },
+ {
+  "id": "r270",
+  "prompt": "Sort these countries by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Russia",
+    "value": 17098246,
+    "source": "https://en.wikipedia.org/wiki/Russia"
+   },
+   {
+    "name": "Canada",
+    "value": 9984670,
+    "source": "https://en.wikipedia.org/wiki/Canada"
+   },
+   {
+    "name": "Brazil",
+    "value": 8515767,
+    "source": "https://en.wikipedia.org/wiki/Brazil"
+   },
+   {
+    "name": "India",
+    "value": 3287263,
+    "source": "https://en.wikipedia.org/wiki/India"
+   },
+   {
+    "name": "Japan",
+    "value": 377975,
+    "source": "https://en.wikipedia.org/wiki/Japan"
+   }
+  ],
+  "checked": false
  },
  {
   "id": "r151",

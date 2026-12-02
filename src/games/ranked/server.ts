@@ -24,7 +24,7 @@ function displayOrder(p: RankedItem, correct: number[]) {
 
 function format(value: number, unit: string) {
   if (unit === "year") return value < 0 ? `${-value} BC` : String(value);
-  const n = value >= 1e9 ? `${+(value / 1e9).toFixed(2)} billion` : value >= 1e6 ? `${+(value / 1e6).toFixed(1)} million` : Math.round(value).toLocaleString("en-US");
+  const n = value >= 1e9 ? `${+(value / 1e9).toFixed(2)} billion` : value >= 1e6 ? `${+(value / 1e6).toFixed(1)} million` : value < 100 && !Number.isInteger(value) ? String(+value.toFixed(1)) : Math.round(value).toLocaleString("en-US");
   return unit === "people" ? n : `${n} ${unit}`;
 }
 
