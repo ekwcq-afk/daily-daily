@@ -7,7 +7,7 @@ import { todayKey, puzzleNumberForDate } from "@/lib/date";
 import type { ContentData } from "@/games/types";
 import { adminPageAccess } from "./guard";
 import { NoAccess } from "./NoAccess";
-import { importSeed, toggleActive } from "./actions";
+import { importSeed, toggleActive, updateCrowdGuess } from "./actions";
 
 export const metadata: Metadata = { title: "Admin", robots: { index: false } };
 export const dynamic = "force-dynamic";
@@ -59,6 +59,8 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
         <span className={neverUsed < 7 ? "text-bad" : ""}>{neverUsed} never used{neverUsed < 7 && " — add more soon!"}</span>
       </div>
       {sp.saved && <p className="mb-3 rounded-lg border border-line bg-good/30 px-3 py-2 text-sm font-bold">Saved {sp.saved} ✓</p>}
+      {sp.note === "preview" && <p className="mb-3 rounded-lg border border-line bg-card px-3 py-2 text-sm font-semibold">Crowd Guess was not changed. That update only runs on the production site.</p>}
+      {sp.added != null && <p className="mb-3 rounded-lg border border-line bg-good/30 px-3 py-2 text-sm font-bold">Crowd Guess: updated {sp.updated ?? "0"}, added {sp.added}.</p>}
 
       {!items?.length ? (
         <form action={importSeed} className="chunky p-6 text-center">
@@ -90,6 +92,12 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
         <form action={importSeed} className="mt-4 text-right">
           <input type="hidden" name="game" value={game.slug} />
           <button className="text-xs font-semibold text-muted underline">Import any new rows from /data seed file (won&apos;t overwrite edits)</button>
+        </form>
+      )}
+      {game.slug === "crowd-guess" && !!items?.length && (
+        <form action={updateCrowdGuess} className="mt-2 text-right">
+          <button className="text-xs font-semibold text-muted underline">Update Crowd Guess</button>
+          <p className="mt-1 text-xs text-muted">Writes the 6 corrected questions and adds any missing ones. Only runs on production.</p>
         </form>
       )}
     </Page>

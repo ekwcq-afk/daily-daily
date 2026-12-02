@@ -15,6 +15,8 @@ export const crowdGuessServer: GameServer<number, CrowdGuessView, CrowdGuessItem
   slug: "crowd-guess",
   itemsPerDay: 1,
   seed: seed as CrowdGuessItem[],
+  /** Unchecked rows are not a real sourced answer yet, so they stay out of the daily picker. */
+  isPlayable: (q) => q.checked === true,
   titleOf: (q) => `${q.question} → ${q.answer}%${q.checked ? "" : " · ⚠️ not checked"}`,
   fields: [
     { name: "question", label: "Question", type: "text", required: true, help: 'Start with "What % of…"' },

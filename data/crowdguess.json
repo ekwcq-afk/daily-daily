@@ -2,11 +2,11 @@
  {
   "id": "c001",
   "question": "What % of US adults say they ever use Pinterest?",
-  "answer": 35,
+  "answer": 36,
   "source": "Pew Research Center",
   "year": 2024,
   "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/",
-  "checked": false
+  "checked": true
  },
  {
   "id": "c002",
@@ -14,7 +14,8 @@
   "answer": 46,
   "source": "Pew Research Center",
   "year": 2024,
-  "checked": false
+  "url": "https://www.pewresearch.org/internet/2024/12/12/teens-social-media-and-technology-2024/",
+  "checked": true
  },
  {
   "id": "c003",
@@ -22,7 +23,8 @@
   "answer": 5,
   "source": "Gallup",
   "year": 2018,
-  "checked": false
+  "url": "https://news.gallup.com/poll/238328/snapshot-few-americans-vegetarian-vegan.aspx",
+  "checked": true
  },
  {
   "id": "c004",
@@ -31,7 +33,7 @@
   "source": "Pew Research Center",
   "year": 2024,
   "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/",
-  "checked": false
+  "checked": true
  },
  {
   "id": "c005",
@@ -39,7 +41,8 @@
   "answer": 9,
   "source": "Gallup",
   "year": 2024,
-  "checked": false
+  "url": "https://news.gallup.com/poll/656708/lgbtq-identification-rises.aspx",
+  "checked": true
  },
  {
   "id": "c006",
@@ -47,7 +50,8 @@
   "answer": 58,
   "source": "Gallup",
   "year": 2024,
-  "checked": false
+  "url": "https://news.gallup.com/poll/648413/alcohol-consumption-increasingly-viewed-unhealthy.aspx",
+  "checked": true
  },
  {
   "id": "c007",
@@ -55,7 +59,8 @@
   "answer": 23,
   "source": "Pew Research Center",
   "year": 2021,
-  "checked": false
+  "url": "https://www.pewresearch.org/short-reads/2022/01/06/three-in-ten-americans-now-read-e-books/",
+  "checked": true
  },
  {
   "id": "c008",
@@ -63,32 +68,34 @@
   "answer": 90,
   "source": "Pew Research Center",
   "year": 2024,
-  "checked": false
+  "url": "https://www.pewresearch.org/internet/2024/12/12/teens-social-media-and-technology-2024/",
+  "checked": true
  },
  {
   "id": "c009",
   "question": "What % of US adults say they ever use Facebook?",
-  "answer": 68,
+  "answer": 70,
   "source": "Pew Research Center",
   "year": 2024,
   "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/",
-  "checked": false
+  "checked": true
  },
  {
   "id": "c010",
   "question": "What % of US adults say they ever use YouTube?",
-  "answer": 83,
+  "answer": 85,
   "source": "Pew Research Center",
   "year": 2024,
   "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/",
-  "checked": false
+  "checked": true
  },
  {
   "id": "c011",
   "question": "What % of Earth's surface is covered by water?",
   "answer": 71,
   "source": "US Geological Survey",
-  "checked": false
+  "url": "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth",
+  "checked": true
  },
  {
   "id": "c012",
@@ -96,7 +103,8 @@
   "answer": 63,
   "source": "Pew Research Center",
   "year": 2024,
-  "checked": false
+  "url": "https://www.pewresearch.org/internet/2024/12/12/teens-social-media-and-technology-2024/",
+  "checked": true
  },
  {
   "id": "c013",
@@ -104,7 +112,8 @@
   "answer": 66,
   "source": "American Pet Products Association",
   "year": 2023,
-  "checked": false
+  "url": "https://americanpetproducts.org/news/latest-pet-ownership-and-spending-data-from-appa-reveals-continued-strength-of-national-pet-industry-in-the-face-of-economic-uncertainty",
+  "checked": true
  },
  {
   "id": "c014",
@@ -112,7 +121,8 @@
   "answer": 59,
   "source": "United Nations",
   "year": 2023,
-  "checked": false
+  "url": "https://population.un.org/wpp/",
+  "checked": true
  },
  {
   "id": "c015",
@@ -120,7 +130,8 @@
   "answer": 75,
   "source": "Pew Research Center",
   "year": 2021,
-  "checked": false
+  "url": "https://www.pewresearch.org/short-reads/2022/01/06/three-in-ten-americans-now-read-e-books/",
+  "checked": true
  },
  {
   "id": "c016",
@@ -128,7 +139,8 @@
   "answer": 38,
   "source": "US Census Bureau",
   "year": 2022,
-  "checked": false
+  "url": "https://www.census.gov/newsroom/press-releases/2023/educational-attainment-data.html",
+  "checked": true
  },
  {
   "id": "c017",
@@ -136,14 +148,16 @@
   "answer": 57,
   "source": "United Nations, via Our World in Data",
   "year": 2023,
-  "checked": false
+  "url": "https://ourworldindata.org/grapher/share-of-population-urban",
+  "checked": true
  },
  {
   "id": "c018",
   "question": "What % of Earth's fresh water is locked in ice caps and glaciers?",
   "answer": 69,
   "source": "US Geological Survey",
-  "checked": false
+  "url": "https://www.usgs.gov/water-science-school/science/where-earths-water",
+  "checked": true
  },
  {
   "id": "c019",
@@ -151,7 +165,8 @@
   "answer": 55,
   "source": "Pew Research Center",
   "year": 2024,
-  "checked": false
+  "url": "https://www.pewresearch.org/internet/2024/12/12/teens-social-media-and-technology-2024/",
+  "checked": true
  },
  {
   "id": "c020",
@@ -159,7 +174,8 @@
   "answer": 21,
   "source": "US Energy Information Administration",
   "year": 2023,
-  "checked": false
+  "url": "https://www.eia.gov/tools/faqs/faq.php?id=427",
+  "checked": true
  },
  {
   "id": "c021",
@@ -167,14 +183,16 @@
   "answer": 66,
   "source": "US Census Bureau",
   "year": 2023,
-  "checked": false
+  "url": "https://fred.stlouisfed.org/series/USHOWN",
+  "checked": true
  },
  {
   "id": "c022",
   "question": "What % of an adult human body is water (about)?",
   "answer": 60,
   "source": "US Geological Survey",
-  "checked": false
+  "url": "https://www.usgs.gov/water-science-school/science/water-you-water-and-human-body",
+  "checked": true
  },
  {
   "id": "c023",
@@ -182,7 +200,8 @@
   "answer": 25,
   "source": "United Nations, via Our World in Data",
   "year": 2023,
-  "checked": false
+  "url": "https://ourworldindata.org/grapher/population-young-working-old",
+  "checked": true
  },
  {
   "id": "c024",
@@ -190,7 +209,8 @@
   "answer": 18,
   "source": "US Census Bureau",
   "year": 2023,
-  "checked": false
+  "url": "https://data.census.gov/table/ACSDP1Y2023.DP05",
+  "checked": true
  },
  {
   "id": "c025",
@@ -199,16 +219,16 @@
   "source": "Pew Research Center",
   "year": 2024,
   "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/",
-  "checked": false
+  "checked": true
  },
  {
   "id": "c026",
   "question": "What % of US adults say they ever use LinkedIn?",
-  "answer": 30,
+  "answer": 32,
   "source": "Pew Research Center",
   "year": 2024,
   "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/",
-  "checked": false
+  "checked": true
  },
  {
   "id": "c027",
@@ -216,7 +236,8 @@
   "answer": 81,
   "source": "Gallup",
   "year": 2022,
-  "checked": false
+  "url": "https://news.gallup.com/poll/268205/americans-believe-god.aspx",
+  "checked": true
  },
  {
   "id": "c028",
@@ -224,7 +245,8 @@
   "answer": 19,
   "source": "US Energy Information Administration",
   "year": 2023,
-  "checked": false
+  "url": "https://www.eia.gov/tools/faqs/faq.php?id=427",
+  "checked": true
  },
  {
   "id": "c029",
@@ -232,7 +254,8 @@
   "answer": 35,
   "source": "Ember",
   "year": 2023,
-  "checked": false
+  "url": "https://ember-energy.org/latest-insights/global-electricity-review-2024/",
+  "checked": true
  },
  {
   "id": "c030",
@@ -240,7 +263,8 @@
   "answer": 67,
   "source": "International Telecommunication Union",
   "year": 2023,
-  "checked": false
+  "url": "https://www.itu.int/itu-d/reports/statistics/2023/10/10/ff23-internet-use/",
+  "checked": true
  },
  {
   "id": "c031",
@@ -248,7 +272,8 @@
   "answer": 35,
   "source": "United Nations",
   "year": 2023,
-  "checked": false
+  "url": "https://population.un.org/wpp/",
+  "checked": true
  },
  {
   "id": "c032",
@@ -257,7 +282,7 @@
   "source": "Pew Research Center",
   "year": 2024,
   "url": "https://www.pewresearch.org/internet/fact-sheet/mobile/",
-  "checked": false
+  "checked": true
  },
  {
   "id": "c033",
@@ -266,15 +291,16 @@
   "source": "Pew Research Center",
   "year": 2024,
   "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/",
-  "checked": false
+  "checked": true
  },
  {
   "id": "c034",
   "question": "What % of people are left-handed?",
-  "answer": 10,
-  "source": "Scientific studies (meta-analysis)",
+  "answer": 11,
+  "source": "Papadatou-Pastou et al., Psychological Bulletin",
   "year": 2020,
-  "checked": false
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32237881/",
+  "checked": true
  },
  {
   "id": "c035",
@@ -282,7 +308,8 @@
   "answer": 14,
   "source": "US Census Bureau",
   "year": 2023,
-  "checked": false
+  "url": "https://data.census.gov/table/ACSDP1Y2023.DP02",
+  "checked": true
  },
  {
   "id": "c036",
@@ -290,14 +317,16 @@
   "answer": 32,
   "source": "Pew Research Center",
   "year": 2023,
-  "checked": false
+  "url": "https://www.pewresearch.org/short-reads/2023/08/15/32-of-americans-have-a-tattoo-including-22-who-have-more-than-one/",
+  "checked": true
  },
  {
   "id": "c037",
-  "question": "About what % of the oxygen we breathe comes from the ocean?",
+  "question": "About what % of Earth's oxygen production comes from the ocean?",
   "answer": 50,
   "source": "NOAA",
-  "checked": false
+  "url": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html",
+  "checked": true
  },
  {
   "id": "c038",
@@ -305,6 +334,364 @@
   "answer": 23,
   "source": "Pew Research Center",
   "year": 2024,
-  "checked": false
+  "url": "https://www.pewresearch.org/short-reads/2024/03/26/americans-use-of-chatgpt-is-ticking-up-but-few-trust-its-election-information/",
+  "checked": true
+ },
+ {
+  "id": "c039",
+  "question": "What % of US adults say they ever use WhatsApp?",
+  "answer": 30,
+  "source": "Pew Research Center",
+  "year": 2024,
+  "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/",
+  "checked": true
+ },
+ {
+  "id": "c040",
+  "question": "What % of US adults say they ever use Snapchat?",
+  "answer": 27,
+  "source": "Pew Research Center",
+  "year": 2024,
+  "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/",
+  "checked": true
+ },
+ {
+  "id": "c041",
+  "question": "What % of US adults say they ever use X (formerly Twitter)?",
+  "answer": 21,
+  "source": "Pew Research Center",
+  "year": 2024,
+  "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/",
+  "checked": true
+ },
+ {
+  "id": "c042",
+  "question": "What % of US teens (13–17) use Instagram?",
+  "answer": 61,
+  "source": "Pew Research Center",
+  "year": 2024,
+  "url": "https://www.pewresearch.org/internet/2024/12/12/teens-social-media-and-technology-2024/",
+  "checked": true
+ },
+ {
+  "id": "c043",
+  "question": "What % of US teens (13–17) use Facebook?",
+  "answer": 32,
+  "source": "Pew Research Center",
+  "year": 2024,
+  "url": "https://www.pewresearch.org/internet/2024/12/12/teens-social-media-and-technology-2024/",
+  "checked": true
+ },
+ {
+  "id": "c044",
+  "question": "What % of US teens (13–17) have or have access to a smartphone?",
+  "answer": 95,
+  "source": "Pew Research Center",
+  "year": 2024,
+  "url": "https://www.pewresearch.org/internet/2024/12/12/teens-social-media-and-technology-2024/",
+  "checked": true
+ },
+ {
+  "id": "c045",
+  "question": "What % of US teens (13–17) use WhatsApp?",
+  "answer": 23,
+  "source": "Pew Research Center",
+  "year": 2024,
+  "url": "https://www.pewresearch.org/internet/2024/12/12/teens-social-media-and-technology-2024/",
+  "checked": true
+ },
+ {
+  "id": "c046",
+  "question": "What % of US teens (13–17) say they play video games?",
+  "answer": 85,
+  "source": "Pew Research Center",
+  "year": 2023,
+  "url": "https://www.pewresearch.org/internet/2024/05/09/teens-and-video-games-today/",
+  "checked": true
+ },
+ {
+  "id": "c047",
+  "question": "What % of US adults say they have ever used ChatGPT, as of 2025?",
+  "answer": 34,
+  "source": "Pew Research Center",
+  "year": 2025,
+  "url": "https://www.pewresearch.org/short-reads/2024/03/26/americans-use-of-chatgpt-is-ticking-up-but-few-trust-its-election-information/",
+  "checked": true
+ },
+ {
+  "id": "c048",
+  "question": "What % of US adults say they use the internet?",
+  "answer": 96,
+  "source": "Pew Research Center",
+  "year": 2024,
+  "url": "https://www.pewresearch.org/internet/fact-sheet/internet-broadband/",
+  "checked": true
+ },
+ {
+  "id": "c049",
+  "question": "What % of US adults say they subscribe to home broadband?",
+  "answer": 79,
+  "source": "Pew Research Center",
+  "year": 2024,
+  "url": "https://www.pewresearch.org/internet/fact-sheet/internet-broadband/",
+  "checked": true
+ },
+ {
+  "id": "c050",
+  "question": "What % of US adults listened to a podcast in the past year?",
+  "answer": 49,
+  "source": "Pew Research Center",
+  "year": 2023,
+  "url": "https://www.pewresearch.org/journalism/2023/04/18/how-americans-use-and-engage-with-podcasts/",
+  "checked": true
+ },
+ {
+  "id": "c051",
+  "question": "What % of US adults say they have at least one close friend (not counting family)?",
+  "answer": 81,
+  "source": "Pew Research Center",
+  "year": 2024,
+  "url": "https://www.pewresearch.org/social-trends/2025/01/16/where-men-and-women-turn-for-emotional-support-and-social-connection/",
+  "checked": true
+ },
+ {
+  "id": "c052",
+  "question": "What % of people in the US (age 5+) speak a language other than English at home?",
+  "answer": 23,
+  "source": "US Census Bureau",
+  "year": 2023,
+  "url": "https://data.census.gov/table/ACSST1Y2023.S1601",
+  "checked": true
+ },
+ {
+  "id": "c053",
+  "question": "What % of US adults (25+) have a high school diploma or higher?",
+  "answer": 90,
+  "source": "US Census Bureau",
+  "year": 2023,
+  "url": "https://data.census.gov/table/ACSST1Y2023.S1501",
+  "checked": true
+ },
+ {
+  "id": "c054",
+  "question": "What % of US workers usually work from home?",
+  "answer": 14,
+  "source": "US Census Bureau",
+  "year": 2023,
+  "url": "https://www.census.gov/library/stories/2025/01/work-from-home-inequalities.html",
+  "checked": true
+ },
+ {
+  "id": "c055",
+  "question": "What % of US households have a checking or savings account at a bank or credit union?",
+  "answer": 96,
+  "source": "FDIC",
+  "year": 2023,
+  "url": "https://www.fdic.gov/household-survey/2023-fdic-national-survey-unbanked-and-underbanked-households-executive-summary",
+  "checked": true
+ },
+ {
+  "id": "c056",
+  "question": "What % of US adults met federal guidelines for aerobic physical activity?",
+  "answer": 47,
+  "source": "CDC, National Center for Health Statistics",
+  "year": 2024,
+  "url": "https://www.cdc.gov/nchs/products/databriefs/db555.htm",
+  "checked": true
+ },
+ {
+  "id": "c057",
+  "question": "What % of US adults usually sleep less than 7 hours in a 24-hour period?",
+  "answer": 31,
+  "source": "CDC, National Center for Health Statistics",
+  "year": 2024,
+  "url": "https://www.cdc.gov/nchs/data/databriefs/db559.pdf",
+  "checked": true
+ },
+ {
+  "id": "c058",
+  "question": "What % of US adults got a flu vaccine in the past 12 months?",
+  "answer": 48,
+  "source": "CDC, National Center for Health Statistics",
+  "year": 2023,
+  "url": "https://www.cdc.gov/nchs/data/nhis/earlyrelease/earlyrelease202405.pdf",
+  "checked": true
+ },
+ {
+  "id": "c059",
+  "question": "What % of US drivers wear a seat belt (daytime, observed)?",
+  "answer": 92,
+  "source": "NHTSA",
+  "year": 2023,
+  "url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813543",
+  "checked": true
+ },
+ {
+  "id": "c060",
+  "question": "What % of people have type O-positive blood?",
+  "answer": 37,
+  "source": "American Red Cross",
+  "url": "https://www.redcrossblood.org/donate-blood/blood-types.html",
+  "checked": true
+ },
+ {
+  "id": "c061",
+  "question": "What % of people have type O-negative blood?",
+  "answer": 7,
+  "source": "American Red Cross",
+  "url": "https://www.redcrossblood.org/donate-blood/blood-types.html",
+  "checked": true
+ },
+ {
+  "id": "c062",
+  "question": "What % of men with Northern European ancestry have red-green color blindness?",
+  "answer": 8,
+  "source": "NIH, MedlinePlus Genetics",
+  "url": "https://medlineplus.gov/genetics/condition/color-vision-deficiency/",
+  "checked": true
+ },
+ {
+  "id": "c063",
+  "question": "What % of US births are twins?",
+  "answer": 3,
+  "source": "CDC, National Center for Health Statistics",
+  "year": 2024,
+  "url": "https://www.cdc.gov/nchs/fastats/multiple.htm",
+  "checked": true
+ },
+ {
+  "id": "c064",
+  "question": "What % of US adults say football is their favorite sport to watch?",
+  "answer": 41,
+  "source": "Gallup",
+  "year": 2023,
+  "url": "https://news.gallup.com/poll/610046/football-retains-dominant-position-favorite-sport.aspx",
+  "checked": true
+ },
+ {
+  "id": "c065",
+  "question": "What % of the world's electricity came from renewables in 2023?",
+  "answer": 30,
+  "source": "Ember",
+  "year": 2023,
+  "url": "https://ember-energy.org/latest-insights/global-electricity-review-2024/electricity-transition-in-2023/",
+  "checked": true
+ },
+ {
+  "id": "c066",
+  "question": "What % of the world's electricity came from nuclear power in 2023?",
+  "answer": 9,
+  "source": "Ember",
+  "year": 2023,
+  "url": "https://ember-energy.org/latest-insights/global-electricity-review-2024/electricity-transition-in-2023/",
+  "checked": true
+ },
+ {
+  "id": "c067",
+  "question": "What % of the world's electricity came from hydropower in 2023?",
+  "answer": 14,
+  "source": "Ember",
+  "year": 2023,
+  "url": "https://ember-energy.org/latest-insights/global-electricity-review-2024/electricity-transition-in-2023/",
+  "checked": true
+ },
+ {
+  "id": "c068",
+  "question": "What % of the world's electricity came from solar power in 2023?",
+  "answer": 6,
+  "source": "Ember",
+  "year": 2023,
+  "url": "https://ember-energy.org/latest-insights/global-electricity-review-2024/electricity-transition-in-2023/",
+  "checked": true
+ },
+ {
+  "id": "c069",
+  "question": "What % of US electricity came from natural gas in 2023?",
+  "answer": 43,
+  "source": "US Energy Information Administration",
+  "year": 2023,
+  "url": "https://www.eia.gov/tools/faqs/faq.php?id=427",
+  "checked": true
+ },
+ {
+  "id": "c070",
+  "question": "What % of US electricity came from coal in 2023?",
+  "answer": 16,
+  "source": "US Energy Information Administration",
+  "year": 2023,
+  "url": "https://www.eia.gov/tools/faqs/faq.php?id=427",
+  "checked": true
+ },
+ {
+  "id": "c071",
+  "question": "What % of US electricity came from wind in 2023?",
+  "answer": 10,
+  "source": "US Energy Information Administration",
+  "year": 2023,
+  "url": "https://www.eia.gov/tools/faqs/faq.php?id=427",
+  "checked": true
+ },
+ {
+  "id": "c072",
+  "question": "What % of Earth's land is used for agriculture?",
+  "answer": 37,
+  "source": "FAO, via Our World in Data",
+  "year": 2023,
+  "url": "https://ourworldindata.org/grapher/share-of-land-area-used-for-agriculture",
+  "checked": true
+ },
+ {
+  "id": "c073",
+  "question": "What % of Earth's land is covered by forest?",
+  "answer": 32,
+  "source": "FAO, via Our World in Data",
+  "year": 2023,
+  "url": "https://ourworldindata.org/grapher/forest-area-as-share-of-land-area",
+  "checked": true
+ },
+ {
+  "id": "c074",
+  "question": "What % of the world's people live in Africa?",
+  "answer": 18,
+  "source": "United Nations, via Our World in Data",
+  "year": 2023,
+  "url": "https://population.un.org/wpp/",
+  "checked": true
+ },
+ {
+  "id": "c075",
+  "question": "What % of the world's people live in Europe?",
+  "answer": 9,
+  "source": "United Nations, via Our World in Data",
+  "year": 2023,
+  "url": "https://population.un.org/wpp/",
+  "checked": true
+ },
+ {
+  "id": "c076",
+  "question": "What % of the world's adults (15+) can read and write?",
+  "answer": 88,
+  "source": "UNESCO, via World Bank",
+  "year": 2023,
+  "url": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=1W",
+  "checked": true
+ },
+ {
+  "id": "c077",
+  "question": "What % of the world's people have access to electricity?",
+  "answer": 92,
+  "source": "World Bank",
+  "year": 2023,
+  "url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=1W",
+  "checked": true
+ },
+ {
+  "id": "c078",
+  "question": "What % of the world's people use safely managed drinking water?",
+  "answer": 73,
+  "source": "WHO / UNICEF Joint Monitoring Programme",
+  "year": 2022,
+  "url": "https://data.unicef.org/resources/jmp-report-2023/",
+  "checked": true
  }
 ]
