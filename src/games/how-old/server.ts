@@ -30,9 +30,9 @@ const seedById = new Map((seed as HowOldItem[]).map((s) => [s.id, s]));
  * their age in the picture. Fill the missing facts from the bundled seed when
  * the photo is still the seed photo.
  *
- * The picture itself is served from /how-old/{id}.jpg. iPhone Safari fails
- * the cross-origin Wikimedia request (the onError fallback shows initials)
- * even when a desktop browser can load it.
+ * The picture itself is served from /how-old/{id}.webp (about 720px wide).
+ * iPhone Safari fails the cross-origin Wikimedia request (the onError
+ * fallback shows initials) even when a desktop browser can load it.
  */
 function withPhotoFacts(p: HowOldItem): HowOldItem {
   const s = seedById.get(p.id);
@@ -40,7 +40,7 @@ function withPhotoFacts(p: HowOldItem): HowOldItem {
   const samePhoto = !p.photo || p.photo === s.photo;
   return {
     ...p,
-    photo: samePhoto ? `/how-old/${s.id}.jpg` : p.photo,
+    photo: samePhoto ? `/how-old/${s.id}.webp` : p.photo,
     photoDate: p.photoDate || (samePhoto ? s.photoDate : p.photoDate),
     photoCredit: p.photoCredit || (samePhoto ? s.photoCredit : p.photoCredit),
     photoPage: p.photoPage || (samePhoto ? s.photoPage : p.photoPage),
