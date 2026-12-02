@@ -47,6 +47,11 @@ check("shades.json", { id: "string", h: "number", s: "number", b: "number" }, (c
   if (c.h < 0 || c.h > 360 || c.s < 0 || c.s > 100 || c.b < 0 || c.b > 100) fail(f, c, "h 0–360, s/b 0–100");
 });
 
+check("howmany.json", { id: "string", kind: "string", count: "number" }, (h, f) => {
+  if (!["jar", "gumballs", "balloons", "coins", "stars"].includes(h.kind)) fail(f, h, "kind must be jar, gumballs, balloons, coins or stars");
+  if (h.count < 1 || h.count > 2000) fail(f, h, "count 1–2000");
+});
+
 if (problems) {
   console.error(`\n${problems} problem(s)`);
   process.exit(1);

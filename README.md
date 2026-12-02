@@ -9,6 +9,7 @@ Wordle-style daily games under one brand, with accounts, leaderboards and friend
 | 🦄 **Unicorn** | `/unicorn` | Name the startup from its clues in 6 tries |
 | ⏱️ **10.00** | `/ten` | Stop a hidden timer at exactly 10 seconds, 3 tries, shares as "+0.07s" |
 | 🎨 **Shade** | `/shade` | A color flashes for 2 seconds; rebuild it with sliders, scored by % match |
+| 🫙 **How Many?** | `/how-many` | Guess how many candies/gumballs/balloons/coins/stars are in a server-drawn picture (exact count by construction), 3 tries |
 
 **Stack:** Next.js 15 (App Router) + TypeScript + Tailwind v4 + Supabase (Auth + Postgres), deployed on Vercel.
 
