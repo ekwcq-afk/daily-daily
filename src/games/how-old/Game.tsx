@@ -29,7 +29,7 @@ export default function HowOld() {
               <span className="font-display text-6xl font-semibold text-ink/70">{view.name.split(" ").map((w) => w[0]).slice(0, 2).join("")}</span>
             </div>
           ) : (
-            <img src={view.photo} alt={`Photo of ${view.name}`} className="h-full w-full object-cover" onError={() => setPhotoFailed(true)} referrerPolicy="no-referrer" />
+            <img src={view.photo} alt={`Photo of ${view.name}`} className="h-full w-full object-cover object-[50%_22%]" onError={() => setPhotoFailed(true)} referrerPolicy="no-referrer" />
           )}
           {view.photoYear && <span className="absolute right-3 top-3 rounded-full bg-black/65 px-2.5 py-1 text-xs font-semibold text-white">Photo from {view.photoYear}</span>}
         </div>

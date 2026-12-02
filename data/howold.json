@@ -45,17 +45,6 @@
  },
  {
   "id": "p005",
-  "name": "Sabrina Carpenter",
-  "known": "Singer / musician",
-  "born": "1999-05-11",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Sabrina_Carpenter_-_O2_Arena_2025_-_086_(cropped_2).jpg/960px-Sabrina_Carpenter_-_O2_Arena_2025_-_086_(cropped_2).jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Sabrina_Carpenter_-_O2_Arena_2025_-_086_(cropped_2).jpg",
-  "photoYear": 2025,
-  "photoCredit": "Photo: Raph_PH, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q7396400"
- },
- {
-  "id": "p006",
   "name": "Donald Trump",
   "known": "US president",
   "born": "1946-06-14",
@@ -66,29 +55,7 @@
   "source": "https://www.wikidata.org/wiki/Q22686"
  },
  {
-  "id": "p007",
-  "name": "Sting",
-  "known": "Singer / musician",
-  "born": "1951-10-02",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Sting_at_2026_Montreux_Jazz_Festival-05-CA.jpg/960px-Sting_at_2026_Montreux_Jazz_Festival-05-CA.jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Sting_at_2026_Montreux_Jazz_Festival-05-CA.jpg",
-  "photoYear": 2026,
-  "photoCredit": "Photo: CamilaAlves.raf, CC BY sa-4.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q483203"
- },
- {
-  "id": "p008",
-  "name": "The Weeknd",
-  "known": "Singer / musician",
-  "born": "1990-02-16",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/The_Weeknd_Portrait_by_Brian_Ziff.jpg/960px-The_Weeknd_Portrait_by_Brian_Ziff.jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:The_Weeknd_Portrait_by_Brian_Ziff.jpg",
-  "photoYear": 2021,
-  "photoCredit": "Photo: Brian Ziff, CC BY sa-4.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q2121062"
- },
- {
-  "id": "p009",
+  "id": "p006",
   "name": "Shohei Ohtani",
   "known": "Baseball player",
   "born": "1994-07-05",
@@ -99,7 +66,7 @@
   "source": "https://www.wikidata.org/wiki/Q4391858"
  },
  {
-  "id": "p010",
+  "id": "p007",
   "name": "Novak Djokovic",
   "known": "Tennis player",
   "born": "1987-05-22",
@@ -110,7 +77,7 @@
   "source": "https://www.wikidata.org/wiki/Q5812"
  },
  {
-  "id": "p011",
+  "id": "p008",
   "name": "Cristiano Ronaldo",
   "known": "Footballer",
   "born": "1985-02-05",
@@ -121,7 +88,7 @@
   "source": "https://www.wikidata.org/wiki/Q11571"
  },
  {
-  "id": "p012",
+  "id": "p009",
   "name": "Reese Witherspoon",
   "known": "Actor",
   "born": "1976-03-22",
@@ -132,7 +99,7 @@
   "source": "https://www.wikidata.org/wiki/Q44063"
  },
  {
-  "id": "p013",
+  "id": "p010",
   "name": "Penélope Cruz",
   "known": "Actor",
   "born": "1974-04-28",
@@ -143,7 +110,7 @@
   "source": "https://www.wikidata.org/wiki/Q39666"
  },
  {
-  "id": "p014",
+  "id": "p011",
   "name": "Robert De Niro",
   "known": "Actor",
   "born": "1943-08-17",
@@ -154,29 +121,7 @@
   "source": "https://www.wikidata.org/wiki/Q36949"
  },
  {
-  "id": "p015",
-  "name": "Mick Jagger",
-  "known": "Singer / musician",
-  "born": "1943-07-26",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/RStonesHydePark030722_(49_of_125)_(52193656268)_(cropped).jpg/960px-RStonesHydePark030722_(49_of_125)_(52193656268)_(cropped).jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:RStonesHydePark030722_(49_of_125)_(52193656268)_(cropped).jpg",
-  "photoYear": 2022,
-  "photoCredit": "Photo: Raph_PH, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q128121"
- },
- {
-  "id": "p016",
-  "name": "Johnny Depp",
-  "known": "Actor",
-  "born": "1963-06-09",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Johnny_Depp_2020.jpg/960px-Johnny_Depp_2020.jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Johnny_Depp_2020.jpg",
-  "photoYear": 2020,
-  "photoCredit": "Photo: Harald Krichel, CC BY sa-3.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q37175"
- },
- {
-  "id": "p017",
+  "id": "p012",
   "name": "Arnold Schwarzenegger",
   "known": "Actor",
   "born": "1947-07-30",
@@ -187,29 +132,7 @@
   "source": "https://www.wikidata.org/wiki/Q2685"
  },
  {
-  "id": "p018",
-  "name": "Katie Ledecky",
-  "known": "Swimmer",
-  "born": "1997-03-17",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Katie_Ledecky_at_the_2023_Golden_Goggle_Awards_(cropped).jpg/960px-Katie_Ledecky_at_the_2023_Golden_Goggle_Awards_(cropped).jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Katie_Ledecky_at_the_2023_Golden_Goggle_Awards_(cropped).jpg",
-  "photoYear": 2024,
-  "photoCredit": "Photo: Mledecky, CC0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q137374"
- },
- {
-  "id": "p019",
-  "name": "Pharrell Williams",
-  "known": "Singer / musician",
-  "born": "1973-04-05",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Pharrell_Williams_2024_(54133384149).jpg/960px-Pharrell_Williams_2024_(54133384149).jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Pharrell_Williams_2024_(54133384149).jpg",
-  "photoYear": 2024,
-  "photoCredit": "Photo: Web Summit/Ramsey Cardy/Sportsfile, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q14313"
- },
- {
-  "id": "p020",
+  "id": "p013",
   "name": "Meryl Streep",
   "known": "Actor",
   "born": "1949-06-22",
@@ -220,7 +143,7 @@
   "source": "https://www.wikidata.org/wiki/Q873"
  },
  {
-  "id": "p021",
+  "id": "p014",
   "name": "Neymar",
   "known": "Footballer",
   "born": "1992-02-05",
@@ -231,7 +154,7 @@
   "source": "https://www.wikidata.org/wiki/Q142794"
  },
  {
-  "id": "p022",
+  "id": "p015",
   "name": "Coco Gauff",
   "known": "Tennis player",
   "born": "2004-03-13",
@@ -242,18 +165,7 @@
   "source": "https://www.wikidata.org/wiki/Q39263365"
  },
  {
-  "id": "p023",
-  "name": "Olivia Rodrigo",
-  "known": "Singer / musician",
-  "born": "2003-02-20",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Glasto2025-546_(cropped_2).jpg/960px-Glasto2025-546_(cropped_2).jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Glasto2025-546_(cropped_2).jpg",
-  "photoYear": 2025,
-  "photoCredit": "Photo: Raph_PH, CC BY 4.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q63243883"
- },
- {
-  "id": "p024",
+  "id": "p016",
   "name": "Chris Hemsworth",
   "known": "Actor",
   "born": "1983-08-11",
@@ -264,7 +176,7 @@
   "source": "https://www.wikidata.org/wiki/Q54314"
  },
  {
-  "id": "p025",
+  "id": "p017",
   "name": "Jack Ma",
   "known": "Alibaba founder",
   "born": "1964-09-10",
@@ -275,7 +187,7 @@
   "source": "https://www.wikidata.org/wiki/Q1137062"
  },
  {
-  "id": "p026",
+  "id": "p018",
   "name": "George Clooney",
   "known": "Actor",
   "born": "1961-05-06",
@@ -286,7 +198,7 @@
   "source": "https://www.wikidata.org/wiki/Q23844"
  },
  {
-  "id": "p027",
+  "id": "p019",
   "name": "Christopher Walken",
   "known": "Actor",
   "born": "1943-03-31",
@@ -297,7 +209,7 @@
   "source": "https://www.wikidata.org/wiki/Q185051"
  },
  {
-  "id": "p028",
+  "id": "p020",
   "name": "Dwayne Johnson",
   "known": "Actor",
   "born": "1972-05-02",
@@ -308,18 +220,7 @@
   "source": "https://www.wikidata.org/wiki/Q10738"
  },
  {
-  "id": "p029",
-  "name": "Eminem",
-  "known": "Singer / musician",
-  "born": "1972-10-17",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Eminem_2021_Color_Corrected.jpg/960px-Eminem_2021_Color_Corrected.jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Eminem_2021_Color_Corrected.jpg",
-  "photoYear": 2021,
-  "photoCredit": "Photo: Brendan_linden, CC0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q5608"
- },
- {
-  "id": "p030",
+  "id": "p021",
   "name": "Lady Gaga",
   "known": "Singer / musician",
   "born": "1986-03-28",
@@ -330,18 +231,7 @@
   "source": "https://www.wikidata.org/wiki/Q19848"
  },
  {
-  "id": "p031",
-  "name": "J. K. Rowling",
-  "known": "Author",
-  "born": "1965-07-31",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/J._K._Rowling_2010.jpg/960px-J._K._Rowling_2010.jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:J._K._Rowling_2010.jpg",
-  "photoYear": 2010,
-  "photoCredit": "Photo: Daniel Ogren, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q34660"
- },
- {
-  "id": "p032",
+  "id": "p022",
   "name": "Satya Nadella",
   "known": "Microsoft CEO",
   "born": "1967-08-19",
@@ -352,7 +242,7 @@
   "source": "https://www.wikidata.org/wiki/Q7426870"
  },
  {
-  "id": "p033",
+  "id": "p023",
   "name": "Emmanuel Macron",
   "known": "President of France",
   "born": "1977-12-21",
@@ -363,7 +253,7 @@
   "source": "https://www.wikidata.org/wiki/Q3052772"
  },
  {
-  "id": "p034",
+  "id": "p024",
   "name": "Hugh Jackman",
   "known": "Actor",
   "born": "1968-10-12",
@@ -374,7 +264,7 @@
   "source": "https://www.wikidata.org/wiki/Q129591"
  },
  {
-  "id": "p035",
+  "id": "p025",
   "name": "Oprah Winfrey",
   "known": "TV host",
   "born": "1954-01-29",
@@ -385,7 +275,7 @@
   "source": "https://www.wikidata.org/wiki/Q55800"
  },
  {
-  "id": "p036",
+  "id": "p026",
   "name": "Jennifer Lopez",
   "known": "Actor",
   "born": "1969-07-24",
@@ -396,7 +286,7 @@
   "source": "https://www.wikidata.org/wiki/Q40715"
  },
  {
-  "id": "p037",
+  "id": "p027",
   "name": "Scarlett Johansson",
   "known": "Actor",
   "born": "1984-11-22",
@@ -407,7 +297,7 @@
   "source": "https://www.wikidata.org/wiki/Q34436"
  },
  {
-  "id": "p038",
+  "id": "p028",
   "name": "Cameron Diaz",
   "known": "Actor",
   "born": "1972-08-30",
@@ -418,18 +308,7 @@
   "source": "https://www.wikidata.org/wiki/Q44380"
  },
  {
-  "id": "p039",
-  "name": "Billy Joel",
-  "known": "Singer / musician",
-  "born": "1949-05-09",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/BillyJoel2016MSG_(cropped).jpg/960px-BillyJoel2016MSG_(cropped).jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:BillyJoel2016MSG_(cropped).jpg",
-  "photoYear": 2016,
-  "photoCredit": "Photo: slgckgc, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q194333"
- },
- {
-  "id": "p040",
+  "id": "p029",
   "name": "Adele",
   "known": "Singer / musician",
   "born": "1988-05-05",
@@ -440,7 +319,7 @@
   "source": "https://www.wikidata.org/wiki/Q23215"
  },
  {
-  "id": "p041",
+  "id": "p030",
   "name": "Michelle Yeoh",
   "known": "Actor",
   "born": "1962-08-06",
@@ -451,7 +330,7 @@
   "source": "https://www.wikidata.org/wiki/Q214289"
  },
  {
-  "id": "p042",
+  "id": "p031",
   "name": "Rory McIlroy",
   "known": "Golfer",
   "born": "1989-05-04",
@@ -462,7 +341,7 @@
   "source": "https://www.wikidata.org/wiki/Q380613"
  },
  {
-  "id": "p043",
+  "id": "p032",
   "name": "Ryan Reynolds",
   "known": "Actor",
   "born": "1976-10-23",
@@ -473,40 +352,7 @@
   "source": "https://www.wikidata.org/wiki/Q192682"
  },
  {
-  "id": "p044",
-  "name": "Madonna",
-  "known": "Singer / musician",
-  "born": "1958-08-16",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/MadonnaO2171023_(97_of_133)_(53269593787)_(cropped).jpg/960px-MadonnaO2171023_(97_of_133)_(53269593787)_(cropped).jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:MadonnaO2171023_(97_of_133)_(53269593787)_(cropped).jpg",
-  "photoYear": 2023,
-  "photoCredit": "Photo: Raph_PH, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q1744"
- },
- {
-  "id": "p045",
-  "name": "Billie Eilish",
-  "known": "Singer / musician",
-  "born": "2001-12-18",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/BillieEilishO2140725-39_-_54665577407_(cropped).jpg/960px-BillieEilishO2140725-39_-_54665577407_(cropped).jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:BillieEilishO2140725-39_-_54665577407_(cropped).jpg",
-  "photoYear": 2025,
-  "photoCredit": "Photo: Raph_PH, CC BY 4.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q29564107"
- },
- {
-  "id": "p046",
-  "name": "Chappell Roan",
-  "known": "Singer / musician",
-  "born": "1998-02-19",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Chappell_Roan%2C_20_August_2025_106_(cropped).jpg/960px-Chappell_Roan%2C_20_August_2025_106_(cropped).jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Chappell_Roan%2C_20_August_2025_106_(cropped).jpg",
-  "photoYear": 2025,
-  "photoCredit": "Photo: Raph_PH, CC BY 4.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q110281146"
- },
- {
-  "id": "p047",
+  "id": "p033",
   "name": "Drew Barrymore",
   "known": "Actor",
   "born": "1975-02-22",
@@ -517,7 +363,7 @@
   "source": "https://www.wikidata.org/wiki/Q676094"
  },
  {
-  "id": "p048",
+  "id": "p034",
   "name": "Ryan Gosling",
   "known": "Actor",
   "born": "1980-11-12",
@@ -528,7 +374,7 @@
   "source": "https://www.wikidata.org/wiki/Q193815"
  },
  {
-  "id": "p049",
+  "id": "p035",
   "name": "Bill Nye",
   "known": "Science educator",
   "born": "1955-11-27",
@@ -539,7 +385,7 @@
   "source": "https://www.wikidata.org/wiki/Q2619019"
  },
  {
-  "id": "p050",
+  "id": "p036",
   "name": "Jet Li",
   "known": "Actor",
   "born": "1963-04-26",
@@ -550,7 +396,7 @@
   "source": "https://www.wikidata.org/wiki/Q159577"
  },
  {
-  "id": "p051",
+  "id": "p037",
   "name": "Tom Holland",
   "known": "Actor",
   "born": "1996-06-01",
@@ -561,7 +407,7 @@
   "source": "https://www.wikidata.org/wiki/Q2023710"
  },
  {
-  "id": "p052",
+  "id": "p038",
   "name": "Derek Jeter",
   "known": "Baseball player",
   "born": "1974-06-26",
@@ -572,18 +418,7 @@
   "source": "https://www.wikidata.org/wiki/Q353511"
  },
  {
-  "id": "p053",
-  "name": "Harry Styles",
-  "known": "Singer / musician",
-  "born": "1994-02-01",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/HarryStylesWembley170623_(14_of_93)_(52982076132)_(cropped).jpg/960px-HarryStylesWembley170623_(14_of_93)_(52982076132)_(cropped).jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:HarryStylesWembley170623_(14_of_93)_(52982076132)_(cropped).jpg",
-  "photoYear": 2023,
-  "photoCredit": "Photo: Raph_PH, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q3626966"
- },
- {
-  "id": "p054",
+  "id": "p039",
   "name": "Salma Hayek",
   "known": "Actor",
   "born": "1966-09-02",
@@ -594,7 +429,7 @@
   "source": "https://www.wikidata.org/wiki/Q125106"
  },
  {
-  "id": "p055",
+  "id": "p040",
   "name": "Catherine, Princess of Wales",
   "known": "Princess of Wales",
   "born": "1982-01-09",
@@ -605,7 +440,7 @@
   "source": "https://www.wikidata.org/wiki/Q10479"
  },
  {
-  "id": "p056",
+  "id": "p041",
   "name": "Jackie Chan",
   "known": "Actor",
   "born": "1954-04-07",
@@ -616,18 +451,7 @@
   "source": "https://www.wikidata.org/wiki/Q36970"
  },
  {
-  "id": "p057",
-  "name": "Bono",
-  "known": "Singer / musician",
-  "born": "1960-05-10",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Bono_singing_in_Indianapolis_on_Joshua_Tree_Tour_2017_9-10-17.jpg/960px-Bono_singing_in_Indianapolis_on_Joshua_Tree_Tour_2017_9-10-17.jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Bono_singing_in_Indianapolis_on_Joshua_Tree_Tour_2017_9-10-17.jpg",
-  "photoYear": 2017,
-  "photoCredit": "Photo: Daniel Hazard, CC BY sa-4.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q834621"
- },
- {
-  "id": "p058",
+  "id": "p042",
   "name": "Lionel Messi",
   "known": "Footballer",
   "born": "1987-06-24",
@@ -638,7 +462,7 @@
   "source": "https://www.wikidata.org/wiki/Q615"
  },
  {
-  "id": "p059",
+  "id": "p043",
   "name": "Brad Pitt",
   "known": "Actor",
   "born": "1963-12-18",
@@ -649,7 +473,7 @@
   "source": "https://www.wikidata.org/wiki/Q35332"
  },
  {
-  "id": "p060",
+  "id": "p044",
   "name": "Ariana Grande",
   "known": "Singer / musician",
   "born": "1993-06-26",
@@ -660,7 +484,7 @@
   "source": "https://www.wikidata.org/wiki/Q151892"
  },
  {
-  "id": "p061",
+  "id": "p045",
   "name": "Sandra Bullock",
   "known": "Actor",
   "born": "1964-07-26",
@@ -671,7 +495,7 @@
   "source": "https://www.wikidata.org/wiki/Q40791"
  },
  {
-  "id": "p062",
+  "id": "p046",
   "name": "Judi Dench",
   "known": "Actor",
   "born": "1934-12-09",
@@ -682,7 +506,7 @@
   "source": "https://www.wikidata.org/wiki/Q28054"
  },
  {
-  "id": "p063",
+  "id": "p047",
   "name": "Clint Eastwood",
   "known": "Actor",
   "born": "1930-05-31",
@@ -693,7 +517,7 @@
   "source": "https://www.wikidata.org/wiki/Q43203"
  },
  {
-  "id": "p064",
+  "id": "p048",
   "name": "Dua Lipa",
   "known": "Singer / musician",
   "born": "1995-08-22",
@@ -704,7 +528,7 @@
   "source": "https://www.wikidata.org/wiki/Q21914464"
  },
  {
-  "id": "p065",
+  "id": "p049",
   "name": "Natalie Portman",
   "known": "Actor",
   "born": "1981-06-09",
@@ -715,7 +539,7 @@
   "source": "https://www.wikidata.org/wiki/Q37876"
  },
  {
-  "id": "p066",
+  "id": "p050",
   "name": "Viola Davis",
   "known": "Actor",
   "born": "1965-08-11",
@@ -726,7 +550,7 @@
   "source": "https://www.wikidata.org/wiki/Q229181"
  },
  {
-  "id": "p067",
+  "id": "p051",
   "name": "Steve Carell",
   "known": "Actor",
   "born": "1962-08-16",
@@ -737,7 +561,7 @@
   "source": "https://www.wikidata.org/wiki/Q216221"
  },
  {
-  "id": "p068",
+  "id": "p052",
   "name": "Margot Robbie",
   "known": "Actor",
   "born": "1990-07-02",
@@ -748,7 +572,7 @@
   "source": "https://www.wikidata.org/wiki/Q1924847"
  },
  {
-  "id": "p069",
+  "id": "p053",
   "name": "Lionel Richie",
   "known": "Singer / musician",
   "born": "1949-06-20",
@@ -759,7 +583,7 @@
   "source": "https://www.wikidata.org/wiki/Q26695"
  },
  {
-  "id": "p070",
+  "id": "p054",
   "name": "Meghan, Duchess of Sussex",
   "known": "Duchess of Sussex",
   "born": "1981-08-04",
@@ -770,7 +594,7 @@
   "source": "https://www.wikidata.org/wiki/Q3304418"
  },
  {
-  "id": "p071",
+  "id": "p055",
   "name": "Jeff Goldblum",
   "known": "Actor",
   "born": "1952-10-22",
@@ -781,7 +605,7 @@
   "source": "https://www.wikidata.org/wiki/Q106706"
  },
  {
-  "id": "p072",
+  "id": "p056",
   "name": "Ben Affleck",
   "known": "Actor",
   "born": "1972-08-15",
@@ -792,7 +616,7 @@
   "source": "https://www.wikidata.org/wiki/Q483118"
  },
  {
-  "id": "p073",
+  "id": "p057",
   "name": "Harrison Ford",
   "known": "Actor",
   "born": "1942-07-13",
@@ -803,18 +627,7 @@
   "source": "https://www.wikidata.org/wiki/Q81328"
  },
  {
-  "id": "p074",
-  "name": "Neil deGrasse Tyson",
-  "known": "Astrophysicist",
-  "born": "1958-10-05",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Neil_deGrasse_Tyson_at_CSICon_2022.jpg/960px-Neil_deGrasse_Tyson_at_CSICon_2022.jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Neil_deGrasse_Tyson_at_CSICon_2022.jpg",
-  "photoYear": 2022,
-  "photoCredit": "Photo: Karl Withakay, CC BY sa-4.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q310903"
- },
- {
-  "id": "p075",
+  "id": "p058",
   "name": "Goldie Hawn",
   "known": "Actor",
   "born": "1945-11-21",
@@ -825,7 +638,7 @@
   "source": "https://www.wikidata.org/wiki/Q188459"
  },
  {
-  "id": "p076",
+  "id": "p059",
   "name": "Alicia Keys",
   "known": "Singer / musician",
   "born": "1981-01-01",
@@ -836,7 +649,7 @@
   "source": "https://www.wikidata.org/wiki/Q121507"
  },
  {
-  "id": "p077",
+  "id": "p060",
   "name": "Anthony Hopkins",
   "known": "Actor",
   "born": "1937-12-31",
@@ -847,18 +660,7 @@
   "source": "https://www.wikidata.org/wiki/Q65932"
  },
  {
-  "id": "p078",
-  "name": "Stephen Curry",
-  "known": "Basketball player",
-  "born": "1988-03-14",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Stephen_Curry%2C_Olympic_Games_2024_(cropped).jpg/960px-Stephen_Curry%2C_Olympic_Games_2024_(cropped).jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Stephen_Curry%2C_Olympic_Games_2024_(cropped).jpg",
-  "photoYear": 2024,
-  "photoCredit": "Photo: Clément Bardot, CC BY sa-4.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q352159"
- },
- {
-  "id": "p079",
+  "id": "p061",
   "name": "Serena Williams",
   "known": "Tennis player",
   "born": "1981-09-26",
@@ -869,18 +671,7 @@
   "source": "https://www.wikidata.org/wiki/Q11459"
  },
  {
-  "id": "p080",
-  "name": "Erling Haaland",
-  "known": "Footballer",
-  "born": "2000-07-21",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Erling_Braut_Haaland_Norway.jpg/960px-Erling_Braut_Haaland_Norway.jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Erling_Braut_Haaland_Norway.jpg",
-  "photoYear": 2026,
-  "photoCredit": "Photo: Jahrenvisuals, CC BY 4.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q28967995"
- },
- {
-  "id": "p081",
+  "id": "p062",
   "name": "Leonardo DiCaprio",
   "known": "Actor",
   "born": "1974-11-11",
@@ -891,7 +682,7 @@
   "source": "https://www.wikidata.org/wiki/Q38111"
  },
  {
-  "id": "p082",
+  "id": "p063",
   "name": "Nicole Kidman",
   "known": "Actor",
   "born": "1967-06-20",
@@ -902,18 +693,7 @@
   "source": "https://www.wikidata.org/wiki/Q37459"
  },
  {
-  "id": "p083",
-  "name": "Cher",
-  "known": "Singer / musician",
-  "born": "1946-05-20",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cher_in_2019_cropped.jpg/960px-Cher_in_2019_cropped.jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Cher_in_2019_cropped.jpg",
-  "photoYear": 2019,
-  "photoCredit": "Photo: Raph_PH, CC BY sa-4.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q12003"
- },
- {
-  "id": "p084",
+  "id": "p064",
   "name": "Sigourney Weaver",
   "known": "Actor",
   "born": "1949-10-08",
@@ -924,7 +704,7 @@
   "source": "https://www.wikidata.org/wiki/Q102124"
  },
  {
-  "id": "p085",
+  "id": "p065",
   "name": "Paul Rudd",
   "known": "Actor",
   "born": "1969-04-06",
@@ -935,7 +715,7 @@
   "source": "https://www.wikidata.org/wiki/Q276525"
  },
  {
-  "id": "p086",
+  "id": "p066",
   "name": "Antonio Banderas",
   "known": "Actor",
   "born": "1960-08-10",
@@ -946,7 +726,7 @@
   "source": "https://www.wikidata.org/wiki/Q41548"
  },
  {
-  "id": "p087",
+  "id": "p067",
   "name": "Daniel Radcliffe",
   "known": "Actor",
   "born": "1989-07-23",
@@ -957,7 +737,7 @@
   "source": "https://www.wikidata.org/wiki/Q38119"
  },
  {
-  "id": "p088",
+  "id": "p068",
   "name": "Emma Stone",
   "known": "Actor",
   "born": "1988-11-06",
@@ -968,7 +748,7 @@
   "source": "https://www.wikidata.org/wiki/Q147077"
  },
  {
-  "id": "p089",
+  "id": "p069",
   "name": "Andy Murray",
   "known": "Tennis player",
   "born": "1987-05-15",
@@ -979,7 +759,7 @@
   "source": "https://www.wikidata.org/wiki/Q10125"
  },
  {
-  "id": "p090",
+  "id": "p070",
   "name": "Tom Cruise",
   "known": "Actor",
   "born": "1962-07-03",
@@ -990,7 +770,7 @@
   "source": "https://www.wikidata.org/wiki/Q37079"
  },
  {
-  "id": "p091",
+  "id": "p071",
   "name": "Angelina Jolie",
   "known": "Actor",
   "born": "1975-06-04",
@@ -1001,7 +781,7 @@
   "source": "https://www.wikidata.org/wiki/Q13909"
  },
  {
-  "id": "p092",
+  "id": "p072",
   "name": "Bryan Cranston",
   "known": "Actor",
   "born": "1956-03-07",
@@ -1012,18 +792,7 @@
   "source": "https://www.wikidata.org/wiki/Q23547"
  },
  {
-  "id": "p093",
-  "name": "Venus Williams",
-  "known": "Tennis player",
-  "born": "1980-06-17",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Venus_Williams_(14948553428).jpg/960px-Venus_Williams_(14948553428).jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Venus_Williams_(14948553428).jpg",
-  "photoYear": 2014,
-  "photoCredit": "Photo: Tatiana from Moscow, Russia, CC BY sa-2.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q11578"
- },
- {
-  "id": "p094",
+  "id": "p073",
   "name": "Patrick Mahomes",
   "known": "American football player",
   "born": "1995-09-17",
@@ -1034,7 +803,7 @@
   "source": "https://www.wikidata.org/wiki/Q19667998"
  },
  {
-  "id": "p095",
+  "id": "p074",
   "name": "Anne Hathaway",
   "known": "Actor",
   "born": "1982-11-12",
@@ -1045,7 +814,7 @@
   "source": "https://www.wikidata.org/wiki/Q36301"
  },
  {
-  "id": "p096",
+  "id": "p075",
   "name": "Usher",
   "known": "Singer / musician",
   "born": "1978-10-14",
@@ -1056,7 +825,7 @@
   "source": "https://www.wikidata.org/wiki/Q165911"
  },
  {
-  "id": "p097",
+  "id": "p076",
   "name": "Tom Hanks",
   "known": "Actor",
   "born": "1956-07-09",
@@ -1067,18 +836,7 @@
   "source": "https://www.wikidata.org/wiki/Q2263"
  },
  {
-  "id": "p098",
-  "name": "Morgan Freeman",
-  "known": "Actor",
-  "born": "1937-06-01",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Morgan_Freeman_Las_Vegas_2025.jpg/960px-Morgan_Freeman_Las_Vegas_2025.jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Morgan_Freeman_Las_Vegas_2025.jpg",
-  "photoYear": 2025,
-  "photoCredit": "Photo: TaurusEmerald, CC BY sa-4.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q48337"
- },
- {
-  "id": "p099",
+  "id": "p077",
   "name": "Halle Berry",
   "known": "Actor",
   "born": "1966-08-14",
@@ -1089,7 +847,7 @@
   "source": "https://www.wikidata.org/wiki/Q1033016"
  },
  {
-  "id": "p100",
+  "id": "p078",
   "name": "George R. R. Martin",
   "known": "Author",
   "born": "1948-09-20",
@@ -1100,7 +858,7 @@
   "source": "https://www.wikidata.org/wiki/Q181677"
  },
  {
-  "id": "p101",
+  "id": "p079",
   "name": "Jennifer Hudson",
   "known": "Singer / musician",
   "born": "1981-09-12",
@@ -1111,7 +869,7 @@
   "source": "https://www.wikidata.org/wiki/Q192410"
  },
  {
-  "id": "p102",
+  "id": "p080",
   "name": "Florence Pugh",
   "known": "Actor",
   "born": "1996-01-03",
@@ -1122,18 +880,7 @@
   "source": "https://www.wikidata.org/wiki/Q22277803"
  },
  {
-  "id": "p103",
-  "name": "Keanu Reeves",
-  "known": "Actor",
-  "born": "1964-09-02",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Keanu_Reeves_%E2%80%93_Dogstar_%E2%80%93_Tons_of_Rock_2026-3.jpg/960px-Keanu_Reeves_%E2%80%93_Dogstar_%E2%80%93_Tons_of_Rock_2026-3.jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Keanu_Reeves_%E2%80%93_Dogstar_%E2%80%93_Tons_of_Rock_2026-3.jpg",
-  "photoYear": 2026,
-  "photoCredit": "Photo: Birgit Fostervold, CC BY sa-4.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q43416"
- },
- {
-  "id": "p104",
+  "id": "p081",
   "name": "Denzel Washington",
   "known": "Actor",
   "born": "1954-12-28",
@@ -1144,18 +891,7 @@
   "source": "https://www.wikidata.org/wiki/Q42101"
  },
  {
-  "id": "p105",
-  "name": "Idris Elba",
-  "known": "Actor",
-  "born": "1972-09-06",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Idris_Elba_at_the_2025_Red_Sea_Film_Festival_20251210_(1).jpg/960px-Idris_Elba_at_the_2025_Red_Sea_Film_Festival_20251210_(1).jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Idris_Elba_at_the_2025_Red_Sea_Film_Festival_20251210_(1).jpg",
-  "photoYear": 2025,
-  "photoCredit": "Photo: Zafer, CC BY 4.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q342604"
- },
- {
-  "id": "p106",
+  "id": "p082",
   "name": "Tim Cook",
   "known": "Apple CEO",
   "born": "1960-11-01",
@@ -1166,7 +902,7 @@
   "source": "https://www.wikidata.org/wiki/Q265852"
  },
  {
-  "id": "p107",
+  "id": "p083",
   "name": "Katy Perry",
   "known": "Singer / musician",
   "born": "1984-10-25",
@@ -1177,7 +913,7 @@
   "source": "https://www.wikidata.org/wiki/Q42493"
  },
  {
-  "id": "p108",
+  "id": "p084",
   "name": "Michael Phelps",
   "known": "Swimmer",
   "born": "1985-06-30",
@@ -1188,7 +924,7 @@
   "source": "https://www.wikidata.org/wiki/Q39562"
  },
  {
-  "id": "p109",
+  "id": "p085",
   "name": "Rihanna",
   "known": "Singer / musician",
   "born": "1988-02-20",
@@ -1199,7 +935,7 @@
   "source": "https://www.wikidata.org/wiki/Q36844"
  },
  {
-  "id": "p110",
+  "id": "p086",
   "name": "Travis Kelce",
   "known": "American football player",
   "born": "1989-10-05",
@@ -1210,7 +946,7 @@
   "source": "https://www.wikidata.org/wiki/Q7836292"
  },
  {
-  "id": "p111",
+  "id": "p087",
   "name": "Magic Johnson",
   "known": "Basketball player",
   "born": "1959-08-14",
@@ -1221,18 +957,7 @@
   "source": "https://www.wikidata.org/wiki/Q134183"
  },
  {
-  "id": "p112",
-  "name": "Beyoncé",
-  "known": "Singer / musician",
-  "born": "1981-09-04",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(10_of_118)_(52946364598)_(best_crop).jpg/960px-Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(10_of_118)_(52946364598)_(best_crop).jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(10_of_118)_(52946364598)_(best_crop).jpg",
-  "photoYear": 2023,
-  "photoCredit": "Photo: Raph_PH, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q36153"
- },
- {
-  "id": "p113",
+  "id": "p088",
   "name": "Rupert Grint",
   "known": "Actor",
   "born": "1988-08-24",
@@ -1243,7 +968,7 @@
   "source": "https://www.wikidata.org/wiki/Q19190"
  },
  {
-  "id": "p114",
+  "id": "p089",
   "name": "Joe Biden",
   "known": "Former US president",
   "born": "1942-11-20",
@@ -1254,7 +979,7 @@
   "source": "https://www.wikidata.org/wiki/Q6279"
  },
  {
-  "id": "p115",
+  "id": "p090",
   "name": "Zendaya",
   "known": "Actor",
   "born": "1996-09-01",
@@ -1265,18 +990,7 @@
   "source": "https://www.wikidata.org/wiki/Q189489"
  },
  {
-  "id": "p116",
-  "name": "Helen Mirren",
-  "known": "Actor",
-  "born": "1945-07-26",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Helen_Mirren_-_Tribute_Awards_-_TIFF_2026.jpg/960px-Helen_Mirren_-_Tribute_Awards_-_TIFF_2026.jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Helen_Mirren_-_Tribute_Awards_-_TIFF_2026.jpg",
-  "photoYear": 2026,
-  "photoCredit": "Photo: Sarran Hamilton, CC BY sa-4.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q349391"
- },
- {
-  "id": "p117",
+  "id": "p091",
   "name": "Julia Roberts",
   "known": "Actor",
   "born": "1967-10-28",
@@ -1287,18 +1001,7 @@
   "source": "https://www.wikidata.org/wiki/Q40523"
  },
  {
-  "id": "p118",
-  "name": "Naomi Osaka",
-  "known": "Tennis player",
-  "born": "1997-10-16",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Naomi_Osaka_2017_Wimbledon.jpg/960px-Naomi_Osaka_2017_Wimbledon.jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Naomi_Osaka_2017_Wimbledon.jpg",
-  "photoYear": 2017,
-  "photoCredit": "Photo: si.robi, CC BY sa-2.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q17466583"
- },
- {
-  "id": "p119",
+  "id": "p092",
   "name": "Tiger Woods",
   "known": "Golfer",
   "born": "1975-12-30",
@@ -1309,7 +1012,7 @@
   "source": "https://www.wikidata.org/wiki/Q10993"
  },
  {
-  "id": "p120",
+  "id": "p093",
   "name": "Greta Thunberg",
   "known": "Climate activist",
   "born": "2003-01-03",
@@ -1320,7 +1023,7 @@
   "source": "https://www.wikidata.org/wiki/Q56434717"
  },
  {
-  "id": "p121",
+  "id": "p094",
   "name": "Jodie Foster",
   "known": "Actor",
   "born": "1962-11-19",
@@ -1331,7 +1034,7 @@
   "source": "https://www.wikidata.org/wiki/Q41351"
  },
  {
-  "id": "p122",
+  "id": "p095",
   "name": "Steve Wozniak",
   "known": "Apple co-founder",
   "born": "1950-08-11",
@@ -1342,18 +1045,7 @@
   "source": "https://www.wikidata.org/wiki/Q483382"
  },
  {
-  "id": "p123",
-  "name": "Willie Nelson",
-  "known": "Singer / musician",
-  "born": "1933-04-29",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Willie_Nelson_in_Redmond%2C_Washington_2008.jpg/960px-Willie_Nelson_in_Redmond%2C_Washington_2008.jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Willie_Nelson_in_Redmond%2C_Washington_2008.jpg",
-  "photoYear": 2008,
-  "photoCredit": "Photo: Minette Layne, CC BY sa-2.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q206112"
- },
- {
-  "id": "p124",
+  "id": "p096",
   "name": "Adam Sandler",
   "known": "Actor",
   "born": "1966-09-09",
@@ -1364,7 +1056,7 @@
   "source": "https://www.wikidata.org/wiki/Q132952"
  },
  {
-  "id": "p125",
+  "id": "p097",
   "name": "Timothée Chalamet",
   "known": "Actor",
   "born": "1995-12-27",
@@ -1375,7 +1067,7 @@
   "source": "https://www.wikidata.org/wiki/Q19877770"
  },
  {
-  "id": "p126",
+  "id": "p098",
   "name": "Jamie Lee Curtis",
   "known": "Actor",
   "born": "1958-11-22",
@@ -1386,18 +1078,7 @@
   "source": "https://www.wikidata.org/wiki/Q106997"
  },
  {
-  "id": "p127",
-  "name": "Rod Stewart",
-  "known": "Singer / musician",
-  "born": "1945-01-10",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Rod_Stewart_at_Coca-Cola_Amphitheater%2C_Birmingham%2C_Alabama_2025.jpg/960px-Rod_Stewart_at_Coca-Cola_Amphitheater%2C_Birmingham%2C_Alabama_2025.jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Rod_Stewart_at_Coca-Cola_Amphitheater%2C_Birmingham%2C_Alabama_2025.jpg",
-  "photoYear": 2025,
-  "photoCredit": "Photo: Michael Cohn Photo, CC BY sa-4.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q182655"
- },
- {
-  "id": "p128",
+  "id": "p099",
   "name": "Mark Ruffalo",
   "known": "Actor",
   "born": "1967-11-22",
@@ -1408,18 +1089,7 @@
   "source": "https://www.wikidata.org/wiki/Q41422"
  },
  {
-  "id": "p129",
-  "name": "Snoop Dogg",
-  "known": "Singer / musician",
-  "born": "1971-10-20",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Snoop_Dogg_2023_(53775197331)_(cropped)_(cropped).jpg/960px-Snoop_Dogg_2023_(53775197331)_(cropped)_(cropped).jpg",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Snoop_Dogg_2023_(53775197331)_(cropped)_(cropped).jpg",
-  "photoYear": 2023,
-  "photoCredit": "Photo: Bruce Baker from Sydney, Australia, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://www.wikidata.org/wiki/Q6096"
- },
- {
-  "id": "p130",
+  "id": "p100",
   "name": "Benedict Cumberbatch",
   "known": "Actor",
   "born": "1976-07-19",
@@ -1430,7 +1100,7 @@
   "source": "https://www.wikidata.org/wiki/Q244674"
  },
  {
-  "id": "p131",
+  "id": "p101",
   "name": "Pedro Pascal",
   "known": "Actor",
   "born": "1975-04-02",
@@ -1441,7 +1111,7 @@
   "source": "https://www.wikidata.org/wiki/Q14752155"
  },
  {
-  "id": "p132",
+  "id": "p102",
   "name": "Tilda Swinton",
   "known": "Actor",
   "born": "1960-11-04",
@@ -1452,7 +1122,7 @@
   "source": "https://www.wikidata.org/wiki/Q200534"
  },
  {
-  "id": "p133",
+  "id": "p103",
   "name": "Samuel L. Jackson",
   "known": "Actor",
   "born": "1948-12-21",

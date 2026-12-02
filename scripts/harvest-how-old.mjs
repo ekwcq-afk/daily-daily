@@ -7,6 +7,12 @@
 // person's Commons category, prefers the newest "<Name> in <year>" sub-category, and picks the
 // file with the latest date that names the person; it reads the licence and author from the
 // file's own page. Review the photos by eye before using them.
+//
+// Photo standard (check every one by eye before adding it to data/howold.json):
+// a clean, recent portrait of the actual person — face clearly visible, roughly head and
+// shoulders. Reject: costumes or characters (e.g. an actor as the Joker), stage/concert shots,
+// sunglasses, hats or hoods hiding the face, action or sports shots, distant or full-body shots,
+// group photos, signatures, posters, statues, sketches, signs or anything that isn't them.
 import fs from "node:fs";
 import crypto from "node:crypto";
 import { args } from "./lib/listings.mjs";
