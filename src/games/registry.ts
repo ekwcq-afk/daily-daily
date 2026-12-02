@@ -11,12 +11,16 @@ import { ranked } from "./ranked/meta";
 import { ten } from "./ten/meta";
 import { shade } from "./shade/meta";
 import { unicorn } from "./unicorn/meta";
+import { balance } from "./balance/meta";
+import { sizeUp } from "./size-up/meta";
 
 export const games: GameDefinition[] = [
   { ...whoSaidIt, load: () => import("./who-said-it/Game") },
   { ...ranked, load: () => import("./ranked/Game") },
   { ...ten, load: () => import("./ten/Game") },
   { ...shade, load: () => import("./shade/Game") },
+  { ...balance, load: () => import("./balance/Game") },
+  { ...sizeUp, load: () => import("./size-up/Game") },
   { ...unicorn, load: () => import("./unicorn/Game") },
 ];
 

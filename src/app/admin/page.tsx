@@ -5,14 +5,17 @@ import { games } from "@/games/registry";
 import { getGameServer } from "@/lib/puzzles";
 import { todayKey, puzzleNumberForDate } from "@/lib/date";
 import type { ContentData } from "@/games/types";
-import { requireAdmin } from "./guard";
+import { adminPageAccess } from "./guard";
+import { NoAccess } from "./NoAccess";
 import { importSeed, toggleActive } from "./actions";
 
 export const metadata: Metadata = { title: "Admin", robots: { index: false } };
 export const dynamic = "force-dynamic";
 
 export default async function AdminPage({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
-  const { db } = await requireAdmin();
+  const access = await adminPageAccess();
+  if (!access.ok) return <NoAccess reason={access.reason} />;
+  const { db } = access;
   const sp = await searchParams;
   const game = games.find((g) => g.slug === sp.game) ?? games[0];
   const server = getGameServer(game.slug)!;

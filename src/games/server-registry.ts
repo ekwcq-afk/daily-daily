@@ -6,6 +6,8 @@ import { rankedServer } from "./ranked/server";
 import { tenServer } from "./ten/server";
 import { shadeServer } from "./shade/server";
 import { unicornServer } from "./unicorn/server";
+import { balanceServer } from "./balance/server";
+import { sizeUpServer } from "./size-up/server";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const gameServers: Record<string, GameServer<any, any, any>> = {
@@ -13,5 +15,7 @@ export const gameServers: Record<string, GameServer<any, any, any>> = {
   [rankedServer.slug]: rankedServer,
   [tenServer.slug]: tenServer,
   [shadeServer.slug]: shadeServer,
+  [balanceServer.slug]: balanceServer,
+  [sizeUpServer.slug]: sizeUpServer,
   [unicornServer.slug]: unicornServer,
 };

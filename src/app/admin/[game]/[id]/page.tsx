@@ -4,7 +4,8 @@ import { notFound } from "next/navigation";
 import { Page } from "@/components/Page";
 import { getGame } from "@/games/registry";
 import { getGameServer } from "@/lib/puzzles";
-import { requireAdmin } from "../../guard";
+import { adminPageAccess } from "../../guard";
+import { NoAccess } from "../../NoAccess";
 import { deleteItem } from "../../actions";
 import { ItemForm } from "./ItemForm";
 
@@ -12,7 +13,9 @@ export const metadata: Metadata = { title: "Edit content", robots: { index: fals
 export const dynamic = "force-dynamic";
 
 export default async function EditItemPage({ params }: { params: Promise<{ game: string; id: string }> }) {
-  const { db } = await requireAdmin();
+  const access = await adminPageAccess();
+  if (!access.ok) return <NoAccess reason={access.reason} />;
+  const { db } = access;
   const { game, id: rawId } = await params;
   const id = decodeURIComponent(rawId);
   const meta = getGame(game);

@@ -10,6 +10,8 @@ const COLORS: Record<string, [string, string]> = {
   ten: ["#fbbf24", "#f43f5e"],
   shade: ["#8b5cf6", "#22d3ee"],
   unicorn: ["#8b5cf6", "#22d3ee"],
+  balance: ["#fcd34d", "#fb7185"],
+  "size-up": ["#38bdf8", "#6366f1"],
 };
 
 /** A clean share card: game name, one line, and the site name. */
