@@ -11,7 +11,7 @@ export function Countdown({ className = "" }: { className?: string }) {
     return () => clearInterval(id);
   }, []);
   return (
-    <div className={`text-center ${className}`}>
+    <div className={className.includes("text-left") ? className : `text-center ${className}`}>
       <div className="text-xs font-medium text-muted">Next puzzles in</div>
       <div className="font-display text-2xl font-semibold tabular-nums">{ms === null ? "--:--:--" : formatCountdown(ms)}</div>
     </div>

@@ -8,6 +8,7 @@ import { AdSlot } from "./AdSlot";
 import { Countdown } from "./Countdown";
 import { StatsModal } from "./StatsModal";
 import { GameIcon } from "./GameIcon";
+import { Summary } from "./Summary";
 import { ArrowIcon, CheckIcon, FlameIcon } from "./icons";
 
 export function HomeGames() {
@@ -56,7 +57,7 @@ export function HomeGames() {
               <GameIcon game={g} size={52} />
               <div className="min-w-0 flex-1">
                 <div className="font-display text-lg font-semibold leading-tight">{g.name}</div>
-                <div className="mt-0.5 truncate text-sm text-muted">{done[g.slug] ?? g.tagline}</div>
+                <div className="mt-0.5 truncate text-sm text-muted">{done[g.slug] ? <Summary text={done[g.slug]!} size="sm" /> : g.tagline}</div>
               </div>
               {done[g.slug] ? (
                 <span className="grid h-8 w-8 place-items-center rounded-full bg-good/15 text-good" aria-label="Played">

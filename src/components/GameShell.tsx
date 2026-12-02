@@ -16,6 +16,7 @@ import { ShareButton } from "./ShareButton";
 import { Countdown } from "./Countdown";
 import { useAuth } from "./AuthProvider";
 import { GameIcon } from "./GameIcon";
+import { Summary } from "./Summary";
 import { ArrowIcon, CheckIcon } from "./icons";
 
 async function fetchPuzzle(slug: string, date: string | undefined, guesses: unknown[]): Promise<PuzzleResponse> {
@@ -144,7 +145,7 @@ export function GameShell({ slug }: { slug: string }) {
         {data?.result && share && (
           <section className="chunky space-y-4 p-5 text-center animate-rise">
             <div className="text-sm font-medium text-muted">{data.result.won ? "Nailed it" : "Not today"}</div>
-            <div className="font-display text-2xl font-semibold">{data.result.summary}</div>
+            <Summary text={data.result.summary} className="justify-center font-display text-2xl font-semibold tabular-nums" />
             <div className="flex flex-wrap items-center justify-center gap-4">
               <ShareButton text={share} />
               <Countdown />
