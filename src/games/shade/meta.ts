@@ -15,4 +15,5 @@ export const shade: GameMeta = {
   distributionBuckets: ["95+", "90+", "80+", "70+", "50+", "<50"],
   distributionLabel: "% match",
   contentLabel: "Color",
+  group: "skill",
 };

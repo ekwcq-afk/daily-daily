@@ -119,6 +119,13 @@ export function GameShell({ slug }: { slug: string }) {
 
   const share = data?.result ? `${game.name} #${data.puzzle} ${data.result.summary}\n${siteConfig.url}/${slug}` : undefined;
   const others = games.filter((g) => g.slug !== slug);
+  // Next up: the games not finished yet today (up to 4), so the list stays short.
+  const [upNext, setUpNext] = useState<string[] | null>(null);
+  useEffect(() => {
+    if (!data?.result) return;
+    setUpNext(others.filter((g) => !getDayFor(g.slug, data.puzzle)?.result).map((g) => g.slug));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [data?.result, data?.puzzle, slug]);
 
   return (
     <>
@@ -152,16 +159,25 @@ export function GameShell({ slug }: { slug: string }) {
             </div>
             {enabled && !user && (
               <p className="text-sm">
-                <Link href="/login" className="font-bold underline">Sign in</Link> to save this result and get on the leaderboard.
+                <Link href="/login" className="font-medium underline underline-offset-4">Sign in</Link> to save this result and get on the leaderboard.
               </p>
             )}
             <div className="border-t border-line pt-4">
-              <div className="mb-3 text-left text-sm font-medium text-muted">Keep the streak going</div>
-              <div className="space-y-2">
-                {others.map((g) => (
-                  <NextGameLink key={g.slug} slug={g.slug} puzzle={data.puzzle} />
-                ))}
-              </div>
+              {upNext && upNext.length === 0 ? (
+                <p className="text-sm font-medium">All {games.length} done today. Your daily streak is safe. 🔥</p>
+              ) : (
+                <>
+                  <div className="mb-3 flex items-baseline justify-between text-sm">
+                    <span className="font-medium text-muted">Up next</span>
+                    {upNext && <span className="text-muted">{upNext.length} left today</span>}
+                  </div>
+                  <div className="space-y-2">
+                    {(upNext ?? others.map((g) => g.slug)).slice(0, 4).map((g) => (
+                      <NextGameLink key={g} slug={g} puzzle={data.puzzle} />
+                    ))}
+                  </div>
+                </>
+              )}
             </div>
             <Link href={`/leaderboard?game=${slug}`} className="inline-block text-sm font-medium text-muted underline-offset-4 hover:underline">See today&apos;s leaderboard</Link>
           </section>

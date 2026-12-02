@@ -11,6 +11,11 @@ import { GameIcon } from "./GameIcon";
 import { Summary } from "./Summary";
 import { ArrowIcon, CheckIcon, FlameIcon } from "./icons";
 
+const SECTIONS = [
+  { key: "skill", title: "Skill", blurb: "Quick tests of eye and timing" },
+  { key: "trivia", title: "Trivia", blurb: "How much do you know?" },
+] as const;
+
 export function HomeGames() {
   const day = useDayIndex();
   const v = useStorageVersion();
@@ -50,29 +55,41 @@ export function HomeGames() {
         </div>
       </button>
 
-      <div className="space-y-3">
-        {games.map((g, i) => (
-          <Fragment key={g.slug}>
-            <Link href={`/${g.slug}`} className="chunky press group flex items-center gap-4 px-4 py-4">
-              <GameIcon game={g} size={52} />
-              <div className="min-w-0 flex-1">
-                <div className="font-display text-lg font-semibold leading-tight">{g.name}</div>
-                <div className="mt-0.5 truncate text-sm text-muted">{done[g.slug] ? <Summary text={done[g.slug]!} size="sm" /> : g.tagline}</div>
-              </div>
-              {done[g.slug] ? (
-                <span className="grid h-8 w-8 place-items-center rounded-full bg-good/15 text-good" aria-label="Played">
-                  <CheckIcon className="h-4 w-4" />
-                </span>
-              ) : (
-                <span className="flex items-center gap-1 rounded-full bg-ink px-3.5 py-1.5 text-sm font-semibold text-paper transition-transform group-hover:translate-x-0.5">
-                  Play <ArrowIcon className="h-3.5 w-3.5" />
-                </span>
-              )}
-            </Link>
-            {i === 1 && <AdSlot placement="home" />}
-          </Fragment>
-        ))}
-      </div>
+      {SECTIONS.map((sec, si) => {
+        const list = games.filter((g) => (g.group ?? "skill") === sec.key);
+        if (!list.length) return null;
+        return (
+          <section key={sec.key} className={si ? "mt-8" : ""}>
+            <div className="mb-3 flex items-baseline justify-between px-1">
+              <h2 className="font-display text-lg font-semibold">{sec.title}</h2>
+              <span className="text-sm text-muted">{sec.blurb}</span>
+            </div>
+            <div className="space-y-3">
+              {list.map((g, i) => (
+                <Fragment key={g.slug}>
+                  <Link href={`/${g.slug}`} className="chunky press group flex items-center gap-4 px-4 py-3.5">
+                    <GameIcon game={g} size={48} />
+                    <div className="min-w-0 flex-1">
+                      <div className="font-display text-[17px] font-semibold leading-tight">{g.name}</div>
+                      <div className="mt-0.5 truncate text-sm text-muted">{done[g.slug] ? <Summary text={done[g.slug]!} size="sm" /> : g.tagline}</div>
+                    </div>
+                    {done[g.slug] ? (
+                      <span className="grid h-8 w-8 place-items-center rounded-full bg-good/15 text-good" aria-label="Played">
+                        <CheckIcon className="h-4 w-4" />
+                      </span>
+                    ) : (
+                      <span className="flex items-center gap-1 rounded-full bg-ink px-3.5 py-1.5 text-sm font-semibold text-paper transition-transform group-hover:translate-x-0.5">
+                        Play <ArrowIcon className="h-3.5 w-3.5" />
+                      </span>
+                    )}
+                  </Link>
+                  {si === 0 && i === 2 && <AdSlot placement="home" />}
+                </Fragment>
+              ))}
+            </div>
+          </section>
+        );
+      })}
 
       <Countdown className="mt-10" />
       <StatsModal open={statsOpen} onClose={() => setStatsOpen(false)} puzzle={puzzle ?? undefined} />

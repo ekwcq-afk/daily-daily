@@ -15,4 +15,5 @@ export const howOld: GameMeta = {
   distributionBuckets: ["1", "2", "3", "X"],
   distributionLabel: "Tries to get it exactly",
   contentLabel: "Person",
+  group: "trivia",
 };

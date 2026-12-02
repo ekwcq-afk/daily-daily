@@ -15,4 +15,5 @@ export const whoSaidIt: GameMeta = {
   distributionBuckets: ["0", "1", "2", "3", "4", "5"],
   distributionLabel: "Correct answers",
   contentLabel: "Quote",
+  group: "trivia",
 };

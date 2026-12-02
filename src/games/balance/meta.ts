@@ -15,4 +15,5 @@ export const balance: GameMeta = {
   distributionBuckets: ["≤1.5%", "≤3%", "≤5%", "≤10%", "10%+"],
   distributionLabel: "Best try, % off",
   contentLabel: "Sculpture",
+  group: "skill",
 };

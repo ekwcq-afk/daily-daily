@@ -48,6 +48,8 @@ export interface GameMeta {
   distributionLabel?: string;
   /** Singular noun for the admin page, e.g. "Listing". */
   contentLabel: string;
+  /** Home page section. */
+  group?: "skill" | "trivia";
 }
 
 export interface GameDefinition extends GameMeta {

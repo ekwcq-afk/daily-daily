@@ -16,4 +16,5 @@ export const ten: GameMeta = {
   distributionBuckets: ["0.00", "<0.05", "<0.10", "<0.25", "<0.50", "0.50+"],
   distributionLabel: "Best try, seconds off",
   contentLabel: "Target",
+  group: "skill",
 };

@@ -15,4 +15,5 @@ export const sizeUp: GameMeta = {
   distributionBuckets: ["95+", "90+", "80+", "70+", "<70"],
   distributionLabel: "Average match",
   contentLabel: "Shapes",
+  group: "skill",
 };

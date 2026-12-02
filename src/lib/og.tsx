@@ -11,6 +11,10 @@ const COLORS: Record<string, [string, string]> = {
   shade: ["#8b5cf6", "#22d3ee"],
   unicorn: ["#8b5cf6", "#22d3ee"],
   balance: ["#fcd34d", "#fb7185"],
+  "blind-catch": ["#f87171", "#ec4899"],
+  "dead-center": ["#e879f9", "#6366f1"],
+  "sweet-spot": ["#bef264", "#14b8a6"],
+  "how-old": ["#fb7185", "#d946ef"],
   "size-up": ["#38bdf8", "#6366f1"],
 };
 
