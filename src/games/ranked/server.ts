@@ -75,7 +75,7 @@ export const rankedServer: GameServer<RankedGuess, RankedView, RankedItem> = {
         won,
         bucket: won ? String(n) : "X",
         score: won ? [5, 3, 1][n - 1] : 0,
-        summary: `${won ? n : "X"}/${TRIES} ${attempts.map((a) => a.correct.map((c) => (c ? "🟩" : "⬜")).join("")).join(" ")}`,
+        summary: `${won ? n : "X"}/${TRIES} ${attempts[attempts.length - 1].correct.map((c) => (c ? "🟩" : "⬜")).join("")}`,
       },
     };
   },

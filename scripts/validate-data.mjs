@@ -52,6 +52,12 @@ check("howmany.json", { id: "string", kind: "string", count: "number" }, (h, f) 
   if (h.count < 1 || h.count > 2000) fail(f, h, "count 1–2000");
 });
 
+check("ranked.json", { id: "string", prompt: "string", unit: "string", items: "array" }, (r, f) => {
+  if (r.items.length !== 5) fail(f, r, "needs exactly 5 items");
+  const vals = r.items.map((i) => i.value);
+  if (new Set(vals).size !== 5) fail(f, r, "values must all differ");
+});
+
 if (problems) {
   console.error(`\n${problems} problem(s)`);
   process.exit(1);

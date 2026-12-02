@@ -1,1 +1,7922 @@
-[]
+[
+ {
+  "id": "r001",
+  "prompt": "Sort these countries by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Iraq",
+    "value": 38274618,
+    "source": "https://www.wikidata.org/wiki/Q796"
+   },
+   {
+    "name": "Portugal",
+    "value": 10347892,
+    "source": "https://www.wikidata.org/wiki/Q45"
+   },
+   {
+    "name": "Slovakia",
+    "value": 5409407,
+    "source": "https://www.wikidata.org/wiki/Q214"
+   },
+   {
+    "name": "France",
+    "value": 68605616,
+    "source": "https://www.wikidata.org/wiki/Q142"
+   },
+   {
+    "name": "Lithuania",
+    "value": 2860002,
+    "source": "https://www.wikidata.org/wiki/Q37"
+   }
+  ]
+ },
+ {
+  "id": "r002",
+  "prompt": "Sort these countries by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Iceland",
+    "value": 103004,
+    "source": "https://www.wikidata.org/wiki/Q189"
+   },
+   {
+    "name": "Sweden",
+    "value": 528861.1,
+    "source": "https://www.wikidata.org/wiki/Q34"
+   },
+   {
+    "name": "Colombia",
+    "value": 1141748,
+    "source": "https://www.wikidata.org/wiki/Q739"
+   },
+   {
+    "name": "United Kingdom",
+    "value": 242495,
+    "source": "https://www.wikidata.org/wiki/Q145"
+   },
+   {
+    "name": "Democratic Republic of the Congo",
+    "value": 2345410,
+    "source": "https://www.wikidata.org/wiki/Q974"
+   }
+  ]
+ },
+ {
+  "id": "r003",
+  "prompt": "Sort these cities by population (within city limits), biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Seoul",
+    "value": 9668465,
+    "source": "https://www.wikidata.org/wiki/Q8684"
+   },
+   {
+    "name": "Nagoya",
+    "value": 2326844,
+    "source": "https://www.wikidata.org/wiki/Q11751"
+   },
+   {
+    "name": "Tianjin",
+    "value": 13866009,
+    "source": "https://www.wikidata.org/wiki/Q11736"
+   },
+   {
+    "name": "Guangzhou",
+    "value": 18676605,
+    "source": "https://www.wikidata.org/wiki/Q16572"
+   },
+   {
+    "name": "Chongqing",
+    "value": 32054159,
+    "source": "https://www.wikidata.org/wiki/Q11725"
+   }
+  ]
+ },
+ {
+  "id": "r004",
+  "prompt": "Sort these mountains by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Mount St. Helens",
+    "value": 2549,
+    "source": "https://www.wikidata.org/wiki/Q4675"
+   },
+   {
+    "name": "Table Mountain",
+    "value": 1085,
+    "source": "https://www.wikidata.org/wiki/Q213360"
+   },
+   {
+    "name": "Mount Whitney",
+    "value": 4421,
+    "source": "https://www.wikidata.org/wiki/Q235539"
+   },
+   {
+    "name": "Mount Vesuvius",
+    "value": 1297,
+    "source": "https://www.wikidata.org/wiki/Q524"
+   },
+   {
+    "name": "Aconcagua",
+    "value": 6962,
+    "source": "https://www.wikidata.org/wiki/Q39739"
+   }
+  ]
+ },
+ {
+  "id": "r005",
+  "prompt": "Sort these buildings by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Bank of China Tower",
+    "value": 367.4,
+    "source": "https://www.wikidata.org/wiki/Q214855"
+   },
+   {
+    "name": "Tuntex Sky Tower",
+    "value": 323,
+    "source": "https://www.wikidata.org/wiki/Q337631"
+   },
+   {
+    "name": "Landmark 81",
+    "value": 461.5,
+    "source": "https://www.wikidata.org/wiki/Q18640924"
+   },
+   {
+    "name": "Singer Building",
+    "value": 187,
+    "source": "https://www.wikidata.org/wiki/Q651362"
+   },
+   {
+    "name": "Woolworth Building",
+    "value": 241,
+    "source": "https://www.wikidata.org/wiki/Q217652"
+   }
+  ]
+ },
+ {
+  "id": "r006",
+  "prompt": "Sort these rivers by length, longest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Nile",
+    "value": 6650,
+    "source": "https://www.wikidata.org/wiki/Q3392"
+   },
+   {
+    "name": "Amur River",
+    "value": 2824,
+    "source": "https://www.wikidata.org/wiki/Q6862"
+   },
+   {
+    "name": "Gambia River",
+    "value": 1130,
+    "source": "https://www.wikidata.org/wiki/Q160819"
+   },
+   {
+    "name": "Dniester",
+    "value": 1352,
+    "source": "https://www.wikidata.org/wiki/Q131210"
+   },
+   {
+    "name": "Rio Negro",
+    "value": 2250,
+    "source": "https://www.wikidata.org/wiki/Q118771"
+   }
+  ]
+ },
+ {
+  "id": "r007",
+  "prompt": "Sort these lakes by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Lake Tana",
+    "value": 3600,
+    "source": "https://www.wikidata.org/wiki/Q116685"
+   },
+   {
+    "name": "Lake Malawi",
+    "value": 29600,
+    "source": "https://www.wikidata.org/wiki/Q5532"
+   },
+   {
+    "name": "Dongting Lake",
+    "value": 4350,
+    "source": "https://www.wikidata.org/wiki/Q216083"
+   },
+   {
+    "name": "Lake Huron",
+    "value": 59600,
+    "source": "https://www.wikidata.org/wiki/Q1383"
+   },
+   {
+    "name": "Titicaca",
+    "value": 8562,
+    "source": "https://www.wikidata.org/wiki/Q35342"
+   }
+  ]
+ },
+ {
+  "id": "r008",
+  "prompt": "Sort these famous people by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Al Pacino",
+    "value": 1940,
+    "source": "https://www.wikidata.org/wiki/Q41163"
+   },
+   {
+    "name": "Brad Pitt",
+    "value": 1963,
+    "source": "https://www.wikidata.org/wiki/Q35332"
+   },
+   {
+    "name": "Jack Nicholson",
+    "value": 1937,
+    "source": "https://www.wikidata.org/wiki/Q39792"
+   },
+   {
+    "name": "Brigitte Bardot",
+    "value": 1934,
+    "source": "https://www.wikidata.org/wiki/Q36268"
+   },
+   {
+    "name": "Marilyn Monroe",
+    "value": 1926,
+    "source": "https://www.wikidata.org/wiki/Q4616"
+   }
+  ]
+ },
+ {
+  "id": "r009",
+  "prompt": "Sort these musicians by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Amitabh Bachchan",
+    "value": 1942,
+    "source": "https://www.wikidata.org/wiki/Q9570"
+   },
+   {
+    "name": "Judy Garland",
+    "value": 1922,
+    "source": "https://www.wikidata.org/wiki/Q11637"
+   },
+   {
+    "name": "Enya",
+    "value": 1961,
+    "source": "https://www.wikidata.org/wiki/Q38257"
+   },
+   {
+    "name": "Jennifer Lopez",
+    "value": 1969,
+    "source": "https://www.wikidata.org/wiki/Q40715"
+   },
+   {
+    "name": "Anggun",
+    "value": 1974,
+    "source": "https://www.wikidata.org/wiki/Q221310"
+   }
+  ]
+ },
+ {
+  "id": "r010",
+  "prompt": "Sort these islands by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Delos",
+    "value": 3.5,
+    "source": "https://www.wikidata.org/wiki/Q173148"
+   },
+   {
+    "name": "Bouvet Island",
+    "value": 49,
+    "source": "https://www.wikidata.org/wiki/Q23408"
+   },
+   {
+    "name": "Saba",
+    "value": 13,
+    "source": "https://www.wikidata.org/wiki/Q25528"
+   },
+   {
+    "name": "Sint Eustatius",
+    "value": 21,
+    "source": "https://www.wikidata.org/wiki/Q26180"
+   },
+   {
+    "name": "Navassa Island",
+    "value": 5.2,
+    "source": "https://www.wikidata.org/wiki/Q25359"
+   }
+  ]
+ },
+ {
+  "id": "r011",
+  "prompt": "Sort these US states by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Virginia",
+    "value": 8631393,
+    "source": "https://www.wikidata.org/wiki/Q1370"
+   },
+   {
+    "name": "Louisiana",
+    "value": 4657757,
+    "source": "https://www.wikidata.org/wiki/Q1588"
+   },
+   {
+    "name": "Illinois",
+    "value": 12812508,
+    "source": "https://www.wikidata.org/wiki/Q1204"
+   },
+   {
+    "name": "Hawaii",
+    "value": 1455271,
+    "source": "https://www.wikidata.org/wiki/Q782"
+   },
+   {
+    "name": "Arkansas",
+    "value": 3011524,
+    "source": "https://www.wikidata.org/wiki/Q1612"
+   }
+  ]
+ },
+ {
+  "id": "r012",
+  "prompt": "Sort these countries by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "South Korea",
+    "value": 51466201,
+    "source": "https://www.wikidata.org/wiki/Q884"
+   },
+   {
+    "name": "Sudan",
+    "value": 40533330,
+    "source": "https://www.wikidata.org/wiki/Q1049"
+   },
+   {
+    "name": "Brazil",
+    "value": 214211951,
+    "source": "https://www.wikidata.org/wiki/Q155"
+   },
+   {
+    "name": "Japan",
+    "value": 123802000,
+    "source": "https://www.wikidata.org/wiki/Q17"
+   },
+   {
+    "name": "Democratic Republic of the Congo",
+    "value": 105789731,
+    "source": "https://www.wikidata.org/wiki/Q974"
+   }
+  ]
+ },
+ {
+  "id": "r013",
+  "prompt": "Sort these countries by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Lithuania",
+    "value": 65300,
+    "source": "https://www.wikidata.org/wiki/Q37"
+   },
+   {
+    "name": "Chile",
+    "value": 756102,
+    "source": "https://www.wikidata.org/wiki/Q298"
+   },
+   {
+    "name": "Croatia",
+    "value": 56594,
+    "source": "https://www.wikidata.org/wiki/Q224"
+   },
+   {
+    "name": "Nigeria",
+    "value": 923768,
+    "source": "https://www.wikidata.org/wiki/Q1033"
+   },
+   {
+    "name": "France",
+    "value": 643801,
+    "source": "https://www.wikidata.org/wiki/Q142"
+   }
+  ]
+ },
+ {
+  "id": "r014",
+  "prompt": "Sort these cities by population (within city limits), biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Manila",
+    "value": 1902590,
+    "source": "https://www.wikidata.org/wiki/Q1461"
+   },
+   {
+    "name": "Cairo",
+    "value": 9801536,
+    "source": "https://www.wikidata.org/wiki/Q85"
+   },
+   {
+    "name": "Bengaluru",
+    "value": 12327000,
+    "source": "https://www.wikidata.org/wiki/Q1355"
+   },
+   {
+    "name": "Shanghai",
+    "value": 24870895,
+    "source": "https://www.wikidata.org/wiki/Q8686"
+   },
+   {
+    "name": "Chongqing",
+    "value": 32054159,
+    "source": "https://www.wikidata.org/wiki/Q11725"
+   }
+  ]
+ },
+ {
+  "id": "r015",
+  "prompt": "Sort these mountains by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Citlaltepetl",
+    "value": 5636,
+    "source": "https://www.wikidata.org/wiki/Q238147"
+   },
+   {
+    "name": "Mount of Olives",
+    "value": 826,
+    "source": "https://www.wikidata.org/wiki/Q205976"
+   },
+   {
+    "name": "Mount Hermon",
+    "value": 2814,
+    "source": "https://www.wikidata.org/wiki/Q215471"
+   },
+   {
+    "name": "Gangkhar Puensum",
+    "value": 7570,
+    "source": "https://www.wikidata.org/wiki/Q219986"
+   },
+   {
+    "name": "Mount Kosciuszko",
+    "value": 2228,
+    "source": "https://www.wikidata.org/wiki/Q178167"
+   }
+  ]
+ },
+ {
+  "id": "r016",
+  "prompt": "Sort these buildings by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Al Hamra Tower",
+    "value": 412,
+    "source": "https://www.wikidata.org/wiki/Q557933"
+   },
+   {
+    "name": "Transamerica Pyramid",
+    "value": 260,
+    "source": "https://www.wikidata.org/wiki/Q216865"
+   },
+   {
+    "name": "Trump Tower",
+    "value": 202.4,
+    "source": "https://www.wikidata.org/wiki/Q868772"
+   },
+   {
+    "name": "Shanghai Tower",
+    "value": 632,
+    "source": "https://www.wikidata.org/wiki/Q18547"
+   },
+   {
+    "name": "Emirates Office Tower",
+    "value": 355,
+    "source": "https://www.wikidata.org/wiki/Q845182"
+   }
+  ]
+ },
+ {
+  "id": "r017",
+  "prompt": "Sort these rivers by length, longest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Río de la Plata",
+    "value": 290,
+    "source": "https://www.wikidata.org/wiki/Q35827"
+   },
+   {
+    "name": "Oka",
+    "value": 1500,
+    "source": "https://www.wikidata.org/wiki/Q172089"
+   },
+   {
+    "name": "Rio Grande",
+    "value": 3051,
+    "source": "https://www.wikidata.org/wiki/Q160636"
+   },
+   {
+    "name": "Vltava",
+    "value": 430,
+    "source": "https://www.wikidata.org/wiki/Q131574"
+   },
+   {
+    "name": "Rio Negro",
+    "value": 2250,
+    "source": "https://www.wikidata.org/wiki/Q118771"
+   }
+  ]
+ },
+ {
+  "id": "r018",
+  "prompt": "Sort these lakes by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Lake Athabasca",
+    "value": 7850,
+    "source": "https://www.wikidata.org/wiki/Q272463"
+   },
+   {
+    "name": "Lough Neagh",
+    "value": 392,
+    "source": "https://www.wikidata.org/wiki/Q206942"
+   },
+   {
+    "name": "Lake Albert",
+    "value": 5270,
+    "source": "https://www.wikidata.org/wiki/Q125888"
+   },
+   {
+    "name": "Mälaren",
+    "value": 1072,
+    "source": "https://www.wikidata.org/wiki/Q184492"
+   },
+   {
+    "name": "Lake Tana",
+    "value": 3600,
+    "source": "https://www.wikidata.org/wiki/Q116685"
+   }
+  ]
+ },
+ {
+  "id": "r019",
+  "prompt": "Sort these famous people by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Whitney Houston",
+    "value": 1963,
+    "source": "https://www.wikidata.org/wiki/Q34389"
+   },
+   {
+    "name": "Amitabh Bachchan",
+    "value": 1942,
+    "source": "https://www.wikidata.org/wiki/Q9570"
+   },
+   {
+    "name": "Eminem",
+    "value": 1972,
+    "source": "https://www.wikidata.org/wiki/Q5608"
+   },
+   {
+    "name": "Scarlett Johansson",
+    "value": 1984,
+    "source": "https://www.wikidata.org/wiki/Q34436"
+   },
+   {
+    "name": "Morgan Freeman",
+    "value": 1937,
+    "source": "https://www.wikidata.org/wiki/Q48337"
+   }
+  ]
+ },
+ {
+  "id": "r020",
+  "prompt": "Sort these musicians by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Adele",
+    "value": 1988,
+    "source": "https://www.wikidata.org/wiki/Q23215"
+   },
+   {
+    "name": "Frank Zappa",
+    "value": 1940,
+    "source": "https://www.wikidata.org/wiki/Q127330"
+   },
+   {
+    "name": "Katy Perry",
+    "value": 1984,
+    "source": "https://www.wikidata.org/wiki/Q42493"
+   },
+   {
+    "name": "George Harrison",
+    "value": 1943,
+    "source": "https://www.wikidata.org/wiki/Q2643"
+   },
+   {
+    "name": "Eddie Murphy",
+    "value": 1961,
+    "source": "https://www.wikidata.org/wiki/Q43874"
+   }
+  ]
+ },
+ {
+  "id": "r021",
+  "prompt": "Sort these islands by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Jarvis Island",
+    "value": 5.7,
+    "source": "https://www.wikidata.org/wiki/Q62218"
+   },
+   {
+    "name": "Delos",
+    "value": 3.5,
+    "source": "https://www.wikidata.org/wiki/Q173148"
+   },
+   {
+    "name": "Capri",
+    "value": 10.4,
+    "source": "https://www.wikidata.org/wiki/Q173292"
+   },
+   {
+    "name": "Clipperton Island",
+    "value": 8.9,
+    "source": "https://www.wikidata.org/wiki/Q161258"
+   },
+   {
+    "name": "Saba",
+    "value": 13,
+    "source": "https://www.wikidata.org/wiki/Q25528"
+   }
+  ]
+ },
+ {
+  "id": "r022",
+  "prompt": "Sort these US states by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Connecticut",
+    "value": 3605944,
+    "source": "https://www.wikidata.org/wiki/Q779"
+   },
+   {
+    "name": "Pennsylvania",
+    "value": 13002700,
+    "source": "https://www.wikidata.org/wiki/Q1400"
+   },
+   {
+    "name": "Florida",
+    "value": 21538187,
+    "source": "https://www.wikidata.org/wiki/Q812"
+   },
+   {
+    "name": "Washington",
+    "value": 7705281,
+    "source": "https://www.wikidata.org/wiki/Q1223"
+   },
+   {
+    "name": "Mississippi",
+    "value": 2961279,
+    "source": "https://www.wikidata.org/wiki/Q1494"
+   }
+  ]
+ },
+ {
+  "id": "r023",
+  "prompt": "Sort these countries by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Libya",
+    "value": 7381023,
+    "source": "https://www.wikidata.org/wiki/Q1016"
+   },
+   {
+    "name": "Kazakhstan",
+    "value": 20139914,
+    "source": "https://www.wikidata.org/wiki/Q232"
+   },
+   {
+    "name": "Spain",
+    "value": 48592909,
+    "source": "https://www.wikidata.org/wiki/Q29"
+   },
+   {
+    "name": "Bulgaria",
+    "value": 6423207,
+    "source": "https://www.wikidata.org/wiki/Q219"
+   },
+   {
+    "name": "Sudan",
+    "value": 40533330,
+    "source": "https://www.wikidata.org/wiki/Q1049"
+   }
+  ]
+ },
+ {
+  "id": "r024",
+  "prompt": "Sort these countries by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Pakistan",
+    "value": 881913,
+    "source": "https://www.wikidata.org/wiki/Q843"
+   },
+   {
+    "name": "Finland",
+    "value": 390905.4,
+    "source": "https://www.wikidata.org/wiki/Q33"
+   },
+   {
+    "name": "Netherlands",
+    "value": 41543,
+    "source": "https://www.wikidata.org/wiki/Q55"
+   },
+   {
+    "name": "Georgia",
+    "value": 69700,
+    "source": "https://www.wikidata.org/wiki/Q230"
+   },
+   {
+    "name": "Azerbaijan",
+    "value": 86600,
+    "source": "https://www.wikidata.org/wiki/Q227"
+   }
+  ]
+ },
+ {
+  "id": "r025",
+  "prompt": "Sort these cities by population (within city limits), biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Mexico City",
+    "value": 9209944,
+    "source": "https://www.wikidata.org/wiki/Q1489"
+   },
+   {
+    "name": "Moscow",
+    "value": 13274285,
+    "source": "https://www.wikidata.org/wiki/Q649"
+   },
+   {
+    "name": "Lahore",
+    "value": 11126285,
+    "source": "https://www.wikidata.org/wiki/Q11739"
+   },
+   {
+    "name": "Rio de Janeiro",
+    "value": 6211223,
+    "source": "https://www.wikidata.org/wiki/Q8678"
+   },
+   {
+    "name": "Kolkata",
+    "value": 4496694,
+    "source": "https://www.wikidata.org/wiki/Q1348"
+   }
+  ]
+ },
+ {
+  "id": "r026",
+  "prompt": "Sort these mountains by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Sugarloaf Mountain",
+    "value": 395,
+    "source": "https://www.wikidata.org/wiki/Q210722"
+   },
+   {
+    "name": "Damavand",
+    "value": 5628,
+    "source": "https://www.wikidata.org/wiki/Q40758"
+   },
+   {
+    "name": "Gasherbrum II",
+    "value": 8034,
+    "source": "https://www.wikidata.org/wiki/Q186853"
+   },
+   {
+    "name": "Aconcagua",
+    "value": 6962,
+    "source": "https://www.wikidata.org/wiki/Q39739"
+   },
+   {
+    "name": "Mount Kosciuszko",
+    "value": 2228,
+    "source": "https://www.wikidata.org/wiki/Q178167"
+   }
+  ]
+ },
+ {
+  "id": "r027",
+  "prompt": "Sort these buildings by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Marina 101",
+    "value": 425,
+    "source": "https://www.wikidata.org/wiki/Q1165269"
+   },
+   {
+    "name": "New York Times Building",
+    "value": 318.8,
+    "source": "https://www.wikidata.org/wiki/Q192680"
+   },
+   {
+    "name": "Taipei 101",
+    "value": 508,
+    "source": "https://www.wikidata.org/wiki/Q83101"
+   },
+   {
+    "name": "Trump Tower",
+    "value": 202.4,
+    "source": "https://www.wikidata.org/wiki/Q868772"
+   },
+   {
+    "name": "Central Plaza",
+    "value": 374,
+    "source": "https://www.wikidata.org/wiki/Q112640"
+   }
+  ]
+ },
+ {
+  "id": "r028",
+  "prompt": "Sort these rivers by length, longest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Dnieper",
+    "value": 2285,
+    "source": "https://www.wikidata.org/wiki/Q40855"
+   },
+   {
+    "name": "Amur River",
+    "value": 2824,
+    "source": "https://www.wikidata.org/wiki/Q6862"
+   },
+   {
+    "name": "Sava",
+    "value": 945,
+    "source": "https://www.wikidata.org/wiki/Q14383"
+   },
+   {
+    "name": "Amazon River",
+    "value": 6992.2,
+    "source": "https://www.wikidata.org/wiki/Q3783"
+   },
+   {
+    "name": "Yamuna",
+    "value": 1376,
+    "source": "https://www.wikidata.org/wiki/Q132726"
+   }
+  ]
+ },
+ {
+  "id": "r029",
+  "prompt": "Sort these lakes by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Lake Tanganyika",
+    "value": 32900,
+    "source": "https://www.wikidata.org/wiki/Q5511"
+   },
+   {
+    "name": "Caspian Sea",
+    "value": 386400,
+    "source": "https://www.wikidata.org/wiki/Q5484"
+   },
+   {
+    "name": "Lake Ladoga",
+    "value": 17700,
+    "source": "https://www.wikidata.org/wiki/Q15288"
+   },
+   {
+    "name": "Lake Superior",
+    "value": 82350,
+    "source": "https://www.wikidata.org/wiki/Q1066"
+   },
+   {
+    "name": "Lake Victoria",
+    "value": 68100,
+    "source": "https://www.wikidata.org/wiki/Q5505"
+   }
+  ]
+ },
+ {
+  "id": "r030",
+  "prompt": "Sort these famous people by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Mariah Carey",
+    "value": 1970,
+    "source": "https://www.wikidata.org/wiki/Q41076"
+   },
+   {
+    "name": "Bradley Cooper",
+    "value": 1975,
+    "source": "https://www.wikidata.org/wiki/Q205707"
+   },
+   {
+    "name": "George Lucas",
+    "value": 1944,
+    "source": "https://www.wikidata.org/wiki/Q38222"
+   },
+   {
+    "name": "Whitney Houston",
+    "value": 1963,
+    "source": "https://www.wikidata.org/wiki/Q34389"
+   },
+   {
+    "name": "Scarlett Johansson",
+    "value": 1984,
+    "source": "https://www.wikidata.org/wiki/Q34436"
+   }
+  ]
+ },
+ {
+  "id": "r031",
+  "prompt": "Sort these musicians by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Sophia Loren",
+    "value": 1934,
+    "source": "https://www.wikidata.org/wiki/Q43252"
+   },
+   {
+    "name": "Basshunter",
+    "value": 1984,
+    "source": "https://www.wikidata.org/wiki/Q383541"
+   },
+   {
+    "name": "Ariana Grande",
+    "value": 1993,
+    "source": "https://www.wikidata.org/wiki/Q151892"
+   },
+   {
+    "name": "Kate Winslet",
+    "value": 1975,
+    "source": "https://www.wikidata.org/wiki/Q202765"
+   },
+   {
+    "name": "Nicole Kidman",
+    "value": 1967,
+    "source": "https://www.wikidata.org/wiki/Q37459"
+   }
+  ]
+ },
+ {
+  "id": "r032",
+  "prompt": "Sort these islands by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Navassa Island",
+    "value": 5.2,
+    "source": "https://www.wikidata.org/wiki/Q25359"
+   },
+   {
+    "name": "Saint Martin",
+    "value": 87.2,
+    "source": "https://www.wikidata.org/wiki/Q25596"
+   },
+   {
+    "name": "Sint Eustatius",
+    "value": 21,
+    "source": "https://www.wikidata.org/wiki/Q26180"
+   },
+   {
+    "name": "Saipan",
+    "value": 115.4,
+    "source": "https://www.wikidata.org/wiki/Q51679"
+   },
+   {
+    "name": "Clipperton Island",
+    "value": 8.9,
+    "source": "https://www.wikidata.org/wiki/Q161258"
+   }
+  ]
+ },
+ {
+  "id": "r033",
+  "prompt": "Sort these US states by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Connecticut",
+    "value": 3605944,
+    "source": "https://www.wikidata.org/wiki/Q779"
+   },
+   {
+    "name": "Indiana",
+    "value": 6785528,
+    "source": "https://www.wikidata.org/wiki/Q1415"
+   },
+   {
+    "name": "Wisconsin",
+    "value": 5893718,
+    "source": "https://www.wikidata.org/wiki/Q1537"
+   },
+   {
+    "name": "North Dakota",
+    "value": 779094,
+    "source": "https://www.wikidata.org/wiki/Q1207"
+   },
+   {
+    "name": "Idaho",
+    "value": 1839106,
+    "source": "https://www.wikidata.org/wiki/Q1221"
+   }
+  ]
+ },
+ {
+  "id": "r034",
+  "prompt": "Sort these countries by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Latvia",
+    "value": 1845096,
+    "source": "https://www.wikidata.org/wiki/Q211"
+   },
+   {
+    "name": "Andorra",
+    "value": 89752,
+    "source": "https://www.wikidata.org/wiki/Q228"
+   },
+   {
+    "name": "Luxembourg",
+    "value": 690959,
+    "source": "https://www.wikidata.org/wiki/Q32"
+   },
+   {
+    "name": "Estonia",
+    "value": 1369995,
+    "source": "https://www.wikidata.org/wiki/Q191"
+   },
+   {
+    "name": "Iceland",
+    "value": 364260,
+    "source": "https://www.wikidata.org/wiki/Q189"
+   }
+  ]
+ },
+ {
+  "id": "r035",
+  "prompt": "Sort these countries by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Iraq",
+    "value": 437072,
+    "source": "https://www.wikidata.org/wiki/Q796"
+   },
+   {
+    "name": "Egypt",
+    "value": 1010407.9,
+    "source": "https://www.wikidata.org/wiki/Q79"
+   },
+   {
+    "name": "Hungary",
+    "value": 93036,
+    "source": "https://www.wikidata.org/wiki/Q28"
+   },
+   {
+    "name": "United Kingdom",
+    "value": 242495,
+    "source": "https://www.wikidata.org/wiki/Q145"
+   },
+   {
+    "name": "Bosnia and Herzegovina",
+    "value": 51209.2,
+    "source": "https://www.wikidata.org/wiki/Q225"
+   }
+  ]
+ },
+ {
+  "id": "r036",
+  "prompt": "Sort these cities by population (within city limits), biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Beijing",
+    "value": 21893095,
+    "source": "https://www.wikidata.org/wiki/Q956"
+   },
+   {
+    "name": "Bangkok",
+    "value": 5676648,
+    "source": "https://www.wikidata.org/wiki/Q1861"
+   },
+   {
+    "name": "São Paulo",
+    "value": 11451999,
+    "source": "https://www.wikidata.org/wiki/Q174"
+   },
+   {
+    "name": "Ho Chi Minh City",
+    "value": 14002598,
+    "source": "https://www.wikidata.org/wiki/Q1854"
+   },
+   {
+    "name": "Hyderabad",
+    "value": 9191000,
+    "source": "https://www.wikidata.org/wiki/Q1361"
+   }
+  ]
+ },
+ {
+  "id": "r037",
+  "prompt": "Sort these mountains by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Manaslu",
+    "value": 8163,
+    "source": "https://www.wikidata.org/wiki/Q170070"
+   },
+   {
+    "name": "Mount Kenya",
+    "value": 5199,
+    "source": "https://www.wikidata.org/wiki/Q172070"
+   },
+   {
+    "name": "Mount Sinai",
+    "value": 2287,
+    "source": "https://www.wikidata.org/wiki/Q377485"
+   },
+   {
+    "name": "Aconcagua",
+    "value": 6962,
+    "source": "https://www.wikidata.org/wiki/Q39739"
+   },
+   {
+    "name": "Vulcano",
+    "value": 500,
+    "source": "https://www.wikidata.org/wiki/Q207323"
+   }
+  ]
+ },
+ {
+  "id": "r038",
+  "prompt": "Sort these buildings by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Woolworth Building",
+    "value": 241,
+    "source": "https://www.wikidata.org/wiki/Q217652"
+   },
+   {
+    "name": "Edifício Altino Arantes",
+    "value": 161.2,
+    "source": "https://www.wikidata.org/wiki/Q169420"
+   },
+   {
+    "name": "Grande Arche",
+    "value": 110.9,
+    "source": "https://www.wikidata.org/wiki/Q216357"
+   },
+   {
+    "name": "Taipei 101",
+    "value": 508,
+    "source": "https://www.wikidata.org/wiki/Q83101"
+   },
+   {
+    "name": "432 Park Avenue",
+    "value": 425.5,
+    "source": "https://www.wikidata.org/wiki/Q233940"
+   }
+  ]
+ },
+ {
+  "id": "r039",
+  "prompt": "Sort these rivers by length, longest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Lena River",
+    "value": 4294,
+    "source": "https://www.wikidata.org/wiki/Q46841"
+   },
+   {
+    "name": "Amur River",
+    "value": 2824,
+    "source": "https://www.wikidata.org/wiki/Q6862"
+   },
+   {
+    "name": "Tigris",
+    "value": 1850,
+    "source": "https://www.wikidata.org/wiki/Q35591"
+   },
+   {
+    "name": "Loire",
+    "value": 1006,
+    "source": "https://www.wikidata.org/wiki/Q1469"
+   },
+   {
+    "name": "River Thames",
+    "value": 334,
+    "source": "https://www.wikidata.org/wiki/Q19686"
+   }
+  ]
+ },
+ {
+  "id": "r040",
+  "prompt": "Sort these lakes by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Lake Garda",
+    "value": 370,
+    "source": "https://www.wikidata.org/wiki/Q6414"
+   },
+   {
+    "name": "Lake Balaton",
+    "value": 592,
+    "source": "https://www.wikidata.org/wiki/Q6383"
+   },
+   {
+    "name": "Lake Prespa",
+    "value": 273,
+    "source": "https://www.wikidata.org/wiki/Q204392"
+   },
+   {
+    "name": "Lake Zurich",
+    "value": 88.7,
+    "source": "https://www.wikidata.org/wiki/Q14407"
+   },
+   {
+    "name": "Vättern",
+    "value": 1893,
+    "source": "https://www.wikidata.org/wiki/Q188195"
+   }
+  ]
+ },
+ {
+  "id": "r041",
+  "prompt": "Sort these famous people by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Jennifer Aniston",
+    "value": 1969,
+    "source": "https://www.wikidata.org/wiki/Q32522"
+   },
+   {
+    "name": "Madonna",
+    "value": 1958,
+    "source": "https://www.wikidata.org/wiki/Q1744"
+   },
+   {
+    "name": "Steven Seagal",
+    "value": 1952,
+    "source": "https://www.wikidata.org/wiki/Q82110"
+   },
+   {
+    "name": "Leonardo DiCaprio",
+    "value": 1974,
+    "source": "https://www.wikidata.org/wiki/Q38111"
+   },
+   {
+    "name": "Selena Gomez",
+    "value": 1992,
+    "source": "https://www.wikidata.org/wiki/Q83287"
+   }
+  ]
+ },
+ {
+  "id": "r042",
+  "prompt": "Sort these musicians by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Andrew Garfield",
+    "value": 1983,
+    "source": "https://www.wikidata.org/wiki/Q23891"
+   },
+   {
+    "name": "Kylie Minogue",
+    "value": 1968,
+    "source": "https://www.wikidata.org/wiki/Q11998"
+   },
+   {
+    "name": "Robert Downey Jr.",
+    "value": 1965,
+    "source": "https://www.wikidata.org/wiki/Q165219"
+   },
+   {
+    "name": "Ariana Grande",
+    "value": 1993,
+    "source": "https://www.wikidata.org/wiki/Q151892"
+   },
+   {
+    "name": "Sophia Loren",
+    "value": 1934,
+    "source": "https://www.wikidata.org/wiki/Q43252"
+   }
+  ]
+ },
+ {
+  "id": "r043",
+  "prompt": "Sort these islands by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Ellesmere Island",
+    "value": 196235,
+    "source": "https://www.wikidata.org/wiki/Q146841"
+   },
+   {
+    "name": "Crete",
+    "value": 8335.9,
+    "source": "https://www.wikidata.org/wiki/Q34374"
+   },
+   {
+    "name": "Vancouver Island",
+    "value": 32134,
+    "source": "https://www.wikidata.org/wiki/Q170479"
+   },
+   {
+    "name": "Luzon",
+    "value": 109965,
+    "source": "https://www.wikidata.org/wiki/Q125384"
+   },
+   {
+    "name": "Ireland",
+    "value": 84421,
+    "source": "https://www.wikidata.org/wiki/Q22890"
+   }
+  ]
+ },
+ {
+  "id": "r044",
+  "prompt": "Sort these US states by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Utah",
+    "value": 3271616,
+    "source": "https://www.wikidata.org/wiki/Q829"
+   },
+   {
+    "name": "Rhode Island",
+    "value": 1097379,
+    "source": "https://www.wikidata.org/wiki/Q1387"
+   },
+   {
+    "name": "North Carolina",
+    "value": 10439388,
+    "source": "https://www.wikidata.org/wiki/Q1454"
+   },
+   {
+    "name": "Wyoming",
+    "value": 576851,
+    "source": "https://www.wikidata.org/wiki/Q1214"
+   },
+   {
+    "name": "Washington",
+    "value": 7705281,
+    "source": "https://www.wikidata.org/wiki/Q1223"
+   }
+  ]
+ },
+ {
+  "id": "r045",
+  "prompt": "Sort these countries by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Estonia",
+    "value": 1369995,
+    "source": "https://www.wikidata.org/wiki/Q191"
+   },
+   {
+    "name": "New Zealand",
+    "value": 5307800,
+    "source": "https://www.wikidata.org/wiki/Q664"
+   },
+   {
+    "name": "Bulgaria",
+    "value": 6423207,
+    "source": "https://www.wikidata.org/wiki/Q219"
+   },
+   {
+    "name": "Greece",
+    "value": 10482487,
+    "source": "https://www.wikidata.org/wiki/Q41"
+   },
+   {
+    "name": "Belarus",
+    "value": 9056080,
+    "source": "https://www.wikidata.org/wiki/Q184"
+   }
+  ]
+ },
+ {
+  "id": "r046",
+  "prompt": "Sort these countries by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Germany",
+    "value": 357587.8,
+    "source": "https://www.wikidata.org/wiki/Q183"
+   },
+   {
+    "name": "Afghanistan",
+    "value": 652230,
+    "source": "https://www.wikidata.org/wiki/Q889"
+   },
+   {
+    "name": "Slovakia",
+    "value": 49035,
+    "source": "https://www.wikidata.org/wiki/Q214"
+   },
+   {
+    "name": "Lithuania",
+    "value": 65300,
+    "source": "https://www.wikidata.org/wiki/Q37"
+   },
+   {
+    "name": "United Kingdom",
+    "value": 242495,
+    "source": "https://www.wikidata.org/wiki/Q145"
+   }
+  ]
+ },
+ {
+  "id": "r047",
+  "prompt": "Sort these cities by population (within city limits), biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Chongqing",
+    "value": 32054159,
+    "source": "https://www.wikidata.org/wiki/Q11725"
+   },
+   {
+    "name": "Paris",
+    "value": 2103778,
+    "source": "https://www.wikidata.org/wiki/Q90"
+   },
+   {
+    "name": "Bengaluru",
+    "value": 12327000,
+    "source": "https://www.wikidata.org/wiki/Q1355"
+   },
+   {
+    "name": "Tehran",
+    "value": 8693706,
+    "source": "https://www.wikidata.org/wiki/Q3616"
+   },
+   {
+    "name": "Beijing",
+    "value": 21893095,
+    "source": "https://www.wikidata.org/wiki/Q956"
+   }
+  ]
+ },
+ {
+  "id": "r048",
+  "prompt": "Sort these mountains by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Gangkhar Puensum",
+    "value": 7570,
+    "source": "https://www.wikidata.org/wiki/Q219986"
+   },
+   {
+    "name": "Mount Logan",
+    "value": 5959,
+    "source": "https://www.wikidata.org/wiki/Q120306"
+   },
+   {
+    "name": "Sugarloaf Mountain",
+    "value": 395,
+    "source": "https://www.wikidata.org/wiki/Q210722"
+   },
+   {
+    "name": "Tambora",
+    "value": 2850,
+    "source": "https://www.wikidata.org/wiki/Q168714"
+   },
+   {
+    "name": "Mont Blanc",
+    "value": 4810,
+    "source": "https://www.wikidata.org/wiki/Q583"
+   }
+  ]
+ },
+ {
+  "id": "r049",
+  "prompt": "Sort these buildings by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "23 Marina",
+    "value": 392.4,
+    "source": "https://www.wikidata.org/wiki/Q216264"
+   },
+   {
+    "name": "Taipei 101",
+    "value": 508,
+    "source": "https://www.wikidata.org/wiki/Q83101"
+   },
+   {
+    "name": "Rose Tower",
+    "value": 333,
+    "source": "https://www.wikidata.org/wiki/Q648338"
+   },
+   {
+    "name": "Torre Glòries",
+    "value": 144,
+    "source": "https://www.wikidata.org/wiki/Q336246"
+   },
+   {
+    "name": "Metropolitan Life Insurance Company Tower",
+    "value": 213,
+    "source": "https://www.wikidata.org/wiki/Q652452"
+   }
+  ]
+ },
+ {
+  "id": "r050",
+  "prompt": "Sort these rivers by length, longest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Dnieper",
+    "value": 2285,
+    "source": "https://www.wikidata.org/wiki/Q40855"
+   },
+   {
+    "name": "Ob",
+    "value": 3650,
+    "source": "https://www.wikidata.org/wiki/Q973"
+   },
+   {
+    "name": "Brahmaputra River",
+    "value": 2900,
+    "source": "https://www.wikidata.org/wiki/Q45403"
+   },
+   {
+    "name": "Hudson River",
+    "value": 492,
+    "source": "https://www.wikidata.org/wiki/Q3140"
+   },
+   {
+    "name": "Kama",
+    "value": 1805,
+    "source": "https://www.wikidata.org/wiki/Q79082"
+   }
+  ]
+ },
+ {
+  "id": "r051",
+  "prompt": "Sort these lakes by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Lake Tai",
+    "value": 2250,
+    "source": "https://www.wikidata.org/wiki/Q140712"
+   },
+   {
+    "name": "Qinghai Lake",
+    "value": 4400,
+    "source": "https://www.wikidata.org/wiki/Q201294"
+   },
+   {
+    "name": "Lake Peipus",
+    "value": 3543,
+    "source": "https://www.wikidata.org/wiki/Q19253"
+   },
+   {
+    "name": "Mälaren",
+    "value": 1072,
+    "source": "https://www.wikidata.org/wiki/Q184492"
+   },
+   {
+    "name": "Lake Athabasca",
+    "value": 7850,
+    "source": "https://www.wikidata.org/wiki/Q272463"
+   }
+  ]
+ },
+ {
+  "id": "r052",
+  "prompt": "Sort these famous people by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Clint Eastwood",
+    "value": 1930,
+    "source": "https://www.wikidata.org/wiki/Q43203"
+   },
+   {
+    "name": "Taylor Swift",
+    "value": 1989,
+    "source": "https://www.wikidata.org/wiki/Q26876"
+   },
+   {
+    "name": "Cate Blanchett",
+    "value": 1969,
+    "source": "https://www.wikidata.org/wiki/Q80966"
+   },
+   {
+    "name": "Avril Lavigne",
+    "value": 1984,
+    "source": "https://www.wikidata.org/wiki/Q30449"
+   },
+   {
+    "name": "Diego Maradona",
+    "value": 1960,
+    "source": "https://www.wikidata.org/wiki/Q17515"
+   }
+  ]
+ },
+ {
+  "id": "r053",
+  "prompt": "Sort these musicians by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Katy Perry",
+    "value": 1984,
+    "source": "https://www.wikidata.org/wiki/Q42493"
+   },
+   {
+    "name": "Rihanna",
+    "value": 1988,
+    "source": "https://www.wikidata.org/wiki/Q36844"
+   },
+   {
+    "name": "Nicole Kidman",
+    "value": 1967,
+    "source": "https://www.wikidata.org/wiki/Q37459"
+   },
+   {
+    "name": "Jim Morrison",
+    "value": 1943,
+    "source": "https://www.wikidata.org/wiki/Q44301"
+   },
+   {
+    "name": "Johnny Cash",
+    "value": 1932,
+    "source": "https://www.wikidata.org/wiki/Q42775"
+   }
+  ]
+ },
+ {
+  "id": "r054",
+  "prompt": "Sort these islands by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Santorini",
+    "value": 79.2,
+    "source": "https://www.wikidata.org/wiki/Q129296"
+   },
+   {
+    "name": "Öland",
+    "value": 1347,
+    "source": "https://www.wikidata.org/wiki/Q239276"
+   },
+   {
+    "name": "Guam",
+    "value": 544,
+    "source": "https://www.wikidata.org/wiki/Q16635"
+   },
+   {
+    "name": "Montserrat",
+    "value": 102,
+    "source": "https://www.wikidata.org/wiki/Q13353"
+   },
+   {
+    "name": "Samos",
+    "value": 476,
+    "source": "https://www.wikidata.org/wiki/Q156882"
+   }
+  ]
+ },
+ {
+  "id": "r055",
+  "prompt": "Sort these US states by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Virginia",
+    "value": 8631393,
+    "source": "https://www.wikidata.org/wiki/Q1370"
+   },
+   {
+    "name": "Hawaii",
+    "value": 1455271,
+    "source": "https://www.wikidata.org/wiki/Q782"
+   },
+   {
+    "name": "Colorado",
+    "value": 5773714,
+    "source": "https://www.wikidata.org/wiki/Q1261"
+   },
+   {
+    "name": "Delaware",
+    "value": 989948,
+    "source": "https://www.wikidata.org/wiki/Q1393"
+   },
+   {
+    "name": "Indiana",
+    "value": 6785528,
+    "source": "https://www.wikidata.org/wiki/Q1415"
+   }
+  ]
+ },
+ {
+  "id": "r056",
+  "prompt": "Sort these countries by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Afghanistan",
+    "value": 41454761,
+    "source": "https://www.wikidata.org/wiki/Q889"
+   },
+   {
+    "name": "Germany",
+    "value": 83467117,
+    "source": "https://www.wikidata.org/wiki/Q183"
+   },
+   {
+    "name": "Spain",
+    "value": 48592909,
+    "source": "https://www.wikidata.org/wiki/Q29"
+   },
+   {
+    "name": "Hungary",
+    "value": 9603634,
+    "source": "https://www.wikidata.org/wiki/Q28"
+   },
+   {
+    "name": "Denmark",
+    "value": 5822863,
+    "source": "https://www.wikidata.org/wiki/Q35"
+   }
+  ]
+ },
+ {
+  "id": "r057",
+  "prompt": "Sort these countries by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Democratic Republic of the Congo",
+    "value": 2345410,
+    "source": "https://www.wikidata.org/wiki/Q974"
+   },
+   {
+    "name": "Spain",
+    "value": 505990,
+    "source": "https://www.wikidata.org/wiki/Q29"
+   },
+   {
+    "name": "Cambodia",
+    "value": 181035,
+    "source": "https://www.wikidata.org/wiki/Q424"
+   },
+   {
+    "name": "Kenya",
+    "value": 581309,
+    "source": "https://www.wikidata.org/wiki/Q114"
+   },
+   {
+    "name": "United Kingdom",
+    "value": 242495,
+    "source": "https://www.wikidata.org/wiki/Q145"
+   }
+  ]
+ },
+ {
+  "id": "r058",
+  "prompt": "Sort these cities by population (within city limits), biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Mexico City",
+    "value": 9209944,
+    "source": "https://www.wikidata.org/wiki/Q1489"
+   },
+   {
+    "name": "Dhaka",
+    "value": 16800000,
+    "source": "https://www.wikidata.org/wiki/Q1354"
+   },
+   {
+    "name": "Moscow",
+    "value": 13274285,
+    "source": "https://www.wikidata.org/wiki/Q649"
+   },
+   {
+    "name": "Bangkok",
+    "value": 5676648,
+    "source": "https://www.wikidata.org/wiki/Q1861"
+   },
+   {
+    "name": "Shanghai",
+    "value": 24870895,
+    "source": "https://www.wikidata.org/wiki/Q8686"
+   }
+  ]
+ },
+ {
+  "id": "r059",
+  "prompt": "Sort these mountains by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Jungfrau",
+    "value": 4167,
+    "source": "https://www.wikidata.org/wiki/Q15312"
+   },
+   {
+    "name": "Broad Peak",
+    "value": 8051,
+    "source": "https://www.wikidata.org/wiki/Q180996"
+   },
+   {
+    "name": "Mount Vesuvius",
+    "value": 1297,
+    "source": "https://www.wikidata.org/wiki/Q524"
+   },
+   {
+    "name": "Mount Athos",
+    "value": 2033,
+    "source": "https://www.wikidata.org/wiki/Q130321"
+   },
+   {
+    "name": "Baekdu Mountain",
+    "value": 2744,
+    "source": "https://www.wikidata.org/wiki/Q107635"
+   }
+  ]
+ },
+ {
+  "id": "r060",
+  "prompt": "Sort these buildings by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Singer Building",
+    "value": 187,
+    "source": "https://www.wikidata.org/wiki/Q651362"
+   },
+   {
+    "name": "Lakhta Centre",
+    "value": 462,
+    "source": "https://www.wikidata.org/wiki/Q4255374"
+   },
+   {
+    "name": "Metropolitan Life Insurance Company Tower",
+    "value": 213,
+    "source": "https://www.wikidata.org/wiki/Q652452"
+   },
+   {
+    "name": "Grande Arche",
+    "value": 110.9,
+    "source": "https://www.wikidata.org/wiki/Q216357"
+   },
+   {
+    "name": "Commerzbank Tower",
+    "value": 300.1,
+    "source": "https://www.wikidata.org/wiki/Q151765"
+   }
+  ]
+ },
+ {
+  "id": "r061",
+  "prompt": "Sort these rivers by length, longest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Rhône",
+    "value": 812,
+    "source": "https://www.wikidata.org/wiki/Q602"
+   },
+   {
+    "name": "Kama",
+    "value": 1805,
+    "source": "https://www.wikidata.org/wiki/Q79082"
+   },
+   {
+    "name": "Amazon River",
+    "value": 6992.2,
+    "source": "https://www.wikidata.org/wiki/Q3783"
+   },
+   {
+    "name": "Colorado River",
+    "value": 2334,
+    "source": "https://www.wikidata.org/wiki/Q1265"
+   },
+   {
+    "name": "Aras River",
+    "value": 1072,
+    "source": "https://www.wikidata.org/wiki/Q179751"
+   }
+  ]
+ },
+ {
+  "id": "r062",
+  "prompt": "Sort these lakes by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Lake Tai",
+    "value": 2250,
+    "source": "https://www.wikidata.org/wiki/Q140712"
+   },
+   {
+    "name": "Lake Onega",
+    "value": 9800,
+    "source": "https://www.wikidata.org/wiki/Q166162"
+   },
+   {
+    "name": "Lake Maracaibo",
+    "value": 13210,
+    "source": "https://www.wikidata.org/wiki/Q182137"
+   },
+   {
+    "name": "Poopó Lake",
+    "value": 1340,
+    "source": "https://www.wikidata.org/wiki/Q464945"
+   },
+   {
+    "name": "Qinghai Lake",
+    "value": 4400,
+    "source": "https://www.wikidata.org/wiki/Q201294"
+   }
+  ]
+ },
+ {
+  "id": "r063",
+  "prompt": "Sort these famous people by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Robert De Niro",
+    "value": 1943,
+    "source": "https://www.wikidata.org/wiki/Q36949"
+   },
+   {
+    "name": "Pelé",
+    "value": 1940,
+    "source": "https://www.wikidata.org/wiki/Q12897"
+   },
+   {
+    "name": "Gwyneth Paltrow",
+    "value": 1972,
+    "source": "https://www.wikidata.org/wiki/Q34460"
+   },
+   {
+    "name": "Taylor Swift",
+    "value": 1989,
+    "source": "https://www.wikidata.org/wiki/Q26876"
+   },
+   {
+    "name": "Katy Perry",
+    "value": 1984,
+    "source": "https://www.wikidata.org/wiki/Q42493"
+   }
+  ]
+ },
+ {
+  "id": "r064",
+  "prompt": "Sort these musicians by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Avril Lavigne",
+    "value": 1984,
+    "source": "https://www.wikidata.org/wiki/Q30449"
+   },
+   {
+    "name": "Gwyneth Paltrow",
+    "value": 1972,
+    "source": "https://www.wikidata.org/wiki/Q34460"
+   },
+   {
+    "name": "Britney Spears",
+    "value": 1981,
+    "source": "https://www.wikidata.org/wiki/Q11975"
+   },
+   {
+    "name": "Robert Downey Jr.",
+    "value": 1965,
+    "source": "https://www.wikidata.org/wiki/Q165219"
+   },
+   {
+    "name": "Maya Angelou",
+    "value": 1928,
+    "source": "https://www.wikidata.org/wiki/Q19526"
+   }
+  ]
+ },
+ {
+  "id": "r065",
+  "prompt": "Sort these islands by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Newfoundland",
+    "value": 108860,
+    "source": "https://www.wikidata.org/wiki/Q48335"
+   },
+   {
+    "name": "Victoria Island",
+    "value": 217291,
+    "source": "https://www.wikidata.org/wiki/Q158129"
+   },
+   {
+    "name": "Shikoku",
+    "value": 18297.3,
+    "source": "https://www.wikidata.org/wiki/Q13991"
+   },
+   {
+    "name": "Kyushu",
+    "value": 36782.1,
+    "source": "https://www.wikidata.org/wiki/Q13987"
+   },
+   {
+    "name": "Sakhalin",
+    "value": 74718.3,
+    "source": "https://www.wikidata.org/wiki/Q7792"
+   }
+  ]
+ },
+ {
+  "id": "r066",
+  "prompt": "Sort these US states by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Maryland",
+    "value": 6177224,
+    "source": "https://www.wikidata.org/wiki/Q1391"
+   },
+   {
+    "name": "Nevada",
+    "value": 3104614,
+    "source": "https://www.wikidata.org/wiki/Q1227"
+   },
+   {
+    "name": "Texas",
+    "value": 29145505,
+    "source": "https://www.wikidata.org/wiki/Q1439"
+   },
+   {
+    "name": "Oregon",
+    "value": 4237256,
+    "source": "https://www.wikidata.org/wiki/Q824"
+   },
+   {
+    "name": "Maine",
+    "value": 1362359,
+    "source": "https://www.wikidata.org/wiki/Q724"
+   }
+  ]
+ },
+ {
+  "id": "r067",
+  "prompt": "Sort these countries by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Spain",
+    "value": 48592909,
+    "source": "https://www.wikidata.org/wiki/Q29"
+   },
+   {
+    "name": "Belgium",
+    "value": 11825551,
+    "source": "https://www.wikidata.org/wiki/Q31"
+   },
+   {
+    "name": "Finland",
+    "value": 5652881,
+    "source": "https://www.wikidata.org/wiki/Q33"
+   },
+   {
+    "name": "Morocco",
+    "value": 36828330,
+    "source": "https://www.wikidata.org/wiki/Q1028"
+   },
+   {
+    "name": "Vietnam",
+    "value": 96208984,
+    "source": "https://www.wikidata.org/wiki/Q881"
+   }
+  ]
+ },
+ {
+  "id": "r068",
+  "prompt": "Sort these countries by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Ireland",
+    "value": 69797,
+    "source": "https://www.wikidata.org/wiki/Q27"
+   },
+   {
+    "name": "Israel",
+    "value": 20770,
+    "source": "https://www.wikidata.org/wiki/Q801"
+   },
+   {
+    "name": "Belarus",
+    "value": 207600.5,
+    "source": "https://www.wikidata.org/wiki/Q184"
+   },
+   {
+    "name": "Norway",
+    "value": 385207,
+    "source": "https://www.wikidata.org/wiki/Q20"
+   },
+   {
+    "name": "Croatia",
+    "value": 56594,
+    "source": "https://www.wikidata.org/wiki/Q224"
+   }
+  ]
+ },
+ {
+  "id": "r069",
+  "prompt": "Sort these cities by population (within city limits), biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Hyderabad",
+    "value": 9191000,
+    "source": "https://www.wikidata.org/wiki/Q1361"
+   },
+   {
+    "name": "Kinshasa",
+    "value": 14565700,
+    "source": "https://www.wikidata.org/wiki/Q3838"
+   },
+   {
+    "name": "Dhaka",
+    "value": 16800000,
+    "source": "https://www.wikidata.org/wiki/Q1354"
+   },
+   {
+    "name": "Jakarta",
+    "value": 11135191,
+    "source": "https://www.wikidata.org/wiki/Q3630"
+   },
+   {
+    "name": "Krasnodar",
+    "value": 1154885,
+    "source": "https://www.wikidata.org/wiki/Q3646"
+   }
+  ]
+ },
+ {
+  "id": "r070",
+  "prompt": "Sort these mountains by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Nanda Devi",
+    "value": 7816,
+    "source": "https://www.wikidata.org/wiki/Q213262"
+   },
+   {
+    "name": "Mount Elbrus",
+    "value": 5642,
+    "source": "https://www.wikidata.org/wiki/Q43105"
+   },
+   {
+    "name": "Mount Fuji",
+    "value": 3777.2,
+    "source": "https://www.wikidata.org/wiki/Q39231"
+   },
+   {
+    "name": "Mount Olympus",
+    "value": 2917.7,
+    "source": "https://www.wikidata.org/wiki/Q80344"
+   },
+   {
+    "name": "Table Mountain",
+    "value": 1085,
+    "source": "https://www.wikidata.org/wiki/Q213360"
+   }
+  ]
+ },
+ {
+  "id": "r071",
+  "prompt": "Sort these buildings by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Metropolitan Life Insurance Company Tower",
+    "value": 213,
+    "source": "https://www.wikidata.org/wiki/Q652452"
+   },
+   {
+    "name": "Empire State Building",
+    "value": 457.2,
+    "source": "https://www.wikidata.org/wiki/Q9188"
+   },
+   {
+    "name": "Bank of America Tower",
+    "value": 365.8,
+    "source": "https://www.wikidata.org/wiki/Q328505"
+   },
+   {
+    "name": "Mirante do Vale",
+    "value": 170,
+    "source": "https://www.wikidata.org/wiki/Q42258"
+   },
+   {
+    "name": "30 Rockefeller Plaza",
+    "value": 259,
+    "source": "https://www.wikidata.org/wiki/Q680614"
+   }
+  ]
+ },
+ {
+  "id": "r072",
+  "prompt": "Sort these rivers by length, longest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Ebro",
+    "value": 910,
+    "source": "https://www.wikidata.org/wiki/Q10965"
+   },
+   {
+    "name": "Indus River",
+    "value": 3180,
+    "source": "https://www.wikidata.org/wiki/Q7348"
+   },
+   {
+    "name": "Po",
+    "value": 652,
+    "source": "https://www.wikidata.org/wiki/Q643"
+   },
+   {
+    "name": "Tiber",
+    "value": 405,
+    "source": "https://www.wikidata.org/wiki/Q13712"
+   },
+   {
+    "name": "Tigris",
+    "value": 1850,
+    "source": "https://www.wikidata.org/wiki/Q35591"
+   }
+  ]
+ },
+ {
+  "id": "r073",
+  "prompt": "Sort these lakes by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Qinghai Lake",
+    "value": 4400,
+    "source": "https://www.wikidata.org/wiki/Q201294"
+   },
+   {
+    "name": "Lake Tana",
+    "value": 3600,
+    "source": "https://www.wikidata.org/wiki/Q116685"
+   },
+   {
+    "name": "Lake Superior",
+    "value": 82350,
+    "source": "https://www.wikidata.org/wiki/Q1066"
+   },
+   {
+    "name": "Lake Baikal",
+    "value": 31722,
+    "source": "https://www.wikidata.org/wiki/Q5513"
+   },
+   {
+    "name": "Lake Erie",
+    "value": 25744,
+    "source": "https://www.wikidata.org/wiki/Q5492"
+   }
+  ]
+ },
+ {
+  "id": "r074",
+  "prompt": "Sort these famous people by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Anna Netrebko",
+    "value": 1971,
+    "source": "https://www.wikidata.org/wiki/Q78516"
+   },
+   {
+    "name": "Audrey Hepburn",
+    "value": 1929,
+    "source": "https://www.wikidata.org/wiki/Q42786"
+   },
+   {
+    "name": "Selena Gomez",
+    "value": 1992,
+    "source": "https://www.wikidata.org/wiki/Q83287"
+   },
+   {
+    "name": "Bradley Cooper",
+    "value": 1975,
+    "source": "https://www.wikidata.org/wiki/Q205707"
+   },
+   {
+    "name": "George Clooney",
+    "value": 1961,
+    "source": "https://www.wikidata.org/wiki/Q23844"
+   }
+  ]
+ },
+ {
+  "id": "r075",
+  "prompt": "Sort these musicians by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Eddie Murphy",
+    "value": 1961,
+    "source": "https://www.wikidata.org/wiki/Q43874"
+   },
+   {
+    "name": "Kylie Minogue",
+    "value": 1968,
+    "source": "https://www.wikidata.org/wiki/Q11998"
+   },
+   {
+    "name": "Gwyneth Paltrow",
+    "value": 1972,
+    "source": "https://www.wikidata.org/wiki/Q34460"
+   },
+   {
+    "name": "Barbra Streisand",
+    "value": 1942,
+    "source": "https://www.wikidata.org/wiki/Q4636"
+   },
+   {
+    "name": "Britney Spears",
+    "value": 1981,
+    "source": "https://www.wikidata.org/wiki/Q11975"
+   }
+  ]
+ },
+ {
+  "id": "r076",
+  "prompt": "Sort these islands by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Réunion",
+    "value": 2512,
+    "source": "https://www.wikidata.org/wiki/Q17070"
+   },
+   {
+    "name": "Jan Mayen",
+    "value": 377,
+    "source": "https://www.wikidata.org/wiki/Q14056"
+   },
+   {
+    "name": "Corfu",
+    "value": 626,
+    "source": "https://www.wikidata.org/wiki/Q121378"
+   },
+   {
+    "name": "Gran Canaria",
+    "value": 1560,
+    "source": "https://www.wikidata.org/wiki/Q178925"
+   },
+   {
+    "name": "Easter Island",
+    "value": 164,
+    "source": "https://www.wikidata.org/wiki/Q14452"
+   }
+  ]
+ },
+ {
+  "id": "r077",
+  "prompt": "Sort these US states by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Michigan",
+    "value": 10077331,
+    "source": "https://www.wikidata.org/wiki/Q1166"
+   },
+   {
+    "name": "North Dakota",
+    "value": 779094,
+    "source": "https://www.wikidata.org/wiki/Q1207"
+   },
+   {
+    "name": "Arkansas",
+    "value": 3011524,
+    "source": "https://www.wikidata.org/wiki/Q1612"
+   },
+   {
+    "name": "Virginia",
+    "value": 8631393,
+    "source": "https://www.wikidata.org/wiki/Q1370"
+   },
+   {
+    "name": "Louisiana",
+    "value": 4657757,
+    "source": "https://www.wikidata.org/wiki/Q1588"
+   }
+  ]
+ },
+ {
+  "id": "r078",
+  "prompt": "Sort these countries by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Azerbaijan",
+    "value": 10180770,
+    "source": "https://www.wikidata.org/wiki/Q227"
+   },
+   {
+    "name": "Germany",
+    "value": 83467117,
+    "source": "https://www.wikidata.org/wiki/Q183"
+   },
+   {
+    "name": "Vietnam",
+    "value": 96208984,
+    "source": "https://www.wikidata.org/wiki/Q881"
+   },
+   {
+    "name": "Nigeria",
+    "value": 211400708,
+    "source": "https://www.wikidata.org/wiki/Q1033"
+   },
+   {
+    "name": "Argentina",
+    "value": 47327407,
+    "source": "https://www.wikidata.org/wiki/Q414"
+   }
+  ]
+ },
+ {
+  "id": "r079",
+  "prompt": "Sort these countries by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Bosnia and Herzegovina",
+    "value": 51209.2,
+    "source": "https://www.wikidata.org/wiki/Q225"
+   },
+   {
+    "name": "Japan",
+    "value": 377973.7,
+    "source": "https://www.wikidata.org/wiki/Q17"
+   },
+   {
+    "name": "South Korea",
+    "value": 100295,
+    "source": "https://www.wikidata.org/wiki/Q884"
+   },
+   {
+    "name": "Chile",
+    "value": 756102,
+    "source": "https://www.wikidata.org/wiki/Q298"
+   },
+   {
+    "name": "France",
+    "value": 643801,
+    "source": "https://www.wikidata.org/wiki/Q142"
+   }
+  ]
+ },
+ {
+  "id": "r080",
+  "prompt": "Sort these cities by population (within city limits), biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Ho Chi Minh City",
+    "value": 14002598,
+    "source": "https://www.wikidata.org/wiki/Q1854"
+   },
+   {
+    "name": "Beijing",
+    "value": 21893095,
+    "source": "https://www.wikidata.org/wiki/Q956"
+   },
+   {
+    "name": "Cairo",
+    "value": 9801536,
+    "source": "https://www.wikidata.org/wiki/Q85"
+   },
+   {
+    "name": "Bangkok",
+    "value": 5676648,
+    "source": "https://www.wikidata.org/wiki/Q1861"
+   },
+   {
+    "name": "Montevideo",
+    "value": 1302954,
+    "source": "https://www.wikidata.org/wiki/Q1335"
+   }
+  ]
+ },
+ {
+  "id": "r081",
+  "prompt": "Sort these mountains by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Tambora",
+    "value": 2850,
+    "source": "https://www.wikidata.org/wiki/Q168714"
+   },
+   {
+    "name": "Mount Kosciuszko",
+    "value": 2228,
+    "source": "https://www.wikidata.org/wiki/Q178167"
+   },
+   {
+    "name": "Puncak Jaya",
+    "value": 4884,
+    "source": "https://www.wikidata.org/wiki/Q1045888"
+   },
+   {
+    "name": "Nanda Devi",
+    "value": 7816,
+    "source": "https://www.wikidata.org/wiki/Q213262"
+   },
+   {
+    "name": "Mount Tai",
+    "value": 1545,
+    "source": "https://www.wikidata.org/wiki/Q216059"
+   }
+  ]
+ },
+ {
+  "id": "r082",
+  "prompt": "Sort these buildings by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Q1 Tower",
+    "value": 322,
+    "source": "https://www.wikidata.org/wiki/Q125846"
+   },
+   {
+    "name": "Trump Tower",
+    "value": 202.4,
+    "source": "https://www.wikidata.org/wiki/Q868772"
+   },
+   {
+    "name": "Seven Sisters",
+    "value": 240,
+    "source": "https://www.wikidata.org/wiki/Q521935"
+   },
+   {
+    "name": "Oriental Pearl Tower",
+    "value": 468,
+    "source": "https://www.wikidata.org/wiki/Q223207"
+   },
+   {
+    "name": "Shun Hing Square",
+    "value": 384,
+    "source": "https://www.wikidata.org/wiki/Q236201"
+   }
+  ]
+ },
+ {
+  "id": "r083",
+  "prompt": "Sort these rivers by length, longest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Euphrates",
+    "value": 2800,
+    "source": "https://www.wikidata.org/wiki/Q34589"
+   },
+   {
+    "name": "Godavari River",
+    "value": 1465,
+    "source": "https://www.wikidata.org/wiki/Q191314"
+   },
+   {
+    "name": "Río de la Plata",
+    "value": 290,
+    "source": "https://www.wikidata.org/wiki/Q35827"
+   },
+   {
+    "name": "Moselle",
+    "value": 544,
+    "source": "https://www.wikidata.org/wiki/Q1667"
+   },
+   {
+    "name": "Rhône",
+    "value": 812,
+    "source": "https://www.wikidata.org/wiki/Q602"
+   }
+  ]
+ },
+ {
+  "id": "r084",
+  "prompt": "Sort these lakes by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Lake Neuchâtel",
+    "value": 217.9,
+    "source": "https://www.wikidata.org/wiki/Q14375"
+   },
+   {
+    "name": "Khanka",
+    "value": 4190,
+    "source": "https://www.wikidata.org/wiki/Q201843"
+   },
+   {
+    "name": "Lake Manasarovar",
+    "value": 395,
+    "source": "https://www.wikidata.org/wiki/Q233627"
+   },
+   {
+    "name": "Poyang Lake",
+    "value": 5100,
+    "source": "https://www.wikidata.org/wiki/Q207690"
+   },
+   {
+    "name": "Lake Balaton",
+    "value": 592,
+    "source": "https://www.wikidata.org/wiki/Q6383"
+   }
+  ]
+ },
+ {
+  "id": "r085",
+  "prompt": "Sort these famous people by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Justin Trudeau",
+    "value": 1971,
+    "source": "https://www.wikidata.org/wiki/Q3099714"
+   },
+   {
+    "name": "Pelé",
+    "value": 1940,
+    "source": "https://www.wikidata.org/wiki/Q12897"
+   },
+   {
+    "name": "Leonardo DiCaprio",
+    "value": 1974,
+    "source": "https://www.wikidata.org/wiki/Q38111"
+   },
+   {
+    "name": "Stephen King",
+    "value": 1947,
+    "source": "https://www.wikidata.org/wiki/Q39829"
+   },
+   {
+    "name": "Brigitte Bardot",
+    "value": 1934,
+    "source": "https://www.wikidata.org/wiki/Q36268"
+   }
+  ]
+ },
+ {
+  "id": "r086",
+  "prompt": "Sort these musicians by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Agnez Mo",
+    "value": 1986,
+    "source": "https://www.wikidata.org/wiki/Q1362169"
+   },
+   {
+    "name": "Enya",
+    "value": 1961,
+    "source": "https://www.wikidata.org/wiki/Q38257"
+   },
+   {
+    "name": "Bob Marley",
+    "value": 1945,
+    "source": "https://www.wikidata.org/wiki/Q409"
+   },
+   {
+    "name": "Valery Leontiev",
+    "value": 1949,
+    "source": "https://www.wikidata.org/wiki/Q32927"
+   },
+   {
+    "name": "Steven Seagal",
+    "value": 1952,
+    "source": "https://www.wikidata.org/wiki/Q82110"
+   }
+  ]
+ },
+ {
+  "id": "r087",
+  "prompt": "Sort these islands by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Saint Martin",
+    "value": 87.2,
+    "source": "https://www.wikidata.org/wiki/Q25596"
+   },
+   {
+    "name": "Jan Mayen",
+    "value": 377,
+    "source": "https://www.wikidata.org/wiki/Q14056"
+   },
+   {
+    "name": "Lesbos",
+    "value": 1641,
+    "source": "https://www.wikidata.org/wiki/Q128087"
+   },
+   {
+    "name": "Christmas Island",
+    "value": 135,
+    "source": "https://www.wikidata.org/wiki/Q31063"
+   },
+   {
+    "name": "Okinawa",
+    "value": 1208.5,
+    "source": "https://www.wikidata.org/wiki/Q600614"
+   }
+  ]
+ },
+ {
+  "id": "r088",
+  "prompt": "Sort these US states by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Nebraska",
+    "value": 1961504,
+    "source": "https://www.wikidata.org/wiki/Q1553"
+   },
+   {
+    "name": "North Dakota",
+    "value": 779094,
+    "source": "https://www.wikidata.org/wiki/Q1207"
+   },
+   {
+    "name": "Ohio",
+    "value": 11799448,
+    "source": "https://www.wikidata.org/wiki/Q1397"
+   },
+   {
+    "name": "Hawaii",
+    "value": 1455271,
+    "source": "https://www.wikidata.org/wiki/Q782"
+   },
+   {
+    "name": "Utah",
+    "value": 3271616,
+    "source": "https://www.wikidata.org/wiki/Q829"
+   }
+  ]
+ },
+ {
+  "id": "r089",
+  "prompt": "Sort these countries by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Ethiopia",
+    "value": 128691692,
+    "source": "https://www.wikidata.org/wiki/Q115"
+   },
+   {
+    "name": "Belgium",
+    "value": 11825551,
+    "source": "https://www.wikidata.org/wiki/Q31"
+   },
+   {
+    "name": "Kenya",
+    "value": 48468138,
+    "source": "https://www.wikidata.org/wiki/Q114"
+   },
+   {
+    "name": "Portugal",
+    "value": 10347892,
+    "source": "https://www.wikidata.org/wiki/Q45"
+   },
+   {
+    "name": "Denmark",
+    "value": 5822863,
+    "source": "https://www.wikidata.org/wiki/Q35"
+   }
+  ]
+ },
+ {
+  "id": "r090",
+  "prompt": "Sort these countries by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Italy",
+    "value": 302068,
+    "source": "https://www.wikidata.org/wiki/Q38"
+   },
+   {
+    "name": "Iraq",
+    "value": 437072,
+    "source": "https://www.wikidata.org/wiki/Q796"
+   },
+   {
+    "name": "Greece",
+    "value": 131957,
+    "source": "https://www.wikidata.org/wiki/Q41"
+   },
+   {
+    "name": "South Korea",
+    "value": 100295,
+    "source": "https://www.wikidata.org/wiki/Q884"
+   },
+   {
+    "name": "United Kingdom",
+    "value": 242495,
+    "source": "https://www.wikidata.org/wiki/Q145"
+   }
+  ]
+ },
+ {
+  "id": "r091",
+  "prompt": "Sort these cities by population (within city limits), biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Tehran",
+    "value": 8693706,
+    "source": "https://www.wikidata.org/wiki/Q3616"
+   },
+   {
+    "name": "Chongqing",
+    "value": 32054159,
+    "source": "https://www.wikidata.org/wiki/Q11725"
+   },
+   {
+    "name": "Mumbai",
+    "value": 15414288,
+    "source": "https://www.wikidata.org/wiki/Q1156"
+   },
+   {
+    "name": "Bengaluru",
+    "value": 12327000,
+    "source": "https://www.wikidata.org/wiki/Q1355"
+   },
+   {
+    "name": "Delhi",
+    "value": 26495000,
+    "source": "https://www.wikidata.org/wiki/Q1353"
+   }
+  ]
+ },
+ {
+  "id": "r092",
+  "prompt": "Sort these mountains by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Vulcano",
+    "value": 500,
+    "source": "https://www.wikidata.org/wiki/Q207323"
+   },
+   {
+    "name": "Gasherbrum",
+    "value": 8080,
+    "source": "https://www.wikidata.org/wiki/Q187138"
+   },
+   {
+    "name": "Zugspitze",
+    "value": 2962.1,
+    "source": "https://www.wikidata.org/wiki/Q3375"
+   },
+   {
+    "name": "Aoraki / Mount Cook",
+    "value": 3724,
+    "source": "https://www.wikidata.org/wiki/Q5059"
+   },
+   {
+    "name": "Ben Nevis",
+    "value": 1344.5,
+    "source": "https://www.wikidata.org/wiki/Q104674"
+   }
+  ]
+ },
+ {
+  "id": "r093",
+  "prompt": "Sort these buildings by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "432 Park Avenue",
+    "value": 425.5,
+    "source": "https://www.wikidata.org/wiki/Q233940"
+   },
+   {
+    "name": "Seagram Building",
+    "value": 157,
+    "source": "https://www.wikidata.org/wiki/Q737484"
+   },
+   {
+    "name": "Turning Torso",
+    "value": 190,
+    "source": "https://www.wikidata.org/wiki/Q206435"
+   },
+   {
+    "name": "Shanghai World Financial Center",
+    "value": 494.3,
+    "source": "https://www.wikidata.org/wiki/Q80852"
+   },
+   {
+    "name": "Chrysler Building",
+    "value": 318.9,
+    "source": "https://www.wikidata.org/wiki/Q11274"
+   }
+  ]
+ },
+ {
+  "id": "r094",
+  "prompt": "Sort these rivers by length, longest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Seine",
+    "value": 776.7,
+    "source": "https://www.wikidata.org/wiki/Q1471"
+   },
+   {
+    "name": "Orinoco River",
+    "value": 2140,
+    "source": "https://www.wikidata.org/wiki/Q131792"
+   },
+   {
+    "name": "Ob",
+    "value": 3650,
+    "source": "https://www.wikidata.org/wiki/Q973"
+   },
+   {
+    "name": "Yukon River",
+    "value": 3190,
+    "source": "https://www.wikidata.org/wiki/Q104437"
+   },
+   {
+    "name": "River Thames",
+    "value": 334,
+    "source": "https://www.wikidata.org/wiki/Q19686"
+   }
+  ]
+ },
+ {
+  "id": "r095",
+  "prompt": "Sort these lakes by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Lake Huron",
+    "value": 59600,
+    "source": "https://www.wikidata.org/wiki/Q1383"
+   },
+   {
+    "name": "Lake Erie",
+    "value": 25744,
+    "source": "https://www.wikidata.org/wiki/Q5492"
+   },
+   {
+    "name": "Lake Superior",
+    "value": 82350,
+    "source": "https://www.wikidata.org/wiki/Q1066"
+   },
+   {
+    "name": "Dongting Lake",
+    "value": 4350,
+    "source": "https://www.wikidata.org/wiki/Q216083"
+   },
+   {
+    "name": "Lake Maracaibo",
+    "value": 13210,
+    "source": "https://www.wikidata.org/wiki/Q182137"
+   }
+  ]
+ },
+ {
+  "id": "r096",
+  "prompt": "Sort these famous people by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Kate Winslet",
+    "value": 1975,
+    "source": "https://www.wikidata.org/wiki/Q202765"
+   },
+   {
+    "name": "Audrey Hepburn",
+    "value": 1929,
+    "source": "https://www.wikidata.org/wiki/Q42786"
+   },
+   {
+    "name": "Richard Dawkins",
+    "value": 1941,
+    "source": "https://www.wikidata.org/wiki/Q44461"
+   },
+   {
+    "name": "Sandra Bullock",
+    "value": 1964,
+    "source": "https://www.wikidata.org/wiki/Q40791"
+   },
+   {
+    "name": "Jeremy Renner",
+    "value": 1971,
+    "source": "https://www.wikidata.org/wiki/Q23365"
+   }
+  ]
+ },
+ {
+  "id": "r097",
+  "prompt": "Sort these musicians by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Amy Winehouse",
+    "value": 1983,
+    "source": "https://www.wikidata.org/wiki/Q15897"
+   },
+   {
+    "name": "Adele",
+    "value": 1988,
+    "source": "https://www.wikidata.org/wiki/Q23215"
+   },
+   {
+    "name": "Keanu Reeves",
+    "value": 1964,
+    "source": "https://www.wikidata.org/wiki/Q43416"
+   },
+   {
+    "name": "Jim Morrison",
+    "value": 1943,
+    "source": "https://www.wikidata.org/wiki/Q44301"
+   },
+   {
+    "name": "Nicole Kidman",
+    "value": 1967,
+    "source": "https://www.wikidata.org/wiki/Q37459"
+   }
+  ]
+ },
+ {
+  "id": "r098",
+  "prompt": "Sort these islands by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Santorini",
+    "value": 79.2,
+    "source": "https://www.wikidata.org/wiki/Q129296"
+   },
+   {
+    "name": "Jan Mayen",
+    "value": 377,
+    "source": "https://www.wikidata.org/wiki/Q14056"
+   },
+   {
+    "name": "Elba",
+    "value": 223,
+    "source": "https://www.wikidata.org/wiki/Q45328"
+   },
+   {
+    "name": "Easter Island",
+    "value": 164,
+    "source": "https://www.wikidata.org/wiki/Q14452"
+   },
+   {
+    "name": "Oahu",
+    "value": 1545,
+    "source": "https://www.wikidata.org/wiki/Q131347"
+   }
+  ]
+ },
+ {
+  "id": "r099",
+  "prompt": "Sort these US states by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Mississippi",
+    "value": 2961279,
+    "source": "https://www.wikidata.org/wiki/Q1494"
+   },
+   {
+    "name": "Minnesota",
+    "value": 5706494,
+    "source": "https://www.wikidata.org/wiki/Q1527"
+   },
+   {
+    "name": "South Dakota",
+    "value": 886667,
+    "source": "https://www.wikidata.org/wiki/Q1211"
+   },
+   {
+    "name": "North Dakota",
+    "value": 779094,
+    "source": "https://www.wikidata.org/wiki/Q1207"
+   },
+   {
+    "name": "New Mexico",
+    "value": 2117522,
+    "source": "https://www.wikidata.org/wiki/Q1522"
+   }
+  ]
+ },
+ {
+  "id": "r100",
+  "prompt": "Sort these countries by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Spain",
+    "value": 48592909,
+    "source": "https://www.wikidata.org/wiki/Q29"
+   },
+   {
+    "name": "Vietnam",
+    "value": 96208984,
+    "source": "https://www.wikidata.org/wiki/Q881"
+   },
+   {
+    "name": "Japan",
+    "value": 123802000,
+    "source": "https://www.wikidata.org/wiki/Q17"
+   },
+   {
+    "name": "Belarus",
+    "value": 9056080,
+    "source": "https://www.wikidata.org/wiki/Q184"
+   },
+   {
+    "name": "Morocco",
+    "value": 36828330,
+    "source": "https://www.wikidata.org/wiki/Q1028"
+   }
+  ]
+ },
+ {
+  "id": "r101",
+  "prompt": "Sort these countries by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Democratic Republic of the Congo",
+    "value": 2345410,
+    "source": "https://www.wikidata.org/wiki/Q974"
+   },
+   {
+    "name": "Philippines",
+    "value": 343448,
+    "source": "https://www.wikidata.org/wiki/Q928"
+   },
+   {
+    "name": "Iran",
+    "value": 1648195,
+    "source": "https://www.wikidata.org/wiki/Q794"
+   },
+   {
+    "name": "Sweden",
+    "value": 528861.1,
+    "source": "https://www.wikidata.org/wiki/Q34"
+   },
+   {
+    "name": "Australia",
+    "value": 8148250,
+    "source": "https://www.wikidata.org/wiki/Q408"
+   }
+  ]
+ },
+ {
+  "id": "r102",
+  "prompt": "Sort these cities by population (within city limits), biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Ho Chi Minh City",
+    "value": 14002598,
+    "source": "https://www.wikidata.org/wiki/Q1854"
+   },
+   {
+    "name": "Jakarta",
+    "value": 11135191,
+    "source": "https://www.wikidata.org/wiki/Q3630"
+   },
+   {
+    "name": "Dhaka",
+    "value": 16800000,
+    "source": "https://www.wikidata.org/wiki/Q1354"
+   },
+   {
+    "name": "Rostov-on-Don",
+    "value": 1143123,
+    "source": "https://www.wikidata.org/wiki/Q908"
+   },
+   {
+    "name": "Hyderabad",
+    "value": 9191000,
+    "source": "https://www.wikidata.org/wiki/Q1361"
+   }
+  ]
+ },
+ {
+  "id": "r103",
+  "prompt": "Sort these mountains by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Mount Arafat",
+    "value": 454,
+    "source": "https://www.wikidata.org/wiki/Q216894"
+   },
+   {
+    "name": "Manaslu",
+    "value": 8163,
+    "source": "https://www.wikidata.org/wiki/Q170070"
+   },
+   {
+    "name": "Mayon Volcano",
+    "value": 2462,
+    "source": "https://www.wikidata.org/wiki/Q1484"
+   },
+   {
+    "name": "Mount Vesuvius",
+    "value": 1297,
+    "source": "https://www.wikidata.org/wiki/Q524"
+   },
+   {
+    "name": "Matterhorn",
+    "value": 4477.5,
+    "source": "https://www.wikidata.org/wiki/Q1374"
+   }
+  ]
+ },
+ {
+  "id": "r104",
+  "prompt": "Sort these buildings by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Emirates Office Tower",
+    "value": 355,
+    "source": "https://www.wikidata.org/wiki/Q845182"
+   },
+   {
+    "name": "Woolworth Building",
+    "value": 241,
+    "source": "https://www.wikidata.org/wiki/Q217652"
+   },
+   {
+    "name": "Oriental Pearl Tower",
+    "value": 468,
+    "source": "https://www.wikidata.org/wiki/Q223207"
+   },
+   {
+    "name": "Shanghai Tower",
+    "value": 632,
+    "source": "https://www.wikidata.org/wiki/Q18547"
+   },
+   {
+    "name": "U.S. Bank Tower",
+    "value": 310.3,
+    "source": "https://www.wikidata.org/wiki/Q57900"
+   }
+  ]
+ },
+ {
+  "id": "r105",
+  "prompt": "Sort these rivers by length, longest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Yangtze River",
+    "value": 6300,
+    "source": "https://www.wikidata.org/wiki/Q5413"
+   },
+   {
+    "name": "Amu Darya",
+    "value": 2620,
+    "source": "https://www.wikidata.org/wiki/Q8493"
+   },
+   {
+    "name": "Garonne",
+    "value": 647,
+    "source": "https://www.wikidata.org/wiki/Q5077"
+   },
+   {
+    "name": "Hudson River",
+    "value": 492,
+    "source": "https://www.wikidata.org/wiki/Q3140"
+   },
+   {
+    "name": "Uruguay River",
+    "value": 1790,
+    "source": "https://www.wikidata.org/wiki/Q18278"
+   }
+  ]
+ },
+ {
+  "id": "r106",
+  "prompt": "Sort these lakes by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Tonle Sap",
+    "value": 2700,
+    "source": "https://www.wikidata.org/wiki/Q199938"
+   },
+   {
+    "name": "Lake Nicaragua",
+    "value": 8264,
+    "source": "https://www.wikidata.org/wiki/Q173862"
+   },
+   {
+    "name": "Qinghai Lake",
+    "value": 4400,
+    "source": "https://www.wikidata.org/wiki/Q201294"
+   },
+   {
+    "name": "Lake Sevan",
+    "value": 1270.7,
+    "source": "https://www.wikidata.org/wiki/Q181932"
+   },
+   {
+    "name": "Lake Inari",
+    "value": 1081.9,
+    "source": "https://www.wikidata.org/wiki/Q203137"
+   }
+  ]
+ },
+ {
+  "id": "r107",
+  "prompt": "Sort these famous people by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Anna Netrebko",
+    "value": 1971,
+    "source": "https://www.wikidata.org/wiki/Q78516"
+   },
+   {
+    "name": "Stephen King",
+    "value": 1947,
+    "source": "https://www.wikidata.org/wiki/Q39829"
+   },
+   {
+    "name": "Morgan Freeman",
+    "value": 1937,
+    "source": "https://www.wikidata.org/wiki/Q48337"
+   },
+   {
+    "name": "John Lennon",
+    "value": 1940,
+    "source": "https://www.wikidata.org/wiki/Q1203"
+   },
+   {
+    "name": "George Clooney",
+    "value": 1961,
+    "source": "https://www.wikidata.org/wiki/Q23844"
+   }
+  ]
+ },
+ {
+  "id": "r108",
+  "prompt": "Sort these musicians by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Vladimir Vysotsky",
+    "value": 1938,
+    "source": "https://www.wikidata.org/wiki/Q512"
+   },
+   {
+    "name": "Katy Perry",
+    "value": 1984,
+    "source": "https://www.wikidata.org/wiki/Q42493"
+   },
+   {
+    "name": "Kylie Minogue",
+    "value": 1968,
+    "source": "https://www.wikidata.org/wiki/Q11998"
+   },
+   {
+    "name": "Freddie Mercury",
+    "value": 1946,
+    "source": "https://www.wikidata.org/wiki/Q15869"
+   },
+   {
+    "name": "Ariana Grande",
+    "value": 1993,
+    "source": "https://www.wikidata.org/wiki/Q151892"
+   }
+  ]
+ },
+ {
+  "id": "r109",
+  "prompt": "Sort these islands by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Elba",
+    "value": 223,
+    "source": "https://www.wikidata.org/wiki/Q45328"
+   },
+   {
+    "name": "Santorini",
+    "value": 79.2,
+    "source": "https://www.wikidata.org/wiki/Q129296"
+   },
+   {
+    "name": "Anglesey",
+    "value": 749,
+    "source": "https://www.wikidata.org/wiki/Q168159"
+   },
+   {
+    "name": "Ibiza",
+    "value": 577,
+    "source": "https://www.wikidata.org/wiki/Q52631"
+   },
+   {
+    "name": "Rhodes",
+    "value": 1400.5,
+    "source": "https://www.wikidata.org/wiki/Q43048"
+   }
+  ]
+ },
+ {
+  "id": "r110",
+  "prompt": "Sort these US states by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Kansas",
+    "value": 2937880,
+    "source": "https://www.wikidata.org/wiki/Q1558"
+   },
+   {
+    "name": "Louisiana",
+    "value": 4657757,
+    "source": "https://www.wikidata.org/wiki/Q1588"
+   },
+   {
+    "name": "Ohio",
+    "value": 11799448,
+    "source": "https://www.wikidata.org/wiki/Q1397"
+   },
+   {
+    "name": "Virginia",
+    "value": 8631393,
+    "source": "https://www.wikidata.org/wiki/Q1370"
+   },
+   {
+    "name": "Alaska",
+    "value": 733391,
+    "source": "https://www.wikidata.org/wiki/Q797"
+   }
+  ]
+ },
+ {
+  "id": "r111",
+  "prompt": "Sort these countries by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Singapore",
+    "value": 5866139,
+    "source": "https://www.wikidata.org/wiki/Q334"
+   },
+   {
+    "name": "Belgium",
+    "value": 11825551,
+    "source": "https://www.wikidata.org/wiki/Q31"
+   },
+   {
+    "name": "Sudan",
+    "value": 40533330,
+    "source": "https://www.wikidata.org/wiki/Q1049"
+   },
+   {
+    "name": "Albania",
+    "value": 2811655,
+    "source": "https://www.wikidata.org/wiki/Q222"
+   },
+   {
+    "name": "Colombia",
+    "value": 52321152,
+    "source": "https://www.wikidata.org/wiki/Q739"
+   }
+  ]
+ },
+ {
+  "id": "r112",
+  "prompt": "Sort these countries by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Iceland",
+    "value": 103004,
+    "source": "https://www.wikidata.org/wiki/Q189"
+   },
+   {
+    "name": "Algeria",
+    "value": 2381741,
+    "source": "https://www.wikidata.org/wiki/Q262"
+   },
+   {
+    "name": "Sweden",
+    "value": 528861.1,
+    "source": "https://www.wikidata.org/wiki/Q34"
+   },
+   {
+    "name": "Italy",
+    "value": 302068,
+    "source": "https://www.wikidata.org/wiki/Q38"
+   },
+   {
+    "name": "Afghanistan",
+    "value": 652230,
+    "source": "https://www.wikidata.org/wiki/Q889"
+   }
+  ]
+ },
+ {
+  "id": "r113",
+  "prompt": "Sort these cities by population (within city limits), biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Tehran",
+    "value": 8693706,
+    "source": "https://www.wikidata.org/wiki/Q3616"
+   },
+   {
+    "name": "Rostov-on-Don",
+    "value": 1143123,
+    "source": "https://www.wikidata.org/wiki/Q908"
+   },
+   {
+    "name": "Moscow",
+    "value": 13274285,
+    "source": "https://www.wikidata.org/wiki/Q649"
+   },
+   {
+    "name": "Paris",
+    "value": 2103778,
+    "source": "https://www.wikidata.org/wiki/Q90"
+   },
+   {
+    "name": "Delhi",
+    "value": 26495000,
+    "source": "https://www.wikidata.org/wiki/Q1353"
+   }
+  ]
+ },
+ {
+  "id": "r114",
+  "prompt": "Sort these mountains by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Ojos del Salado",
+    "value": 6893,
+    "source": "https://www.wikidata.org/wiki/Q233836"
+   },
+   {
+    "name": "Mount Kazbek",
+    "value": 5033,
+    "source": "https://www.wikidata.org/wiki/Q207680"
+   },
+   {
+    "name": "Mount Olympus",
+    "value": 2917.7,
+    "source": "https://www.wikidata.org/wiki/Q80344"
+   },
+   {
+    "name": "Cotopaxi volcano",
+    "value": 5897,
+    "source": "https://www.wikidata.org/wiki/Q181476"
+   },
+   {
+    "name": "Mount Fuji",
+    "value": 3777.2,
+    "source": "https://www.wikidata.org/wiki/Q39231"
+   }
+  ]
+ },
+ {
+  "id": "r115",
+  "prompt": "Sort these buildings by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Zifeng Tower",
+    "value": 450,
+    "source": "https://www.wikidata.org/wiki/Q382121"
+   },
+   {
+    "name": "Yokohama Landmark Tower",
+    "value": 295.8,
+    "source": "https://www.wikidata.org/wiki/Q587108"
+   },
+   {
+    "name": "Mirante do Vale",
+    "value": 170,
+    "source": "https://www.wikidata.org/wiki/Q42258"
+   },
+   {
+    "name": "Lotte World Tower",
+    "value": 555.7,
+    "source": "https://www.wikidata.org/wiki/Q494895"
+   },
+   {
+    "name": "Central Plaza",
+    "value": 374,
+    "source": "https://www.wikidata.org/wiki/Q112640"
+   }
+  ]
+ },
+ {
+  "id": "r116",
+  "prompt": "Sort these rivers by length, longest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Kama",
+    "value": 1805,
+    "source": "https://www.wikidata.org/wiki/Q79082"
+   },
+   {
+    "name": "Congo River",
+    "value": 4700,
+    "source": "https://www.wikidata.org/wiki/Q3503"
+   },
+   {
+    "name": "Dniester",
+    "value": 1352,
+    "source": "https://www.wikidata.org/wiki/Q131210"
+   },
+   {
+    "name": "Po",
+    "value": 652,
+    "source": "https://www.wikidata.org/wiki/Q643"
+   },
+   {
+    "name": "Moskva River",
+    "value": 502,
+    "source": "https://www.wikidata.org/wiki/Q175117"
+   }
+  ]
+ },
+ {
+  "id": "r117",
+  "prompt": "Sort these lakes by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Caspian Sea",
+    "value": 386400,
+    "source": "https://www.wikidata.org/wiki/Q5484"
+   },
+   {
+    "name": "Lake Malawi",
+    "value": 29600,
+    "source": "https://www.wikidata.org/wiki/Q5532"
+   },
+   {
+    "name": "Lake Ladoga",
+    "value": 17700,
+    "source": "https://www.wikidata.org/wiki/Q15288"
+   },
+   {
+    "name": "Lake Victoria",
+    "value": 68100,
+    "source": "https://www.wikidata.org/wiki/Q5505"
+   },
+   {
+    "name": "Lake Superior",
+    "value": 82350,
+    "source": "https://www.wikidata.org/wiki/Q1066"
+   }
+  ]
+ },
+ {
+  "id": "r118",
+  "prompt": "Sort these famous people by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Chris Pratt",
+    "value": 1979,
+    "source": "https://www.wikidata.org/wiki/Q503706"
+   },
+   {
+    "name": "Audrey Hepburn",
+    "value": 1929,
+    "source": "https://www.wikidata.org/wiki/Q42786"
+   },
+   {
+    "name": "Amitabh Bachchan",
+    "value": 1942,
+    "source": "https://www.wikidata.org/wiki/Q9570"
+   },
+   {
+    "name": "Tupac Shakur",
+    "value": 1971,
+    "source": "https://www.wikidata.org/wiki/Q6107"
+   },
+   {
+    "name": "Arnold Schwarzenegger",
+    "value": 1947,
+    "source": "https://www.wikidata.org/wiki/Q2685"
+   }
+  ]
+ },
+ {
+  "id": "r119",
+  "prompt": "Sort these musicians by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Avril Lavigne",
+    "value": 1984,
+    "source": "https://www.wikidata.org/wiki/Q30449"
+   },
+   {
+    "name": "Anggun",
+    "value": 1974,
+    "source": "https://www.wikidata.org/wiki/Q221310"
+   },
+   {
+    "name": "John Travolta",
+    "value": 1954,
+    "source": "https://www.wikidata.org/wiki/Q80938"
+   },
+   {
+    "name": "David Bowie",
+    "value": 1947,
+    "source": "https://www.wikidata.org/wiki/Q5383"
+   },
+   {
+    "name": "Alain Delon",
+    "value": 1935,
+    "source": "https://www.wikidata.org/wiki/Q106529"
+   }
+  ]
+ },
+ {
+  "id": "r120",
+  "prompt": "Sort these islands by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Santorini",
+    "value": 79.2,
+    "source": "https://www.wikidata.org/wiki/Q129296"
+   },
+   {
+    "name": "Easter Island",
+    "value": 164,
+    "source": "https://www.wikidata.org/wiki/Q14452"
+   },
+   {
+    "name": "Lesbos",
+    "value": 1641,
+    "source": "https://www.wikidata.org/wiki/Q128087"
+   },
+   {
+    "name": "Öland",
+    "value": 1347,
+    "source": "https://www.wikidata.org/wiki/Q239276"
+   },
+   {
+    "name": "Samos",
+    "value": 476,
+    "source": "https://www.wikidata.org/wiki/Q156882"
+   }
+  ]
+ },
+ {
+  "id": "r121",
+  "prompt": "Sort these US states by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Connecticut",
+    "value": 3605944,
+    "source": "https://www.wikidata.org/wiki/Q779"
+   },
+   {
+    "name": "Rhode Island",
+    "value": 1097379,
+    "source": "https://www.wikidata.org/wiki/Q1387"
+   },
+   {
+    "name": "New Mexico",
+    "value": 2117522,
+    "source": "https://www.wikidata.org/wiki/Q1522"
+   },
+   {
+    "name": "Oregon",
+    "value": 4237256,
+    "source": "https://www.wikidata.org/wiki/Q824"
+   },
+   {
+    "name": "Colorado",
+    "value": 5773714,
+    "source": "https://www.wikidata.org/wiki/Q1261"
+   }
+  ]
+ },
+ {
+  "id": "r122",
+  "prompt": "Sort these countries by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Israel",
+    "value": 9840000,
+    "source": "https://www.wikidata.org/wiki/Q801"
+   },
+   {
+    "name": "Ireland",
+    "value": 5149139,
+    "source": "https://www.wikidata.org/wiki/Q27"
+   },
+   {
+    "name": "Serbia",
+    "value": 6605168,
+    "source": "https://www.wikidata.org/wiki/Q403"
+   },
+   {
+    "name": "Chile",
+    "value": 19458000,
+    "source": "https://www.wikidata.org/wiki/Q298"
+   },
+   {
+    "name": "Argentina",
+    "value": 47327407,
+    "source": "https://www.wikidata.org/wiki/Q414"
+   }
+  ]
+ },
+ {
+  "id": "r123",
+  "prompt": "Sort these countries by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Argentina",
+    "value": 2780085,
+    "source": "https://www.wikidata.org/wiki/Q414"
+   },
+   {
+    "name": "Iraq",
+    "value": 437072,
+    "source": "https://www.wikidata.org/wiki/Q796"
+   },
+   {
+    "name": "Italy",
+    "value": 302068,
+    "source": "https://www.wikidata.org/wiki/Q38"
+   },
+   {
+    "name": "Indonesia",
+    "value": 1916907,
+    "source": "https://www.wikidata.org/wiki/Q252"
+   },
+   {
+    "name": "Saudi Arabia",
+    "value": 2250000,
+    "source": "https://www.wikidata.org/wiki/Q851"
+   }
+  ]
+ },
+ {
+  "id": "r124",
+  "prompt": "Sort these cities by population (within city limits), biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Delhi",
+    "value": 26495000,
+    "source": "https://www.wikidata.org/wiki/Q1353"
+   },
+   {
+    "name": "Ho Chi Minh City",
+    "value": 14002598,
+    "source": "https://www.wikidata.org/wiki/Q1854"
+   },
+   {
+    "name": "Hyderabad",
+    "value": 9191000,
+    "source": "https://www.wikidata.org/wiki/Q1361"
+   },
+   {
+    "name": "Chongqing",
+    "value": 32054159,
+    "source": "https://www.wikidata.org/wiki/Q11725"
+   },
+   {
+    "name": "Beijing",
+    "value": 21893095,
+    "source": "https://www.wikidata.org/wiki/Q956"
+   }
+  ]
+ },
+ {
+  "id": "r125",
+  "prompt": "Sort these mountains by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Mount Roraima",
+    "value": 2810,
+    "source": "https://www.wikidata.org/wiki/Q4777"
+   },
+   {
+    "name": "Mount Logan",
+    "value": 5959,
+    "source": "https://www.wikidata.org/wiki/Q120306"
+   },
+   {
+    "name": "Ojos del Salado",
+    "value": 6893,
+    "source": "https://www.wikidata.org/wiki/Q233836"
+   },
+   {
+    "name": "Mount Rushmore",
+    "value": 1745,
+    "source": "https://www.wikidata.org/wiki/Q83497"
+   },
+   {
+    "name": "Ben Nevis",
+    "value": 1344.5,
+    "source": "https://www.wikidata.org/wiki/Q104674"
+   }
+  ]
+ },
+ {
+  "id": "r126",
+  "prompt": "Sort these buildings by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "MetLife Building",
+    "value": 246,
+    "source": "https://www.wikidata.org/wiki/Q464482"
+   },
+   {
+    "name": "Bank of America Tower",
+    "value": 365.8,
+    "source": "https://www.wikidata.org/wiki/Q328505"
+   },
+   {
+    "name": "Zifeng Tower",
+    "value": 450,
+    "source": "https://www.wikidata.org/wiki/Q382121"
+   },
+   {
+    "name": "Abraj Al Bait",
+    "value": 607,
+    "source": "https://www.wikidata.org/wiki/Q189476"
+   },
+   {
+    "name": "Turning Torso",
+    "value": 190,
+    "source": "https://www.wikidata.org/wiki/Q206435"
+   }
+  ]
+ },
+ {
+  "id": "r127",
+  "prompt": "Sort these rivers by length, longest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Yellow River",
+    "value": 5464,
+    "source": "https://www.wikidata.org/wiki/Q7355"
+   },
+   {
+    "name": "Lena River",
+    "value": 4294,
+    "source": "https://www.wikidata.org/wiki/Q46841"
+   },
+   {
+    "name": "Yangtze River",
+    "value": 6300,
+    "source": "https://www.wikidata.org/wiki/Q5413"
+   },
+   {
+    "name": "Tisza",
+    "value": 966,
+    "source": "https://www.wikidata.org/wiki/Q134350"
+   },
+   {
+    "name": "Moskva River",
+    "value": 502,
+    "source": "https://www.wikidata.org/wiki/Q175117"
+   }
+  ]
+ },
+ {
+  "id": "r128",
+  "prompt": "Sort these lakes by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Lake Victoria",
+    "value": 68100,
+    "source": "https://www.wikidata.org/wiki/Q5505"
+   },
+   {
+    "name": "Lake Onega",
+    "value": 9800,
+    "source": "https://www.wikidata.org/wiki/Q166162"
+   },
+   {
+    "name": "Lake Huron",
+    "value": 59600,
+    "source": "https://www.wikidata.org/wiki/Q1383"
+   },
+   {
+    "name": "Lake Mweru",
+    "value": 4650,
+    "source": "https://www.wikidata.org/wiki/Q504433"
+   },
+   {
+    "name": "Lake Winnipeg",
+    "value": 24400,
+    "source": "https://www.wikidata.org/wiki/Q3272"
+   }
+  ]
+ },
+ {
+  "id": "r129",
+  "prompt": "Sort these famous people by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Brigitte Bardot",
+    "value": 1934,
+    "source": "https://www.wikidata.org/wiki/Q36268"
+   },
+   {
+    "name": "Brad Pitt",
+    "value": 1963,
+    "source": "https://www.wikidata.org/wiki/Q35332"
+   },
+   {
+    "name": "Tupac Shakur",
+    "value": 1971,
+    "source": "https://www.wikidata.org/wiki/Q6107"
+   },
+   {
+    "name": "Anggun",
+    "value": 1974,
+    "source": "https://www.wikidata.org/wiki/Q221310"
+   },
+   {
+    "name": "Judy Garland",
+    "value": 1922,
+    "source": "https://www.wikidata.org/wiki/Q11637"
+   }
+  ]
+ },
+ {
+  "id": "r130",
+  "prompt": "Sort these musicians by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Rihanna",
+    "value": 1988,
+    "source": "https://www.wikidata.org/wiki/Q36844"
+   },
+   {
+    "name": "Vladimir Vysotsky",
+    "value": 1938,
+    "source": "https://www.wikidata.org/wiki/Q512"
+   },
+   {
+    "name": "Will Smith",
+    "value": 1968,
+    "source": "https://www.wikidata.org/wiki/Q40096"
+   },
+   {
+    "name": "Avril Lavigne",
+    "value": 1984,
+    "source": "https://www.wikidata.org/wiki/Q30449"
+   },
+   {
+    "name": "Whitney Houston",
+    "value": 1963,
+    "source": "https://www.wikidata.org/wiki/Q34389"
+   }
+  ]
+ },
+ {
+  "id": "r131",
+  "prompt": "Sort these islands by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Sint Eustatius",
+    "value": 21,
+    "source": "https://www.wikidata.org/wiki/Q26180"
+   },
+   {
+    "name": "Samos",
+    "value": 476,
+    "source": "https://www.wikidata.org/wiki/Q156882"
+   },
+   {
+    "name": "Gozo",
+    "value": 67,
+    "source": "https://www.wikidata.org/wiki/Q170488"
+   },
+   {
+    "name": "Bouvet Island",
+    "value": 49,
+    "source": "https://www.wikidata.org/wiki/Q23408"
+   },
+   {
+    "name": "Isle of Wight",
+    "value": 380.2,
+    "source": "https://www.wikidata.org/wiki/Q9679"
+   }
+  ]
+ },
+ {
+  "id": "r132",
+  "prompt": "Sort these US states by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "New Jersey",
+    "value": 9288994,
+    "source": "https://www.wikidata.org/wiki/Q1408"
+   },
+   {
+    "name": "Ohio",
+    "value": 11799448,
+    "source": "https://www.wikidata.org/wiki/Q1397"
+   },
+   {
+    "name": "Florida",
+    "value": 21538187,
+    "source": "https://www.wikidata.org/wiki/Q812"
+   },
+   {
+    "name": "Kansas",
+    "value": 2937880,
+    "source": "https://www.wikidata.org/wiki/Q1558"
+   },
+   {
+    "name": "Missouri",
+    "value": 6154913,
+    "source": "https://www.wikidata.org/wiki/Q1581"
+   }
+  ]
+ },
+ {
+  "id": "r133",
+  "prompt": "Sort these countries by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Latvia",
+    "value": 1845096,
+    "source": "https://www.wikidata.org/wiki/Q211"
+   },
+   {
+    "name": "Slovakia",
+    "value": 5409407,
+    "source": "https://www.wikidata.org/wiki/Q214"
+   },
+   {
+    "name": "Hungary",
+    "value": 9603634,
+    "source": "https://www.wikidata.org/wiki/Q28"
+   },
+   {
+    "name": "Estonia",
+    "value": 1369995,
+    "source": "https://www.wikidata.org/wiki/Q191"
+   },
+   {
+    "name": "Venezuela",
+    "value": 31250306,
+    "source": "https://www.wikidata.org/wiki/Q717"
+   }
+  ]
+ },
+ {
+  "id": "r134",
+  "prompt": "Sort these countries by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "New Zealand",
+    "value": 268021,
+    "source": "https://www.wikidata.org/wiki/Q664"
+   },
+   {
+    "name": "Saudi Arabia",
+    "value": 2250000,
+    "source": "https://www.wikidata.org/wiki/Q851"
+   },
+   {
+    "name": "Argentina",
+    "value": 2780085,
+    "source": "https://www.wikidata.org/wiki/Q414"
+   },
+   {
+    "name": "Colombia",
+    "value": 1141748,
+    "source": "https://www.wikidata.org/wiki/Q739"
+   },
+   {
+    "name": "Venezuela",
+    "value": 912050,
+    "source": "https://www.wikidata.org/wiki/Q717"
+   }
+  ]
+ },
+ {
+  "id": "r135",
+  "prompt": "Sort these cities by population (within city limits), biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Kolkata",
+    "value": 4496694,
+    "source": "https://www.wikidata.org/wiki/Q1348"
+   },
+   {
+    "name": "Jakarta",
+    "value": 11135191,
+    "source": "https://www.wikidata.org/wiki/Q3630"
+   },
+   {
+    "name": "Tianjin",
+    "value": 13866009,
+    "source": "https://www.wikidata.org/wiki/Q11736"
+   },
+   {
+    "name": "Krasnodar",
+    "value": 1154885,
+    "source": "https://www.wikidata.org/wiki/Q3646"
+   },
+   {
+    "name": "Dhaka",
+    "value": 16800000,
+    "source": "https://www.wikidata.org/wiki/Q1354"
+   }
+  ]
+ },
+ {
+  "id": "r136",
+  "prompt": "Sort these mountains by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Puncak Jaya",
+    "value": 4884,
+    "source": "https://www.wikidata.org/wiki/Q1045888"
+   },
+   {
+    "name": "Mount Elbrus",
+    "value": 5642,
+    "source": "https://www.wikidata.org/wiki/Q43105"
+   },
+   {
+    "name": "Mount Nemrut",
+    "value": 2150,
+    "source": "https://www.wikidata.org/wiki/Q207917"
+   },
+   {
+    "name": "Mount Kinabalu",
+    "value": 4095,
+    "source": "https://www.wikidata.org/wiki/Q60967"
+   },
+   {
+    "name": "Mount Tabor",
+    "value": 530,
+    "source": "https://www.wikidata.org/wiki/Q193785"
+   }
+  ]
+ },
+ {
+  "id": "r137",
+  "prompt": "Sort these buildings by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Kingdom Centre",
+    "value": 302,
+    "source": "https://www.wikidata.org/wiki/Q656743"
+   },
+   {
+    "name": "Mode Gakuen Cocoon Tower",
+    "value": 204,
+    "source": "https://www.wikidata.org/wiki/Q1030463"
+   },
+   {
+    "name": "30 Rockefeller Plaza",
+    "value": 259,
+    "source": "https://www.wikidata.org/wiki/Q680614"
+   },
+   {
+    "name": "Almas Tower",
+    "value": 363,
+    "source": "https://www.wikidata.org/wiki/Q838780"
+   },
+   {
+    "name": "Edifício Altino Arantes",
+    "value": 161.2,
+    "source": "https://www.wikidata.org/wiki/Q169420"
+   }
+  ]
+ },
+ {
+  "id": "r138",
+  "prompt": "Sort these rivers by length, longest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Sava",
+    "value": 945,
+    "source": "https://www.wikidata.org/wiki/Q14383"
+   },
+   {
+    "name": "Paraná River",
+    "value": 4880,
+    "source": "https://www.wikidata.org/wiki/Q127892"
+   },
+   {
+    "name": "Gambia River",
+    "value": 1130,
+    "source": "https://www.wikidata.org/wiki/Q160819"
+   },
+   {
+    "name": "Euphrates",
+    "value": 2800,
+    "source": "https://www.wikidata.org/wiki/Q34589"
+   },
+   {
+    "name": "Río de la Plata",
+    "value": 290,
+    "source": "https://www.wikidata.org/wiki/Q35827"
+   }
+  ]
+ },
+ {
+  "id": "r139",
+  "prompt": "Sort these lakes by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Lake Trasimeno",
+    "value": 128,
+    "source": "https://www.wikidata.org/wiki/Q188487"
+   },
+   {
+    "name": "Crater Lake",
+    "value": 53.2,
+    "source": "https://www.wikidata.org/wiki/Q329266"
+   },
+   {
+    "name": "Lake Garda",
+    "value": 370,
+    "source": "https://www.wikidata.org/wiki/Q6414"
+   },
+   {
+    "name": "Lake Skadar",
+    "value": 530,
+    "source": "https://www.wikidata.org/wiki/Q203811"
+   },
+   {
+    "name": "Lake Zurich",
+    "value": 88.7,
+    "source": "https://www.wikidata.org/wiki/Q14407"
+   }
+  ]
+ },
+ {
+  "id": "r140",
+  "prompt": "Sort these famous people by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Jennifer Aniston",
+    "value": 1969,
+    "source": "https://www.wikidata.org/wiki/Q32522"
+   },
+   {
+    "name": "Ariana Grande",
+    "value": 1993,
+    "source": "https://www.wikidata.org/wiki/Q151892"
+   },
+   {
+    "name": "Jack Nicholson",
+    "value": 1937,
+    "source": "https://www.wikidata.org/wiki/Q39792"
+   },
+   {
+    "name": "Britney Spears",
+    "value": 1981,
+    "source": "https://www.wikidata.org/wiki/Q11975"
+   },
+   {
+    "name": "Agnez Mo",
+    "value": 1986,
+    "source": "https://www.wikidata.org/wiki/Q1362169"
+   }
+  ]
+ },
+ {
+  "id": "r141",
+  "prompt": "Sort these musicians by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Anna Netrebko",
+    "value": 1971,
+    "source": "https://www.wikidata.org/wiki/Q78516"
+   },
+   {
+    "name": "Kate Winslet",
+    "value": 1975,
+    "source": "https://www.wikidata.org/wiki/Q202765"
+   },
+   {
+    "name": "Elton John",
+    "value": 1947,
+    "source": "https://www.wikidata.org/wiki/Q2808"
+   },
+   {
+    "name": "Rihanna",
+    "value": 1988,
+    "source": "https://www.wikidata.org/wiki/Q36844"
+   },
+   {
+    "name": "Andrew Garfield",
+    "value": 1983,
+    "source": "https://www.wikidata.org/wiki/Q23891"
+   }
+  ]
+ },
+ {
+  "id": "r142",
+  "prompt": "Sort these islands by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Jeju Island",
+    "value": 1848,
+    "source": "https://www.wikidata.org/wiki/Q29151"
+   },
+   {
+    "name": "Zealand",
+    "value": 7031.3,
+    "source": "https://www.wikidata.org/wiki/Q25535"
+   },
+   {
+    "name": "Chios",
+    "value": 842.5,
+    "source": "https://www.wikidata.org/wiki/Q160483"
+   },
+   {
+    "name": "Lombok Island",
+    "value": 5435,
+    "source": "https://www.wikidata.org/wiki/Q7564"
+   },
+   {
+    "name": "Gotland",
+    "value": 2967.8,
+    "source": "https://www.wikidata.org/wiki/Q1027830"
+   }
+  ]
+ },
+ {
+  "id": "r143",
+  "prompt": "Sort these US states by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "West Virginia",
+    "value": 1793716,
+    "source": "https://www.wikidata.org/wiki/Q1371"
+   },
+   {
+    "name": "Kansas",
+    "value": 2937880,
+    "source": "https://www.wikidata.org/wiki/Q1558"
+   },
+   {
+    "name": "South Dakota",
+    "value": 886667,
+    "source": "https://www.wikidata.org/wiki/Q1211"
+   },
+   {
+    "name": "Illinois",
+    "value": 12812508,
+    "source": "https://www.wikidata.org/wiki/Q1204"
+   },
+   {
+    "name": "Washington",
+    "value": 7705281,
+    "source": "https://www.wikidata.org/wiki/Q1223"
+   }
+  ]
+ },
+ {
+  "id": "r144",
+  "prompt": "Sort these countries by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Philippines",
+    "value": 112729484,
+    "source": "https://www.wikidata.org/wiki/Q928"
+   },
+   {
+    "name": "Algeria",
+    "value": 46164219,
+    "source": "https://www.wikidata.org/wiki/Q262"
+   },
+   {
+    "name": "Czech Republic",
+    "value": 10909500,
+    "source": "https://www.wikidata.org/wiki/Q213"
+   },
+   {
+    "name": "Russia",
+    "value": 146119928,
+    "source": "https://www.wikidata.org/wiki/Q159"
+   },
+   {
+    "name": "Canada",
+    "value": 36991981,
+    "source": "https://www.wikidata.org/wiki/Q16"
+   }
+  ]
+ },
+ {
+  "id": "r145",
+  "prompt": "Sort these countries by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Ireland",
+    "value": 69797,
+    "source": "https://www.wikidata.org/wiki/Q27"
+   },
+   {
+    "name": "Turkey",
+    "value": 783562.1,
+    "source": "https://www.wikidata.org/wiki/Q43"
+   },
+   {
+    "name": "Iceland",
+    "value": 103004,
+    "source": "https://www.wikidata.org/wiki/Q189"
+   },
+   {
+    "name": "Serbia",
+    "value": 88499,
+    "source": "https://www.wikidata.org/wiki/Q403"
+   },
+   {
+    "name": "Egypt",
+    "value": 1010407.9,
+    "source": "https://www.wikidata.org/wiki/Q79"
+   }
+  ]
+ },
+ {
+  "id": "r146",
+  "prompt": "Sort these cities by population (within city limits), biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Tokyo",
+    "value": 14264798,
+    "source": "https://www.wikidata.org/wiki/Q1490"
+   },
+   {
+    "name": "Lahore",
+    "value": 11126285,
+    "source": "https://www.wikidata.org/wiki/Q11739"
+   },
+   {
+    "name": "Montevideo",
+    "value": 1302954,
+    "source": "https://www.wikidata.org/wiki/Q1335"
+   },
+   {
+    "name": "New York City",
+    "value": 8804190,
+    "source": "https://www.wikidata.org/wiki/Q60"
+   },
+   {
+    "name": "Dhaka",
+    "value": 16800000,
+    "source": "https://www.wikidata.org/wiki/Q1354"
+   }
+  ]
+ },
+ {
+  "id": "r147",
+  "prompt": "Sort these mountains by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Parícutin",
+    "value": 2800,
+    "source": "https://www.wikidata.org/wiki/Q231620"
+   },
+   {
+    "name": "Eiger",
+    "value": 3967,
+    "source": "https://www.wikidata.org/wiki/Q4425"
+   },
+   {
+    "name": "Mount Kenya",
+    "value": 5199,
+    "source": "https://www.wikidata.org/wiki/Q172070"
+   },
+   {
+    "name": "Mount Nemrut",
+    "value": 2150,
+    "source": "https://www.wikidata.org/wiki/Q207917"
+   },
+   {
+    "name": "Nanda Devi",
+    "value": 7816,
+    "source": "https://www.wikidata.org/wiki/Q213262"
+   }
+  ]
+ },
+ {
+  "id": "r148",
+  "prompt": "Sort these buildings by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Trump World Tower",
+    "value": 262,
+    "source": "https://www.wikidata.org/wiki/Q844324"
+   },
+   {
+    "name": "Edifício Altino Arantes",
+    "value": 161.2,
+    "source": "https://www.wikidata.org/wiki/Q169420"
+   },
+   {
+    "name": "Metropolitan Life Insurance Company Tower",
+    "value": 213,
+    "source": "https://www.wikidata.org/wiki/Q652452"
+   },
+   {
+    "name": "Ryugyong Hotel",
+    "value": 335,
+    "source": "https://www.wikidata.org/wiki/Q29272"
+   },
+   {
+    "name": "23 Marina",
+    "value": 392.4,
+    "source": "https://www.wikidata.org/wiki/Q216264"
+   }
+  ]
+ },
+ {
+  "id": "r149",
+  "prompt": "Sort these rivers by length, longest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Dnieper",
+    "value": 2285,
+    "source": "https://www.wikidata.org/wiki/Q40855"
+   },
+   {
+    "name": "St. Lawrence River",
+    "value": 3058,
+    "source": "https://www.wikidata.org/wiki/Q134750"
+   },
+   {
+    "name": "Paraguay River",
+    "value": 2621,
+    "source": "https://www.wikidata.org/wiki/Q179396"
+   },
+   {
+    "name": "Niger River",
+    "value": 4180,
+    "source": "https://www.wikidata.org/wiki/Q3542"
+   },
+   {
+    "name": "Blue Nile",
+    "value": 1783,
+    "source": "https://www.wikidata.org/wiki/Q882739"
+   }
+  ]
+ },
+ {
+  "id": "r150",
+  "prompt": "Sort these famous people by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Valery Leontiev",
+    "value": 1949,
+    "source": "https://www.wikidata.org/wiki/Q32927"
+   },
+   {
+    "name": "Britney Spears",
+    "value": 1981,
+    "source": "https://www.wikidata.org/wiki/Q11975"
+   },
+   {
+    "name": "Will Smith",
+    "value": 1968,
+    "source": "https://www.wikidata.org/wiki/Q40096"
+   },
+   {
+    "name": "Madonna",
+    "value": 1958,
+    "source": "https://www.wikidata.org/wiki/Q1744"
+   },
+   {
+    "name": "Gwyneth Paltrow",
+    "value": 1972,
+    "source": "https://www.wikidata.org/wiki/Q34460"
+   }
+  ]
+ },
+ {
+  "id": "r151",
+  "prompt": "Sort these musicians by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Céline Dion",
+    "value": 1968,
+    "source": "https://www.wikidata.org/wiki/Q5105"
+   },
+   {
+    "name": "Demi Lovato",
+    "value": 1992,
+    "source": "https://www.wikidata.org/wiki/Q41173"
+   },
+   {
+    "name": "Johnny Cash",
+    "value": 1932,
+    "source": "https://www.wikidata.org/wiki/Q42775"
+   },
+   {
+    "name": "Gwyneth Paltrow",
+    "value": 1972,
+    "source": "https://www.wikidata.org/wiki/Q34460"
+   },
+   {
+    "name": "Amy Winehouse",
+    "value": 1983,
+    "source": "https://www.wikidata.org/wiki/Q15897"
+   }
+  ]
+ },
+ {
+  "id": "r152",
+  "prompt": "Sort these islands by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Ibiza",
+    "value": 577,
+    "source": "https://www.wikidata.org/wiki/Q52631"
+   },
+   {
+    "name": "Trinidad",
+    "value": 4768,
+    "source": "https://www.wikidata.org/wiki/Q128323"
+   },
+   {
+    "name": "Zealand",
+    "value": 7031.3,
+    "source": "https://www.wikidata.org/wiki/Q25535"
+   },
+   {
+    "name": "Rügen",
+    "value": 926,
+    "source": "https://www.wikidata.org/wiki/Q3237"
+   },
+   {
+    "name": "Gran Canaria",
+    "value": 1560,
+    "source": "https://www.wikidata.org/wiki/Q178925"
+   }
+  ]
+ },
+ {
+  "id": "r153",
+  "prompt": "Sort these US states by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Arizona",
+    "value": 7151502,
+    "source": "https://www.wikidata.org/wiki/Q816"
+   },
+   {
+    "name": "Arkansas",
+    "value": 3011524,
+    "source": "https://www.wikidata.org/wiki/Q1612"
+   },
+   {
+    "name": "Michigan",
+    "value": 10077331,
+    "source": "https://www.wikidata.org/wiki/Q1166"
+   },
+   {
+    "name": "New York",
+    "value": 20201249,
+    "source": "https://www.wikidata.org/wiki/Q1384"
+   },
+   {
+    "name": "West Virginia",
+    "value": 1793716,
+    "source": "https://www.wikidata.org/wiki/Q1371"
+   }
+  ]
+ },
+ {
+  "id": "r154",
+  "prompt": "Sort these countries by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Egypt",
+    "value": 114535772,
+    "source": "https://www.wikidata.org/wiki/Q79"
+   },
+   {
+    "name": "Slovakia",
+    "value": 5409407,
+    "source": "https://www.wikidata.org/wiki/Q214"
+   },
+   {
+    "name": "Spain",
+    "value": 48592909,
+    "source": "https://www.wikidata.org/wiki/Q29"
+   },
+   {
+    "name": "Serbia",
+    "value": 6605168,
+    "source": "https://www.wikidata.org/wiki/Q403"
+   },
+   {
+    "name": "Vietnam",
+    "value": 96208984,
+    "source": "https://www.wikidata.org/wiki/Q881"
+   }
+  ]
+ },
+ {
+  "id": "r155",
+  "prompt": "Sort these cities by population (within city limits), biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Dhaka",
+    "value": 16800000,
+    "source": "https://www.wikidata.org/wiki/Q1354"
+   },
+   {
+    "name": "Kolkata",
+    "value": 4496694,
+    "source": "https://www.wikidata.org/wiki/Q1348"
+   },
+   {
+    "name": "Paris",
+    "value": 2103778,
+    "source": "https://www.wikidata.org/wiki/Q90"
+   },
+   {
+    "name": "New York City",
+    "value": 8804190,
+    "source": "https://www.wikidata.org/wiki/Q60"
+   },
+   {
+    "name": "Montevideo",
+    "value": 1302954,
+    "source": "https://www.wikidata.org/wiki/Q1335"
+   }
+  ]
+ },
+ {
+  "id": "r156",
+  "prompt": "Sort these mountains by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Mount Tabor",
+    "value": 530,
+    "source": "https://www.wikidata.org/wiki/Q193785"
+   },
+   {
+    "name": "Damavand",
+    "value": 5628,
+    "source": "https://www.wikidata.org/wiki/Q40758"
+   },
+   {
+    "name": "Baekdu Mountain",
+    "value": 2744,
+    "source": "https://www.wikidata.org/wiki/Q107635"
+   },
+   {
+    "name": "Sněžka",
+    "value": 1603.3,
+    "source": "https://www.wikidata.org/wiki/Q617511"
+   },
+   {
+    "name": "Mount Fuji",
+    "value": 3777.2,
+    "source": "https://www.wikidata.org/wiki/Q39231"
+   }
+  ]
+ },
+ {
+  "id": "r157",
+  "prompt": "Sort these buildings by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Seagram Building",
+    "value": 157,
+    "source": "https://www.wikidata.org/wiki/Q737484"
+   },
+   {
+    "name": "New York Times Building",
+    "value": 318.8,
+    "source": "https://www.wikidata.org/wiki/Q192680"
+   },
+   {
+    "name": "Empire State Building",
+    "value": 457.2,
+    "source": "https://www.wikidata.org/wiki/Q9188"
+   },
+   {
+    "name": "Trump World Tower",
+    "value": 262,
+    "source": "https://www.wikidata.org/wiki/Q844324"
+   },
+   {
+    "name": "Singer Building",
+    "value": 187,
+    "source": "https://www.wikidata.org/wiki/Q651362"
+   }
+  ]
+ },
+ {
+  "id": "r158",
+  "prompt": "Sort these rivers by length, longest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Garonne",
+    "value": 647,
+    "source": "https://www.wikidata.org/wiki/Q5077"
+   },
+   {
+    "name": "Rio Negro",
+    "value": 2250,
+    "source": "https://www.wikidata.org/wiki/Q118771"
+   },
+   {
+    "name": "Ob",
+    "value": 3650,
+    "source": "https://www.wikidata.org/wiki/Q973"
+   },
+   {
+    "name": "Amu Darya",
+    "value": 2620,
+    "source": "https://www.wikidata.org/wiki/Q8493"
+   },
+   {
+    "name": "Uruguay River",
+    "value": 1790,
+    "source": "https://www.wikidata.org/wiki/Q18278"
+   }
+  ]
+ },
+ {
+  "id": "r159",
+  "prompt": "Sort these lakes by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Saimaa",
+    "value": 4400,
+    "source": "https://www.wikidata.org/wiki/Q192770"
+   },
+   {
+    "name": "Titicaca",
+    "value": 8562,
+    "source": "https://www.wikidata.org/wiki/Q35342"
+   },
+   {
+    "name": "Lake Chad",
+    "value": 1540,
+    "source": "https://www.wikidata.org/wiki/Q125309"
+   },
+   {
+    "name": "Lake Ohrid",
+    "value": 349,
+    "source": "https://www.wikidata.org/wiki/Q156258"
+   },
+   {
+    "name": "Lake Kivu",
+    "value": 2700,
+    "source": "https://www.wikidata.org/wiki/Q125912"
+   }
+  ]
+ },
+ {
+  "id": "r160",
+  "prompt": "Sort these famous people by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Lana Del Rey",
+    "value": 1986,
+    "source": "https://www.wikidata.org/wiki/Q37150"
+   },
+   {
+    "name": "Jack Nicholson",
+    "value": 1937,
+    "source": "https://www.wikidata.org/wiki/Q39792"
+   },
+   {
+    "name": "Anna Netrebko",
+    "value": 1971,
+    "source": "https://www.wikidata.org/wiki/Q78516"
+   },
+   {
+    "name": "Stephen King",
+    "value": 1947,
+    "source": "https://www.wikidata.org/wiki/Q39829"
+   },
+   {
+    "name": "Tom Hanks",
+    "value": 1956,
+    "source": "https://www.wikidata.org/wiki/Q2263"
+   }
+  ]
+ },
+ {
+  "id": "r161",
+  "prompt": "Sort these musicians by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Audrey Hepburn",
+    "value": 1929,
+    "source": "https://www.wikidata.org/wiki/Q42786"
+   },
+   {
+    "name": "Demi Lovato",
+    "value": 1992,
+    "source": "https://www.wikidata.org/wiki/Q41173"
+   },
+   {
+    "name": "Robert Downey Jr.",
+    "value": 1965,
+    "source": "https://www.wikidata.org/wiki/Q165219"
+   },
+   {
+    "name": "Steven Seagal",
+    "value": 1952,
+    "source": "https://www.wikidata.org/wiki/Q82110"
+   },
+   {
+    "name": "Freddie Mercury",
+    "value": 1946,
+    "source": "https://www.wikidata.org/wiki/Q15869"
+   }
+  ]
+ },
+ {
+  "id": "r162",
+  "prompt": "Sort these islands by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Tahiti",
+    "value": 1042,
+    "source": "https://www.wikidata.org/wiki/Q42000"
+   },
+   {
+    "name": "Funen",
+    "value": 2984.6,
+    "source": "https://www.wikidata.org/wiki/Q26503"
+   },
+   {
+    "name": "Anglesey",
+    "value": 749,
+    "source": "https://www.wikidata.org/wiki/Q168159"
+   },
+   {
+    "name": "Isle of Wight",
+    "value": 380.2,
+    "source": "https://www.wikidata.org/wiki/Q9679"
+   },
+   {
+    "name": "Elba",
+    "value": 223,
+    "source": "https://www.wikidata.org/wiki/Q45328"
+   }
+  ]
+ },
+ {
+  "id": "r163",
+  "prompt": "Sort these US states by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Rhode Island",
+    "value": 1097379,
+    "source": "https://www.wikidata.org/wiki/Q1387"
+   },
+   {
+    "name": "Arkansas",
+    "value": 3011524,
+    "source": "https://www.wikidata.org/wiki/Q1612"
+   },
+   {
+    "name": "Wisconsin",
+    "value": 5893718,
+    "source": "https://www.wikidata.org/wiki/Q1537"
+   },
+   {
+    "name": "Oregon",
+    "value": 4237256,
+    "source": "https://www.wikidata.org/wiki/Q824"
+   },
+   {
+    "name": "Alaska",
+    "value": 733391,
+    "source": "https://www.wikidata.org/wiki/Q797"
+   }
+  ]
+ },
+ {
+  "id": "r164",
+  "prompt": "Sort these countries by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Pakistan",
+    "value": 223773700,
+    "source": "https://www.wikidata.org/wiki/Q843"
+   },
+   {
+    "name": "Spain",
+    "value": 48592909,
+    "source": "https://www.wikidata.org/wiki/Q29"
+   },
+   {
+    "name": "Kazakhstan",
+    "value": 20139914,
+    "source": "https://www.wikidata.org/wiki/Q232"
+   },
+   {
+    "name": "Indonesia",
+    "value": 275439000,
+    "source": "https://www.wikidata.org/wiki/Q252"
+   },
+   {
+    "name": "Iraq",
+    "value": 38274618,
+    "source": "https://www.wikidata.org/wiki/Q796"
+   }
+  ]
+ },
+ {
+  "id": "r165",
+  "prompt": "Sort these countries by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Lithuania",
+    "value": 65300,
+    "source": "https://www.wikidata.org/wiki/Q37"
+   },
+   {
+    "name": "Afghanistan",
+    "value": 652230,
+    "source": "https://www.wikidata.org/wiki/Q889"
+   },
+   {
+    "name": "Japan",
+    "value": 377973.7,
+    "source": "https://www.wikidata.org/wiki/Q17"
+   },
+   {
+    "name": "Netherlands",
+    "value": 41543,
+    "source": "https://www.wikidata.org/wiki/Q55"
+   },
+   {
+    "name": "Spain",
+    "value": 505990,
+    "source": "https://www.wikidata.org/wiki/Q29"
+   }
+  ]
+ },
+ {
+  "id": "r166",
+  "prompt": "Sort these cities by population (within city limits), biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Manila",
+    "value": 1902590,
+    "source": "https://www.wikidata.org/wiki/Q1461"
+   },
+   {
+    "name": "Karachi",
+    "value": 14910352,
+    "source": "https://www.wikidata.org/wiki/Q8660"
+   },
+   {
+    "name": "Xi'an",
+    "value": 12952907,
+    "source": "https://www.wikidata.org/wiki/Q5826"
+   },
+   {
+    "name": "Shanghai",
+    "value": 24870895,
+    "source": "https://www.wikidata.org/wiki/Q8686"
+   },
+   {
+    "name": "Montevideo",
+    "value": 1302954,
+    "source": "https://www.wikidata.org/wiki/Q1335"
+   }
+  ]
+ },
+ {
+  "id": "r167",
+  "prompt": "Sort these mountains by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Aoraki / Mount Cook",
+    "value": 3724,
+    "source": "https://www.wikidata.org/wiki/Q5059"
+   },
+   {
+    "name": "Mount Athos",
+    "value": 2033,
+    "source": "https://www.wikidata.org/wiki/Q130321"
+   },
+   {
+    "name": "Mount Olympus",
+    "value": 2917.7,
+    "source": "https://www.wikidata.org/wiki/Q80344"
+   },
+   {
+    "name": "Mount St. Helens",
+    "value": 2549,
+    "source": "https://www.wikidata.org/wiki/Q4675"
+   },
+   {
+    "name": "Mount Rainier",
+    "value": 4389,
+    "source": "https://www.wikidata.org/wiki/Q194057"
+   }
+  ]
+ },
+ {
+  "id": "r168",
+  "prompt": "Sort these buildings by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Torre Glòries",
+    "value": 144,
+    "source": "https://www.wikidata.org/wiki/Q336246"
+   },
+   {
+    "name": "30 St Mary Axe",
+    "value": 180,
+    "source": "https://www.wikidata.org/wiki/Q191161"
+   },
+   {
+    "name": "Bank of China Tower",
+    "value": 367.4,
+    "source": "https://www.wikidata.org/wiki/Q214855"
+   },
+   {
+    "name": "Merdeka 118",
+    "value": 678.9,
+    "source": "https://www.wikidata.org/wiki/Q7969454"
+   },
+   {
+    "name": "40 Wall Street",
+    "value": 284,
+    "source": "https://www.wikidata.org/wiki/Q218305"
+   }
+  ]
+ },
+ {
+  "id": "r169",
+  "prompt": "Sort these rivers by length, longest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Volga",
+    "value": 3530,
+    "source": "https://www.wikidata.org/wiki/Q626"
+   },
+   {
+    "name": "Jordan River",
+    "value": 252,
+    "source": "https://www.wikidata.org/wiki/Q40059"
+   },
+   {
+    "name": "Vistula",
+    "value": 1047,
+    "source": "https://www.wikidata.org/wiki/Q548"
+   },
+   {
+    "name": "Seine",
+    "value": 776.7,
+    "source": "https://www.wikidata.org/wiki/Q1471"
+   },
+   {
+    "name": "Tigris",
+    "value": 1850,
+    "source": "https://www.wikidata.org/wiki/Q35591"
+   }
+  ]
+ },
+ {
+  "id": "r170",
+  "prompt": "Sort these lakes by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Crater Lake",
+    "value": 53.2,
+    "source": "https://www.wikidata.org/wiki/Q329266"
+   },
+   {
+    "name": "Lake Balaton",
+    "value": 592,
+    "source": "https://www.wikidata.org/wiki/Q6383"
+   },
+   {
+    "name": "Lake Lucerne",
+    "value": 113.6,
+    "source": "https://www.wikidata.org/wiki/Q14381"
+   },
+   {
+    "name": "Lake Iseo",
+    "value": 65.3,
+    "source": "https://www.wikidata.org/wiki/Q15648"
+   },
+   {
+    "name": "Lake Manasarovar",
+    "value": 395,
+    "source": "https://www.wikidata.org/wiki/Q233627"
+   }
+  ]
+ },
+ {
+  "id": "r171",
+  "prompt": "Sort these famous people by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Avril Lavigne",
+    "value": 1984,
+    "source": "https://www.wikidata.org/wiki/Q30449"
+   },
+   {
+    "name": "Anna Netrebko",
+    "value": 1971,
+    "source": "https://www.wikidata.org/wiki/Q78516"
+   },
+   {
+    "name": "Selena Gomez",
+    "value": 1992,
+    "source": "https://www.wikidata.org/wiki/Q83287"
+   },
+   {
+    "name": "George Lucas",
+    "value": 1944,
+    "source": "https://www.wikidata.org/wiki/Q38222"
+   },
+   {
+    "name": "Britney Spears",
+    "value": 1981,
+    "source": "https://www.wikidata.org/wiki/Q11975"
+   }
+  ]
+ },
+ {
+  "id": "r172",
+  "prompt": "Sort these musicians by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Anna Netrebko",
+    "value": 1971,
+    "source": "https://www.wikidata.org/wiki/Q78516"
+   },
+   {
+    "name": "Kate Winslet",
+    "value": 1975,
+    "source": "https://www.wikidata.org/wiki/Q202765"
+   },
+   {
+    "name": "Valery Leontiev",
+    "value": 1949,
+    "source": "https://www.wikidata.org/wiki/Q32927"
+   },
+   {
+    "name": "Robert Downey Jr.",
+    "value": 1965,
+    "source": "https://www.wikidata.org/wiki/Q165219"
+   },
+   {
+    "name": "Madonna",
+    "value": 1958,
+    "source": "https://www.wikidata.org/wiki/Q1744"
+   }
+  ]
+ },
+ {
+  "id": "r173",
+  "prompt": "Sort these islands by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Easter Island",
+    "value": 164,
+    "source": "https://www.wikidata.org/wiki/Q14452"
+   },
+   {
+    "name": "Ascension Island",
+    "value": 88,
+    "source": "https://www.wikidata.org/wiki/Q46197"
+   },
+   {
+    "name": "Bouvet Island",
+    "value": 49,
+    "source": "https://www.wikidata.org/wiki/Q23408"
+   },
+   {
+    "name": "Menorca",
+    "value": 692,
+    "source": "https://www.wikidata.org/wiki/Q52636"
+   },
+   {
+    "name": "Isle of Wight",
+    "value": 380.2,
+    "source": "https://www.wikidata.org/wiki/Q9679"
+   }
+  ]
+ },
+ {
+  "id": "r174",
+  "prompt": "Sort these US states by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Kentucky",
+    "value": 4505836,
+    "source": "https://www.wikidata.org/wiki/Q1603"
+   },
+   {
+    "name": "Minnesota",
+    "value": 5706494,
+    "source": "https://www.wikidata.org/wiki/Q1527"
+   },
+   {
+    "name": "New York",
+    "value": 20201249,
+    "source": "https://www.wikidata.org/wiki/Q1384"
+   },
+   {
+    "name": "Connecticut",
+    "value": 3605944,
+    "source": "https://www.wikidata.org/wiki/Q779"
+   },
+   {
+    "name": "New Jersey",
+    "value": 9288994,
+    "source": "https://www.wikidata.org/wiki/Q1408"
+   }
+  ]
+ },
+ {
+  "id": "r175",
+  "prompt": "Sort these countries by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "South Africa",
+    "value": 62027503,
+    "source": "https://www.wikidata.org/wiki/Q258"
+   },
+   {
+    "name": "Bangladesh",
+    "value": 171466990,
+    "source": "https://www.wikidata.org/wiki/Q902"
+   },
+   {
+    "name": "Belarus",
+    "value": 9056080,
+    "source": "https://www.wikidata.org/wiki/Q184"
+   },
+   {
+    "name": "Egypt",
+    "value": 114535772,
+    "source": "https://www.wikidata.org/wiki/Q79"
+   },
+   {
+    "name": "Sudan",
+    "value": 40533330,
+    "source": "https://www.wikidata.org/wiki/Q1049"
+   }
+  ]
+ },
+ {
+  "id": "r176",
+  "prompt": "Sort these countries by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Turkey",
+    "value": 783562.1,
+    "source": "https://www.wikidata.org/wiki/Q43"
+   },
+   {
+    "name": "Croatia",
+    "value": 56594,
+    "source": "https://www.wikidata.org/wiki/Q224"
+   },
+   {
+    "name": "Denmark",
+    "value": 42925.5,
+    "source": "https://www.wikidata.org/wiki/Q35"
+   },
+   {
+    "name": "Kenya",
+    "value": 581309,
+    "source": "https://www.wikidata.org/wiki/Q114"
+   },
+   {
+    "name": "Serbia",
+    "value": 88499,
+    "source": "https://www.wikidata.org/wiki/Q403"
+   }
+  ]
+ },
+ {
+  "id": "r177",
+  "prompt": "Sort these cities by population (within city limits), biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Istanbul",
+    "value": 15655924,
+    "source": "https://www.wikidata.org/wiki/Q406"
+   },
+   {
+    "name": "Montevideo",
+    "value": 1302954,
+    "source": "https://www.wikidata.org/wiki/Q1335"
+   },
+   {
+    "name": "Lahore",
+    "value": 11126285,
+    "source": "https://www.wikidata.org/wiki/Q11739"
+   },
+   {
+    "name": "Shanghai",
+    "value": 24870895,
+    "source": "https://www.wikidata.org/wiki/Q8686"
+   },
+   {
+    "name": "Moscow",
+    "value": 13274285,
+    "source": "https://www.wikidata.org/wiki/Q649"
+   }
+  ]
+ },
+ {
+  "id": "r178",
+  "prompt": "Sort these mountains by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Rysy",
+    "value": 2501,
+    "source": "https://www.wikidata.org/wiki/Q672936"
+   },
+   {
+    "name": "Sugarloaf Mountain",
+    "value": 395,
+    "source": "https://www.wikidata.org/wiki/Q210722"
+   },
+   {
+    "name": "Sněžka",
+    "value": 1603.3,
+    "source": "https://www.wikidata.org/wiki/Q617511"
+   },
+   {
+    "name": "Klyuchevskaya Sopka",
+    "value": 4800,
+    "source": "https://www.wikidata.org/wiki/Q210252"
+   },
+   {
+    "name": "K2",
+    "value": 8611,
+    "source": "https://www.wikidata.org/wiki/Q43512"
+   }
+  ]
+ },
+ {
+  "id": "r179",
+  "prompt": "Sort these buildings by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Seven Sisters",
+    "value": 240,
+    "source": "https://www.wikidata.org/wiki/Q521935"
+   },
+   {
+    "name": "Marina 101",
+    "value": 425,
+    "source": "https://www.wikidata.org/wiki/Q1165269"
+   },
+   {
+    "name": "Grande Arche",
+    "value": 110.9,
+    "source": "https://www.wikidata.org/wiki/Q216357"
+   },
+   {
+    "name": "Telekom Tower",
+    "value": 310,
+    "source": "https://www.wikidata.org/wiki/Q118214"
+   },
+   {
+    "name": "One World Trade Center",
+    "value": 546.2,
+    "source": "https://www.wikidata.org/wiki/Q11245"
+   }
+  ]
+ },
+ {
+  "id": "r180",
+  "prompt": "Sort these rivers by length, longest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Orinoco River",
+    "value": 2140,
+    "source": "https://www.wikidata.org/wiki/Q131792"
+   },
+   {
+    "name": "Blue Nile",
+    "value": 1783,
+    "source": "https://www.wikidata.org/wiki/Q882739"
+   },
+   {
+    "name": "Indus River",
+    "value": 3180,
+    "source": "https://www.wikidata.org/wiki/Q7348"
+   },
+   {
+    "name": "Congo River",
+    "value": 4700,
+    "source": "https://www.wikidata.org/wiki/Q3503"
+   },
+   {
+    "name": "Amazon River",
+    "value": 6992.2,
+    "source": "https://www.wikidata.org/wiki/Q3783"
+   }
+  ]
+ },
+ {
+  "id": "r181",
+  "prompt": "Sort these lakes by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Lake Ohrid",
+    "value": 349,
+    "source": "https://www.wikidata.org/wiki/Q156258"
+   },
+   {
+    "name": "Lake Trasimeno",
+    "value": 128,
+    "source": "https://www.wikidata.org/wiki/Q188487"
+   },
+   {
+    "name": "Lake Skadar",
+    "value": 530,
+    "source": "https://www.wikidata.org/wiki/Q203811"
+   },
+   {
+    "name": "Poopó Lake",
+    "value": 1340,
+    "source": "https://www.wikidata.org/wiki/Q464945"
+   },
+   {
+    "name": "Lake Edward",
+    "value": 2150,
+    "source": "https://www.wikidata.org/wiki/Q125211"
+   }
+  ]
+ },
+ {
+  "id": "r182",
+  "prompt": "Sort these famous people by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Emma Watson",
+    "value": 1990,
+    "source": "https://www.wikidata.org/wiki/Q39476"
+   },
+   {
+    "name": "Cate Blanchett",
+    "value": 1969,
+    "source": "https://www.wikidata.org/wiki/Q80966"
+   },
+   {
+    "name": "Jackie Chan",
+    "value": 1954,
+    "source": "https://www.wikidata.org/wiki/Q36970"
+   },
+   {
+    "name": "Alain Delon",
+    "value": 1935,
+    "source": "https://www.wikidata.org/wiki/Q106529"
+   },
+   {
+    "name": "Lana Del Rey",
+    "value": 1986,
+    "source": "https://www.wikidata.org/wiki/Q37150"
+   }
+  ]
+ },
+ {
+  "id": "r183",
+  "prompt": "Sort these musicians by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Daniel Radcliffe",
+    "value": 1989,
+    "source": "https://www.wikidata.org/wiki/Q38119"
+   },
+   {
+    "name": "Keanu Reeves",
+    "value": 1964,
+    "source": "https://www.wikidata.org/wiki/Q43416"
+   },
+   {
+    "name": "Alain Delon",
+    "value": 1935,
+    "source": "https://www.wikidata.org/wiki/Q106529"
+   },
+   {
+    "name": "Cher",
+    "value": 1946,
+    "source": "https://www.wikidata.org/wiki/Q12003"
+   },
+   {
+    "name": "Scarlett Johansson",
+    "value": 1984,
+    "source": "https://www.wikidata.org/wiki/Q34436"
+   }
+  ]
+ },
+ {
+  "id": "r184",
+  "prompt": "Sort these islands by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Saipan",
+    "value": 115.4,
+    "source": "https://www.wikidata.org/wiki/Q51679"
+   },
+   {
+    "name": "Réunion",
+    "value": 2512,
+    "source": "https://www.wikidata.org/wiki/Q17070"
+   },
+   {
+    "name": "Bornholm",
+    "value": 588.4,
+    "source": "https://www.wikidata.org/wiki/Q769680"
+   },
+   {
+    "name": "Rhodes",
+    "value": 1400.5,
+    "source": "https://www.wikidata.org/wiki/Q43048"
+   },
+   {
+    "name": "Chios",
+    "value": 842.5,
+    "source": "https://www.wikidata.org/wiki/Q160483"
+   }
+  ]
+ },
+ {
+  "id": "r185",
+  "prompt": "Sort these US states by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Colorado",
+    "value": 5773714,
+    "source": "https://www.wikidata.org/wiki/Q1261"
+   },
+   {
+    "name": "Rhode Island",
+    "value": 1097379,
+    "source": "https://www.wikidata.org/wiki/Q1387"
+   },
+   {
+    "name": "Arizona",
+    "value": 7151502,
+    "source": "https://www.wikidata.org/wiki/Q816"
+   },
+   {
+    "name": "New Mexico",
+    "value": 2117522,
+    "source": "https://www.wikidata.org/wiki/Q1522"
+   },
+   {
+    "name": "Kansas",
+    "value": 2937880,
+    "source": "https://www.wikidata.org/wiki/Q1558"
+   }
+  ]
+ },
+ {
+  "id": "r186",
+  "prompt": "Sort these countries by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Nigeria",
+    "value": 211400708,
+    "source": "https://www.wikidata.org/wiki/Q1033"
+   },
+   {
+    "name": "Iraq",
+    "value": 38274618,
+    "source": "https://www.wikidata.org/wiki/Q796"
+   },
+   {
+    "name": "Greece",
+    "value": 10482487,
+    "source": "https://www.wikidata.org/wiki/Q41"
+   },
+   {
+    "name": "Kenya",
+    "value": 48468138,
+    "source": "https://www.wikidata.org/wiki/Q114"
+   },
+   {
+    "name": "Venezuela",
+    "value": 31250306,
+    "source": "https://www.wikidata.org/wiki/Q717"
+   }
+  ]
+ },
+ {
+  "id": "r187",
+  "prompt": "Sort these countries by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Venezuela",
+    "value": 912050,
+    "source": "https://www.wikidata.org/wiki/Q717"
+   },
+   {
+    "name": "Ireland",
+    "value": 69797,
+    "source": "https://www.wikidata.org/wiki/Q27"
+   },
+   {
+    "name": "Austria",
+    "value": 83879,
+    "source": "https://www.wikidata.org/wiki/Q40"
+   },
+   {
+    "name": "Norway",
+    "value": 385207,
+    "source": "https://www.wikidata.org/wiki/Q20"
+   },
+   {
+    "name": "Ethiopia",
+    "value": 1129819,
+    "source": "https://www.wikidata.org/wiki/Q115"
+   }
+  ]
+ },
+ {
+  "id": "r188",
+  "prompt": "Sort these cities by population (within city limits), biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "London",
+    "value": 8799728,
+    "source": "https://www.wikidata.org/wiki/Q84"
+   },
+   {
+    "name": "Osaka",
+    "value": 2751862,
+    "source": "https://www.wikidata.org/wiki/Q35765"
+   },
+   {
+    "name": "Dhaka",
+    "value": 16800000,
+    "source": "https://www.wikidata.org/wiki/Q1354"
+   },
+   {
+    "name": "Rostov-on-Don",
+    "value": 1143123,
+    "source": "https://www.wikidata.org/wiki/Q908"
+   },
+   {
+    "name": "Delhi",
+    "value": 26495000,
+    "source": "https://www.wikidata.org/wiki/Q1353"
+   }
+  ]
+ },
+ {
+  "id": "r189",
+  "prompt": "Sort these mountains by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Sugarloaf Mountain",
+    "value": 395,
+    "source": "https://www.wikidata.org/wiki/Q210722"
+   },
+   {
+    "name": "Mount Hermon",
+    "value": 2814,
+    "source": "https://www.wikidata.org/wiki/Q215471"
+   },
+   {
+    "name": "Mount Kinabalu",
+    "value": 4095,
+    "source": "https://www.wikidata.org/wiki/Q60967"
+   },
+   {
+    "name": "Mount Everest",
+    "value": 8850,
+    "source": "https://www.wikidata.org/wiki/Q513"
+   },
+   {
+    "name": "Mount Nemrut",
+    "value": 2150,
+    "source": "https://www.wikidata.org/wiki/Q207917"
+   }
+  ]
+ },
+ {
+  "id": "r190",
+  "prompt": "Sort these buildings by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Marina 101",
+    "value": 425,
+    "source": "https://www.wikidata.org/wiki/Q1165269"
+   },
+   {
+    "name": "40 Wall Street",
+    "value": 284,
+    "source": "https://www.wikidata.org/wiki/Q218305"
+   },
+   {
+    "name": "Almas Tower",
+    "value": 363,
+    "source": "https://www.wikidata.org/wiki/Q838780"
+   },
+   {
+    "name": "Burj Khalifa",
+    "value": 829.8,
+    "source": "https://www.wikidata.org/wiki/Q12495"
+   },
+   {
+    "name": "Torre Glòries",
+    "value": 144,
+    "source": "https://www.wikidata.org/wiki/Q336246"
+   }
+  ]
+ },
+ {
+  "id": "r191",
+  "prompt": "Sort these rivers by length, longest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Ganges",
+    "value": 2525,
+    "source": "https://www.wikidata.org/wiki/Q5089"
+   },
+   {
+    "name": "Orange River",
+    "value": 2200,
+    "source": "https://www.wikidata.org/wiki/Q181475"
+   },
+   {
+    "name": "Tigris",
+    "value": 1850,
+    "source": "https://www.wikidata.org/wiki/Q35591"
+   },
+   {
+    "name": "Po",
+    "value": 652,
+    "source": "https://www.wikidata.org/wiki/Q643"
+   },
+   {
+    "name": "Yamuna",
+    "value": 1376,
+    "source": "https://www.wikidata.org/wiki/Q132726"
+   }
+  ]
+ },
+ {
+  "id": "r192",
+  "prompt": "Sort these lakes by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Lake Nicaragua",
+    "value": 8264,
+    "source": "https://www.wikidata.org/wiki/Q173862"
+   },
+   {
+    "name": "Lake Tanganyika",
+    "value": 32900,
+    "source": "https://www.wikidata.org/wiki/Q5511"
+   },
+   {
+    "name": "Lake Maracaibo",
+    "value": 13210,
+    "source": "https://www.wikidata.org/wiki/Q182137"
+   },
+   {
+    "name": "Vättern",
+    "value": 1893,
+    "source": "https://www.wikidata.org/wiki/Q188195"
+   },
+   {
+    "name": "Lake Tana",
+    "value": 3600,
+    "source": "https://www.wikidata.org/wiki/Q116685"
+   }
+  ]
+ },
+ {
+  "id": "r193",
+  "prompt": "Sort these famous people by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Bradley Cooper",
+    "value": 1975,
+    "source": "https://www.wikidata.org/wiki/Q205707"
+   },
+   {
+    "name": "Richard Dawkins",
+    "value": 1941,
+    "source": "https://www.wikidata.org/wiki/Q44461"
+   },
+   {
+    "name": "Steven Seagal",
+    "value": 1952,
+    "source": "https://www.wikidata.org/wiki/Q82110"
+   },
+   {
+    "name": "Katy Perry",
+    "value": 1984,
+    "source": "https://www.wikidata.org/wiki/Q42493"
+   },
+   {
+    "name": "Sandra Bullock",
+    "value": 1964,
+    "source": "https://www.wikidata.org/wiki/Q40791"
+   }
+  ]
+ },
+ {
+  "id": "r194",
+  "prompt": "Sort these musicians by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Amy Winehouse",
+    "value": 1983,
+    "source": "https://www.wikidata.org/wiki/Q15897"
+   },
+   {
+    "name": "Paul McCartney",
+    "value": 1942,
+    "source": "https://www.wikidata.org/wiki/Q2599"
+   },
+   {
+    "name": "Daniel Radcliffe",
+    "value": 1989,
+    "source": "https://www.wikidata.org/wiki/Q38119"
+   },
+   {
+    "name": "Maya Angelou",
+    "value": 1928,
+    "source": "https://www.wikidata.org/wiki/Q19526"
+   },
+   {
+    "name": "Madonna",
+    "value": 1958,
+    "source": "https://www.wikidata.org/wiki/Q1744"
+   }
+  ]
+ },
+ {
+  "id": "r195",
+  "prompt": "Sort these islands by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Funen",
+    "value": 2984.6,
+    "source": "https://www.wikidata.org/wiki/Q26503"
+   },
+   {
+    "name": "Fuerteventura",
+    "value": 1633,
+    "source": "https://www.wikidata.org/wiki/Q192534"
+   },
+   {
+    "name": "Samos",
+    "value": 476,
+    "source": "https://www.wikidata.org/wiki/Q156882"
+   },
+   {
+    "name": "Zealand",
+    "value": 7031.3,
+    "source": "https://www.wikidata.org/wiki/Q25535"
+   },
+   {
+    "name": "Trinidad",
+    "value": 4768,
+    "source": "https://www.wikidata.org/wiki/Q128323"
+   }
+  ]
+ },
+ {
+  "id": "r196",
+  "prompt": "Sort these US states by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Alabama",
+    "value": 5024279,
+    "source": "https://www.wikidata.org/wiki/Q173"
+   },
+   {
+    "name": "Hawaii",
+    "value": 1455271,
+    "source": "https://www.wikidata.org/wiki/Q782"
+   },
+   {
+    "name": "Texas",
+    "value": 29145505,
+    "source": "https://www.wikidata.org/wiki/Q1439"
+   },
+   {
+    "name": "Ohio",
+    "value": 11799448,
+    "source": "https://www.wikidata.org/wiki/Q1397"
+   },
+   {
+    "name": "Oregon",
+    "value": 4237256,
+    "source": "https://www.wikidata.org/wiki/Q824"
+   }
+  ]
+ },
+ {
+  "id": "r197",
+  "prompt": "Sort these countries by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Venezuela",
+    "value": 31250306,
+    "source": "https://www.wikidata.org/wiki/Q717"
+   },
+   {
+    "name": "Kazakhstan",
+    "value": 20139914,
+    "source": "https://www.wikidata.org/wiki/Q232"
+   },
+   {
+    "name": "Bosnia and Herzegovina",
+    "value": 3816459,
+    "source": "https://www.wikidata.org/wiki/Q225"
+   },
+   {
+    "name": "Israel",
+    "value": 9840000,
+    "source": "https://www.wikidata.org/wiki/Q801"
+   },
+   {
+    "name": "Argentina",
+    "value": 47327407,
+    "source": "https://www.wikidata.org/wiki/Q414"
+   }
+  ]
+ },
+ {
+  "id": "r198",
+  "prompt": "Sort these countries by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Iran",
+    "value": 1648195,
+    "source": "https://www.wikidata.org/wiki/Q794"
+   },
+   {
+    "name": "Vietnam",
+    "value": 331690,
+    "source": "https://www.wikidata.org/wiki/Q881"
+   },
+   {
+    "name": "Nigeria",
+    "value": 923768,
+    "source": "https://www.wikidata.org/wiki/Q1033"
+   },
+   {
+    "name": "Colombia",
+    "value": 1141748,
+    "source": "https://www.wikidata.org/wiki/Q739"
+   },
+   {
+    "name": "Sweden",
+    "value": 528861.1,
+    "source": "https://www.wikidata.org/wiki/Q34"
+   }
+  ]
+ },
+ {
+  "id": "r199",
+  "prompt": "Sort these cities by population (within city limits), biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Lima",
+    "value": 9943800,
+    "source": "https://www.wikidata.org/wiki/Q2868"
+   },
+   {
+    "name": "Paris",
+    "value": 2103778,
+    "source": "https://www.wikidata.org/wiki/Q90"
+   },
+   {
+    "name": "Xi'an",
+    "value": 12952907,
+    "source": "https://www.wikidata.org/wiki/Q5826"
+   },
+   {
+    "name": "Montevideo",
+    "value": 1302954,
+    "source": "https://www.wikidata.org/wiki/Q1335"
+   },
+   {
+    "name": "Karachi",
+    "value": 14910352,
+    "source": "https://www.wikidata.org/wiki/Q8660"
+   }
+  ]
+ },
+ {
+  "id": "r200",
+  "prompt": "Sort these mountains by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Mount Erebus",
+    "value": 3794,
+    "source": "https://www.wikidata.org/wiki/Q188982"
+   },
+   {
+    "name": "Mount Kenya",
+    "value": 5199,
+    "source": "https://www.wikidata.org/wiki/Q172070"
+   },
+   {
+    "name": "Hoverla",
+    "value": 2061,
+    "source": "https://www.wikidata.org/wiki/Q627508"
+   },
+   {
+    "name": "Nanga Parbat",
+    "value": 8126,
+    "source": "https://www.wikidata.org/wiki/Q130736"
+   },
+   {
+    "name": "Mount Vesuvius",
+    "value": 1297,
+    "source": "https://www.wikidata.org/wiki/Q524"
+   }
+  ]
+ },
+ {
+  "id": "r201",
+  "prompt": "Sort these buildings by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Messeturm",
+    "value": 256.5,
+    "source": "https://www.wikidata.org/wiki/Q156198"
+   },
+   {
+    "name": "Edifício Altino Arantes",
+    "value": 161.2,
+    "source": "https://www.wikidata.org/wiki/Q169420"
+   },
+   {
+    "name": "Oriental Pearl Tower",
+    "value": 468,
+    "source": "https://www.wikidata.org/wiki/Q223207"
+   },
+   {
+    "name": "Grande Arche",
+    "value": 110.9,
+    "source": "https://www.wikidata.org/wiki/Q216357"
+   },
+   {
+    "name": "Tuntex Sky Tower",
+    "value": 323,
+    "source": "https://www.wikidata.org/wiki/Q337631"
+   }
+  ]
+ },
+ {
+  "id": "r202",
+  "prompt": "Sort these rivers by length, longest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Garonne",
+    "value": 647,
+    "source": "https://www.wikidata.org/wiki/Q5077"
+   },
+   {
+    "name": "Dnieper",
+    "value": 2285,
+    "source": "https://www.wikidata.org/wiki/Q40855"
+   },
+   {
+    "name": "Yellow River",
+    "value": 5464,
+    "source": "https://www.wikidata.org/wiki/Q7355"
+   },
+   {
+    "name": "Daugava",
+    "value": 1020,
+    "source": "https://www.wikidata.org/wiki/Q8197"
+   },
+   {
+    "name": "Indus River",
+    "value": 3180,
+    "source": "https://www.wikidata.org/wiki/Q7348"
+   }
+  ]
+ },
+ {
+  "id": "r203",
+  "prompt": "Sort these lakes by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Lake Tana",
+    "value": 3600,
+    "source": "https://www.wikidata.org/wiki/Q116685"
+   },
+   {
+    "name": "Lake Kivu",
+    "value": 2700,
+    "source": "https://www.wikidata.org/wiki/Q125912"
+   },
+   {
+    "name": "Poopó Lake",
+    "value": 1340,
+    "source": "https://www.wikidata.org/wiki/Q464945"
+   },
+   {
+    "name": "Lake Maracaibo",
+    "value": 13210,
+    "source": "https://www.wikidata.org/wiki/Q182137"
+   },
+   {
+    "name": "Lake Baikal",
+    "value": 31722,
+    "source": "https://www.wikidata.org/wiki/Q5513"
+   }
+  ]
+ },
+ {
+  "id": "r204",
+  "prompt": "Sort these famous people by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Julia Roberts",
+    "value": 1967,
+    "source": "https://www.wikidata.org/wiki/Q40523"
+   },
+   {
+    "name": "George Lucas",
+    "value": 1944,
+    "source": "https://www.wikidata.org/wiki/Q38222"
+   },
+   {
+    "name": "Christina Aguilera",
+    "value": 1980,
+    "source": "https://www.wikidata.org/wiki/Q41594"
+   },
+   {
+    "name": "Brigitte Bardot",
+    "value": 1934,
+    "source": "https://www.wikidata.org/wiki/Q36268"
+   },
+   {
+    "name": "Johnny Depp",
+    "value": 1963,
+    "source": "https://www.wikidata.org/wiki/Q37175"
+   }
+  ]
+ },
+ {
+  "id": "r205",
+  "prompt": "Sort these musicians by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Jimi Hendrix",
+    "value": 1942,
+    "source": "https://www.wikidata.org/wiki/Q5928"
+   },
+   {
+    "name": "Agnez Mo",
+    "value": 1986,
+    "source": "https://www.wikidata.org/wiki/Q1362169"
+   },
+   {
+    "name": "Marilyn Monroe",
+    "value": 1926,
+    "source": "https://www.wikidata.org/wiki/Q4616"
+   },
+   {
+    "name": "Will Smith",
+    "value": 1968,
+    "source": "https://www.wikidata.org/wiki/Q40096"
+   },
+   {
+    "name": "Björk",
+    "value": 1965,
+    "source": "https://www.wikidata.org/wiki/Q42455"
+   }
+  ]
+ },
+ {
+  "id": "r206",
+  "prompt": "Sort these islands by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Ireland",
+    "value": 84421,
+    "source": "https://www.wikidata.org/wiki/Q22890"
+   },
+   {
+    "name": "Luzon",
+    "value": 109965,
+    "source": "https://www.wikidata.org/wiki/Q125384"
+   },
+   {
+    "name": "Kyushu",
+    "value": 36782.1,
+    "source": "https://www.wikidata.org/wiki/Q13987"
+   },
+   {
+    "name": "Victoria Island",
+    "value": 217291,
+    "source": "https://www.wikidata.org/wiki/Q158129"
+   },
+   {
+    "name": "South Island",
+    "value": 150437,
+    "source": "https://www.wikidata.org/wiki/Q120755"
+   }
+  ]
+ },
+ {
+  "id": "r207",
+  "prompt": "Sort these US states by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Georgia",
+    "value": 10711908,
+    "source": "https://www.wikidata.org/wiki/Q1428"
+   },
+   {
+    "name": "Idaho",
+    "value": 1839106,
+    "source": "https://www.wikidata.org/wiki/Q1221"
+   },
+   {
+    "name": "North Dakota",
+    "value": 779094,
+    "source": "https://www.wikidata.org/wiki/Q1207"
+   },
+   {
+    "name": "Colorado",
+    "value": 5773714,
+    "source": "https://www.wikidata.org/wiki/Q1261"
+   },
+   {
+    "name": "New Hampshire",
+    "value": 1377529,
+    "source": "https://www.wikidata.org/wiki/Q759"
+   }
+  ]
+ },
+ {
+  "id": "r208",
+  "prompt": "Sort these countries by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Bosnia and Herzegovina",
+    "value": 3816459,
+    "source": "https://www.wikidata.org/wiki/Q225"
+   },
+   {
+    "name": "Germany",
+    "value": 83467117,
+    "source": "https://www.wikidata.org/wiki/Q183"
+   },
+   {
+    "name": "Israel",
+    "value": 9840000,
+    "source": "https://www.wikidata.org/wiki/Q801"
+   },
+   {
+    "name": "Malaysia",
+    "value": 34231700,
+    "source": "https://www.wikidata.org/wiki/Q833"
+   },
+   {
+    "name": "Belgium",
+    "value": 11825551,
+    "source": "https://www.wikidata.org/wiki/Q31"
+   }
+  ]
+ },
+ {
+  "id": "r209",
+  "prompt": "Sort these countries by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Spain",
+    "value": 505990,
+    "source": "https://www.wikidata.org/wiki/Q29"
+   },
+   {
+    "name": "Romania",
+    "value": 238397,
+    "source": "https://www.wikidata.org/wiki/Q218"
+   },
+   {
+    "name": "Poland",
+    "value": 312683,
+    "source": "https://www.wikidata.org/wiki/Q36"
+   },
+   {
+    "name": "Latvia",
+    "value": 64593.8,
+    "source": "https://www.wikidata.org/wiki/Q211"
+   },
+   {
+    "name": "Denmark",
+    "value": 42925.5,
+    "source": "https://www.wikidata.org/wiki/Q35"
+   }
+  ]
+ },
+ {
+  "id": "r210",
+  "prompt": "Sort these cities by population (within city limits), biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Krasnodar",
+    "value": 1154885,
+    "source": "https://www.wikidata.org/wiki/Q3646"
+   },
+   {
+    "name": "Jakarta",
+    "value": 11135191,
+    "source": "https://www.wikidata.org/wiki/Q3630"
+   },
+   {
+    "name": "Paris",
+    "value": 2103778,
+    "source": "https://www.wikidata.org/wiki/Q90"
+   },
+   {
+    "name": "Moscow",
+    "value": 13274285,
+    "source": "https://www.wikidata.org/wiki/Q649"
+   },
+   {
+    "name": "Delhi",
+    "value": 26495000,
+    "source": "https://www.wikidata.org/wiki/Q1353"
+   }
+  ]
+ },
+ {
+  "id": "r211",
+  "prompt": "Sort these mountains by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Mauna Kea",
+    "value": 4207.3,
+    "source": "https://www.wikidata.org/wiki/Q131230"
+   },
+   {
+    "name": "Mount Arafat",
+    "value": 454,
+    "source": "https://www.wikidata.org/wiki/Q216894"
+   },
+   {
+    "name": "Mount Sinai",
+    "value": 2287,
+    "source": "https://www.wikidata.org/wiki/Q377485"
+   },
+   {
+    "name": "Mount Tai",
+    "value": 1545,
+    "source": "https://www.wikidata.org/wiki/Q216059"
+   },
+   {
+    "name": "Mount Ararat",
+    "value": 5137,
+    "source": "https://www.wikidata.org/wiki/Q72303"
+   }
+  ]
+ },
+ {
+  "id": "r212",
+  "prompt": "Sort these buildings by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Montparnasse Tower",
+    "value": 209,
+    "source": "https://www.wikidata.org/wiki/Q323767"
+   },
+   {
+    "name": "Emirates Office Tower",
+    "value": 355,
+    "source": "https://www.wikidata.org/wiki/Q845182"
+   },
+   {
+    "name": "Torre Glòries",
+    "value": 144,
+    "source": "https://www.wikidata.org/wiki/Q336246"
+   },
+   {
+    "name": "Grande Arche",
+    "value": 110.9,
+    "source": "https://www.wikidata.org/wiki/Q216357"
+   },
+   {
+    "name": "Oriental Pearl Tower",
+    "value": 468,
+    "source": "https://www.wikidata.org/wiki/Q223207"
+   }
+  ]
+ },
+ {
+  "id": "r213",
+  "prompt": "Sort these rivers by length, longest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Ebro",
+    "value": 910,
+    "source": "https://www.wikidata.org/wiki/Q10965"
+   },
+   {
+    "name": "Dniester",
+    "value": 1352,
+    "source": "https://www.wikidata.org/wiki/Q131210"
+   },
+   {
+    "name": "Murray River",
+    "value": 2530,
+    "source": "https://www.wikidata.org/wiki/Q183078"
+   },
+   {
+    "name": "Yellow River",
+    "value": 5464,
+    "source": "https://www.wikidata.org/wiki/Q7355"
+   },
+   {
+    "name": "Lena River",
+    "value": 4294,
+    "source": "https://www.wikidata.org/wiki/Q46841"
+   }
+  ]
+ },
+ {
+  "id": "r214",
+  "prompt": "Sort these lakes by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Vänern",
+    "value": 5650,
+    "source": "https://www.wikidata.org/wiki/Q173596"
+   },
+   {
+    "name": "Saimaa",
+    "value": 4400,
+    "source": "https://www.wikidata.org/wiki/Q192770"
+   },
+   {
+    "name": "Lake Erie",
+    "value": 25744,
+    "source": "https://www.wikidata.org/wiki/Q5492"
+   },
+   {
+    "name": "Great Bear Lake",
+    "value": 31153,
+    "source": "https://www.wikidata.org/wiki/Q5525"
+   },
+   {
+    "name": "Lake Athabasca",
+    "value": 7850,
+    "source": "https://www.wikidata.org/wiki/Q272463"
+   }
+  ]
+ },
+ {
+  "id": "r215",
+  "prompt": "Sort these famous people by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Christina Aguilera",
+    "value": 1980,
+    "source": "https://www.wikidata.org/wiki/Q41594"
+   },
+   {
+    "name": "Corbin Bleu",
+    "value": 1989,
+    "source": "https://www.wikidata.org/wiki/Q4617"
+   },
+   {
+    "name": "Pelé",
+    "value": 1940,
+    "source": "https://www.wikidata.org/wiki/Q12897"
+   },
+   {
+    "name": "Leonardo DiCaprio",
+    "value": 1974,
+    "source": "https://www.wikidata.org/wiki/Q38111"
+   },
+   {
+    "name": "Brigitte Bardot",
+    "value": 1934,
+    "source": "https://www.wikidata.org/wiki/Q36268"
+   }
+  ]
+ },
+ {
+  "id": "r216",
+  "prompt": "Sort these musicians by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Kurt Cobain",
+    "value": 1967,
+    "source": "https://www.wikidata.org/wiki/Q8446"
+   },
+   {
+    "name": "Bob Dylan",
+    "value": 1941,
+    "source": "https://www.wikidata.org/wiki/Q392"
+   },
+   {
+    "name": "Charlotte Rampling",
+    "value": 1946,
+    "source": "https://www.wikidata.org/wiki/Q234679"
+   },
+   {
+    "name": "Amy Winehouse",
+    "value": 1983,
+    "source": "https://www.wikidata.org/wiki/Q15897"
+   },
+   {
+    "name": "Anna Netrebko",
+    "value": 1971,
+    "source": "https://www.wikidata.org/wiki/Q78516"
+   }
+  ]
+ },
+ {
+  "id": "r217",
+  "prompt": "Sort these islands by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Sumatra",
+    "value": 473481,
+    "source": "https://www.wikidata.org/wiki/Q3492"
+   },
+   {
+    "name": "Kyushu",
+    "value": 36782.1,
+    "source": "https://www.wikidata.org/wiki/Q13987"
+   },
+   {
+    "name": "Mindanao",
+    "value": 97530,
+    "source": "https://www.wikidata.org/wiki/Q124873"
+   },
+   {
+    "name": "Hispaniola",
+    "value": 77900,
+    "source": "https://www.wikidata.org/wiki/Q25277"
+   },
+   {
+    "name": "Vancouver Island",
+    "value": 32134,
+    "source": "https://www.wikidata.org/wiki/Q170479"
+   }
+  ]
+ },
+ {
+  "id": "r218",
+  "prompt": "Sort these US states by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Pennsylvania",
+    "value": 13002700,
+    "source": "https://www.wikidata.org/wiki/Q1400"
+   },
+   {
+    "name": "North Dakota",
+    "value": 779094,
+    "source": "https://www.wikidata.org/wiki/Q1207"
+   },
+   {
+    "name": "New Mexico",
+    "value": 2117522,
+    "source": "https://www.wikidata.org/wiki/Q1522"
+   },
+   {
+    "name": "Wisconsin",
+    "value": 5893718,
+    "source": "https://www.wikidata.org/wiki/Q1537"
+   },
+   {
+    "name": "Arizona",
+    "value": 7151502,
+    "source": "https://www.wikidata.org/wiki/Q816"
+   }
+  ]
+ },
+ {
+  "id": "r219",
+  "prompt": "Sort these countries by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Kazakhstan",
+    "value": 20139914,
+    "source": "https://www.wikidata.org/wiki/Q232"
+   },
+   {
+    "name": "Croatia",
+    "value": 3871833,
+    "source": "https://www.wikidata.org/wiki/Q224"
+   },
+   {
+    "name": "Venezuela",
+    "value": 31250306,
+    "source": "https://www.wikidata.org/wiki/Q717"
+   },
+   {
+    "name": "Ireland",
+    "value": 5149139,
+    "source": "https://www.wikidata.org/wiki/Q27"
+   },
+   {
+    "name": "Belgium",
+    "value": 11825551,
+    "source": "https://www.wikidata.org/wiki/Q31"
+   }
+  ]
+ },
+ {
+  "id": "r220",
+  "prompt": "Sort these countries by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "United Kingdom",
+    "value": 242495,
+    "source": "https://www.wikidata.org/wiki/Q145"
+   },
+   {
+    "name": "Cambodia",
+    "value": 181035,
+    "source": "https://www.wikidata.org/wiki/Q424"
+   },
+   {
+    "name": "Poland",
+    "value": 312683,
+    "source": "https://www.wikidata.org/wiki/Q36"
+   },
+   {
+    "name": "Colombia",
+    "value": 1141748,
+    "source": "https://www.wikidata.org/wiki/Q739"
+   },
+   {
+    "name": "Algeria",
+    "value": 2381741,
+    "source": "https://www.wikidata.org/wiki/Q262"
+   }
+  ]
+ },
+ {
+  "id": "r221",
+  "prompt": "Sort these cities by population (within city limits), biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Dhaka",
+    "value": 16800000,
+    "source": "https://www.wikidata.org/wiki/Q1354"
+   },
+   {
+    "name": "Manila",
+    "value": 1902590,
+    "source": "https://www.wikidata.org/wiki/Q1461"
+   },
+   {
+    "name": "Mexico City",
+    "value": 9209944,
+    "source": "https://www.wikidata.org/wiki/Q1489"
+   },
+   {
+    "name": "Tokyo",
+    "value": 14264798,
+    "source": "https://www.wikidata.org/wiki/Q1490"
+   },
+   {
+    "name": "Nagoya",
+    "value": 2326844,
+    "source": "https://www.wikidata.org/wiki/Q11751"
+   }
+  ]
+ },
+ {
+  "id": "r222",
+  "prompt": "Sort these mountains by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Denali",
+    "value": 6190,
+    "source": "https://www.wikidata.org/wiki/Q130018"
+   },
+   {
+    "name": "Gasherbrum II",
+    "value": 8034,
+    "source": "https://www.wikidata.org/wiki/Q186853"
+   },
+   {
+    "name": "Triglav",
+    "value": 2864,
+    "source": "https://www.wikidata.org/wiki/Q1024"
+   },
+   {
+    "name": "Klyuchevskaya Sopka",
+    "value": 4800,
+    "source": "https://www.wikidata.org/wiki/Q210252"
+   },
+   {
+    "name": "Rysy",
+    "value": 2501,
+    "source": "https://www.wikidata.org/wiki/Q672936"
+   }
+  ]
+ },
+ {
+  "id": "r223",
+  "prompt": "Sort these buildings by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Shanghai World Financial Center",
+    "value": 494.3,
+    "source": "https://www.wikidata.org/wiki/Q80852"
+   },
+   {
+    "name": "Aon Center",
+    "value": 346.3,
+    "source": "https://www.wikidata.org/wiki/Q271695"
+   },
+   {
+    "name": "Al Hamra Tower",
+    "value": 412,
+    "source": "https://www.wikidata.org/wiki/Q557933"
+   },
+   {
+    "name": "Seven Sisters",
+    "value": 240,
+    "source": "https://www.wikidata.org/wiki/Q521935"
+   },
+   {
+    "name": "Singer Building",
+    "value": 187,
+    "source": "https://www.wikidata.org/wiki/Q651362"
+   }
+  ]
+ },
+ {
+  "id": "r224",
+  "prompt": "Sort these rivers by length, longest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Brahmaputra River",
+    "value": 2900,
+    "source": "https://www.wikidata.org/wiki/Q45403"
+   },
+   {
+    "name": "Sava",
+    "value": 945,
+    "source": "https://www.wikidata.org/wiki/Q14383"
+   },
+   {
+    "name": "Murray River",
+    "value": 2530,
+    "source": "https://www.wikidata.org/wiki/Q183078"
+   },
+   {
+    "name": "Godavari River",
+    "value": 1465,
+    "source": "https://www.wikidata.org/wiki/Q191314"
+   },
+   {
+    "name": "Mekong River",
+    "value": 4350,
+    "source": "https://www.wikidata.org/wiki/Q41179"
+   }
+  ]
+ },
+ {
+  "id": "r225",
+  "prompt": "Sort these lakes by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Lake Tai",
+    "value": 2250,
+    "source": "https://www.wikidata.org/wiki/Q140712"
+   },
+   {
+    "name": "Lake Prespa",
+    "value": 273,
+    "source": "https://www.wikidata.org/wiki/Q204392"
+   },
+   {
+    "name": "Lake Garda",
+    "value": 370,
+    "source": "https://www.wikidata.org/wiki/Q6414"
+   },
+   {
+    "name": "Lake Inari",
+    "value": 1081.9,
+    "source": "https://www.wikidata.org/wiki/Q203137"
+   },
+   {
+    "name": "Lake Chad",
+    "value": 1540,
+    "source": "https://www.wikidata.org/wiki/Q125309"
+   }
+  ]
+ },
+ {
+  "id": "r226",
+  "prompt": "Sort these famous people by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "George Lucas",
+    "value": 1944,
+    "source": "https://www.wikidata.org/wiki/Q38222"
+   },
+   {
+    "name": "Jennifer Lopez",
+    "value": 1969,
+    "source": "https://www.wikidata.org/wiki/Q40715"
+   },
+   {
+    "name": "Richard Dawkins",
+    "value": 1941,
+    "source": "https://www.wikidata.org/wiki/Q44461"
+   },
+   {
+    "name": "Sophia Loren",
+    "value": 1934,
+    "source": "https://www.wikidata.org/wiki/Q43252"
+   },
+   {
+    "name": "Audrey Hepburn",
+    "value": 1929,
+    "source": "https://www.wikidata.org/wiki/Q42786"
+   }
+  ]
+ },
+ {
+  "id": "r227",
+  "prompt": "Sort these musicians by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Whitney Houston",
+    "value": 1963,
+    "source": "https://www.wikidata.org/wiki/Q34389"
+   },
+   {
+    "name": "Audrey Hepburn",
+    "value": 1929,
+    "source": "https://www.wikidata.org/wiki/Q42786"
+   },
+   {
+    "name": "Agnez Mo",
+    "value": 1986,
+    "source": "https://www.wikidata.org/wiki/Q1362169"
+   },
+   {
+    "name": "Elvis Presley",
+    "value": 1935,
+    "source": "https://www.wikidata.org/wiki/Q303"
+   },
+   {
+    "name": "Vladimir Vysotsky",
+    "value": 1938,
+    "source": "https://www.wikidata.org/wiki/Q512"
+   }
+  ]
+ },
+ {
+  "id": "r228",
+  "prompt": "Sort these islands by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Saba",
+    "value": 13,
+    "source": "https://www.wikidata.org/wiki/Q25528"
+   },
+   {
+    "name": "Jarvis Island",
+    "value": 5.7,
+    "source": "https://www.wikidata.org/wiki/Q62218"
+   },
+   {
+    "name": "Saipan",
+    "value": 115.4,
+    "source": "https://www.wikidata.org/wiki/Q51679"
+   },
+   {
+    "name": "Bouvet Island",
+    "value": 49,
+    "source": "https://www.wikidata.org/wiki/Q23408"
+   },
+   {
+    "name": "Santorini",
+    "value": 79.2,
+    "source": "https://www.wikidata.org/wiki/Q129296"
+   }
+  ]
+ },
+ {
+  "id": "r229",
+  "prompt": "Sort these US states by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Hawaii",
+    "value": 1455271,
+    "source": "https://www.wikidata.org/wiki/Q782"
+   },
+   {
+    "name": "Kentucky",
+    "value": 4505836,
+    "source": "https://www.wikidata.org/wiki/Q1603"
+   },
+   {
+    "name": "Pennsylvania",
+    "value": 13002700,
+    "source": "https://www.wikidata.org/wiki/Q1400"
+   },
+   {
+    "name": "New York",
+    "value": 20201249,
+    "source": "https://www.wikidata.org/wiki/Q1384"
+   },
+   {
+    "name": "Utah",
+    "value": 3271616,
+    "source": "https://www.wikidata.org/wiki/Q829"
+   }
+  ]
+ },
+ {
+  "id": "r230",
+  "prompt": "Sort these countries by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Singapore",
+    "value": 5866139,
+    "source": "https://www.wikidata.org/wiki/Q334"
+   },
+   {
+    "name": "Azerbaijan",
+    "value": 10180770,
+    "source": "https://www.wikidata.org/wiki/Q227"
+   },
+   {
+    "name": "South Korea",
+    "value": 51466201,
+    "source": "https://www.wikidata.org/wiki/Q884"
+   },
+   {
+    "name": "Romania",
+    "value": 19053815,
+    "source": "https://www.wikidata.org/wiki/Q218"
+   },
+   {
+    "name": "Ireland",
+    "value": 5149139,
+    "source": "https://www.wikidata.org/wiki/Q27"
+   }
+  ]
+ },
+ {
+  "id": "r231",
+  "prompt": "Sort these cities by population (within city limits), biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "Krasnodar",
+    "value": 1154885,
+    "source": "https://www.wikidata.org/wiki/Q3646"
+   },
+   {
+    "name": "Rio de Janeiro",
+    "value": 6211223,
+    "source": "https://www.wikidata.org/wiki/Q8678"
+   },
+   {
+    "name": "Bengaluru",
+    "value": 12327000,
+    "source": "https://www.wikidata.org/wiki/Q1355"
+   },
+   {
+    "name": "Manila",
+    "value": 1902590,
+    "source": "https://www.wikidata.org/wiki/Q1461"
+   },
+   {
+    "name": "Istanbul",
+    "value": 15655924,
+    "source": "https://www.wikidata.org/wiki/Q406"
+   }
+  ]
+ },
+ {
+  "id": "r232",
+  "prompt": "Sort these mountains by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Denali",
+    "value": 6190,
+    "source": "https://www.wikidata.org/wiki/Q130018"
+   },
+   {
+    "name": "Mount Kinabalu",
+    "value": 4095,
+    "source": "https://www.wikidata.org/wiki/Q60967"
+   },
+   {
+    "name": "Baekdu Mountain",
+    "value": 2744,
+    "source": "https://www.wikidata.org/wiki/Q107635"
+   },
+   {
+    "name": "Klyuchevskaya Sopka",
+    "value": 4800,
+    "source": "https://www.wikidata.org/wiki/Q210252"
+   },
+   {
+    "name": "Gasherbrum",
+    "value": 8080,
+    "source": "https://www.wikidata.org/wiki/Q187138"
+   }
+  ]
+ },
+ {
+  "id": "r233",
+  "prompt": "Sort these buildings by height, tallest first",
+  "unit": "m",
+  "asc": false,
+  "items": [
+   {
+    "name": "Shanghai World Financial Center",
+    "value": 494.3,
+    "source": "https://www.wikidata.org/wiki/Q80852"
+   },
+   {
+    "name": "Almas Tower",
+    "value": 363,
+    "source": "https://www.wikidata.org/wiki/Q838780"
+   },
+   {
+    "name": "Commerzbank Tower",
+    "value": 300.1,
+    "source": "https://www.wikidata.org/wiki/Q151765"
+   },
+   {
+    "name": "Trump International Hotel and Tower",
+    "value": 423.2,
+    "source": "https://www.wikidata.org/wiki/Q546221"
+   },
+   {
+    "name": "Merdeka 118",
+    "value": 678.9,
+    "source": "https://www.wikidata.org/wiki/Q7969454"
+   }
+  ]
+ },
+ {
+  "id": "r234",
+  "prompt": "Sort these rivers by length, longest first",
+  "unit": "km",
+  "asc": false,
+  "items": [
+   {
+    "name": "Danube",
+    "value": 2850,
+    "source": "https://www.wikidata.org/wiki/Q1653"
+   },
+   {
+    "name": "Daugava",
+    "value": 1020,
+    "source": "https://www.wikidata.org/wiki/Q8197"
+   },
+   {
+    "name": "Seine",
+    "value": 776.7,
+    "source": "https://www.wikidata.org/wiki/Q1471"
+   },
+   {
+    "name": "Blue Nile",
+    "value": 1783,
+    "source": "https://www.wikidata.org/wiki/Q882739"
+   },
+   {
+    "name": "River Thames",
+    "value": 334,
+    "source": "https://www.wikidata.org/wiki/Q19686"
+   }
+  ]
+ },
+ {
+  "id": "r235",
+  "prompt": "Sort these lakes by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Lake Chad",
+    "value": 1540,
+    "source": "https://www.wikidata.org/wiki/Q125309"
+   },
+   {
+    "name": "Lake Maracaibo",
+    "value": 13210,
+    "source": "https://www.wikidata.org/wiki/Q182137"
+   },
+   {
+    "name": "Lake Tanganyika",
+    "value": 32900,
+    "source": "https://www.wikidata.org/wiki/Q5511"
+   },
+   {
+    "name": "Kati Thanda–Lake Eyre",
+    "value": 9300,
+    "source": "https://www.wikidata.org/wiki/Q179970"
+   },
+   {
+    "name": "Lake Balkhash",
+    "value": 18740,
+    "source": "https://www.wikidata.org/wiki/Q134485"
+   }
+  ]
+ },
+ {
+  "id": "r236",
+  "prompt": "Sort these famous people by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Chris Pratt",
+    "value": 1979,
+    "source": "https://www.wikidata.org/wiki/Q503706"
+   },
+   {
+    "name": "Justin Trudeau",
+    "value": 1971,
+    "source": "https://www.wikidata.org/wiki/Q3099714"
+   },
+   {
+    "name": "Avril Lavigne",
+    "value": 1984,
+    "source": "https://www.wikidata.org/wiki/Q30449"
+   },
+   {
+    "name": "Whitney Houston",
+    "value": 1963,
+    "source": "https://www.wikidata.org/wiki/Q34389"
+   },
+   {
+    "name": "Demi Lovato",
+    "value": 1992,
+    "source": "https://www.wikidata.org/wiki/Q41173"
+   }
+  ]
+ },
+ {
+  "id": "r237",
+  "prompt": "Sort these musicians by age, oldest first",
+  "unit": "year",
+  "asc": true,
+  "items": [
+   {
+    "name": "Steven Seagal",
+    "value": 1952,
+    "source": "https://www.wikidata.org/wiki/Q82110"
+   },
+   {
+    "name": "Paul McCartney",
+    "value": 1942,
+    "source": "https://www.wikidata.org/wiki/Q2599"
+   },
+   {
+    "name": "Valery Leontiev",
+    "value": 1949,
+    "source": "https://www.wikidata.org/wiki/Q32927"
+   },
+   {
+    "name": "Eminem",
+    "value": 1972,
+    "source": "https://www.wikidata.org/wiki/Q5608"
+   },
+   {
+    "name": "Christopher Lee",
+    "value": 1922,
+    "source": "https://www.wikidata.org/wiki/Q180338"
+   }
+  ]
+ },
+ {
+  "id": "r238",
+  "prompt": "Sort these islands by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Gran Canaria",
+    "value": 1560,
+    "source": "https://www.wikidata.org/wiki/Q178925"
+   },
+   {
+    "name": "Naxos Island",
+    "value": 429.8,
+    "source": "https://www.wikidata.org/wiki/Q188527"
+   },
+   {
+    "name": "Corfu",
+    "value": 626,
+    "source": "https://www.wikidata.org/wiki/Q121378"
+   },
+   {
+    "name": "Ascension Island",
+    "value": 88,
+    "source": "https://www.wikidata.org/wiki/Q46197"
+   },
+   {
+    "name": "Rügen",
+    "value": 926,
+    "source": "https://www.wikidata.org/wiki/Q3237"
+   }
+  ]
+ },
+ {
+  "id": "r239",
+  "prompt": "Sort these US states by population, biggest first",
+  "unit": "people",
+  "asc": false,
+  "items": [
+   {
+    "name": "South Carolina",
+    "value": 5118425,
+    "source": "https://www.wikidata.org/wiki/Q1456"
+   },
+   {
+    "name": "Maine",
+    "value": 1362359,
+    "source": "https://www.wikidata.org/wiki/Q724"
+   },
+   {
+    "name": "Ohio",
+    "value": 11799448,
+    "source": "https://www.wikidata.org/wiki/Q1397"
+   },
+   {
+    "name": "Maryland",
+    "value": 6177224,
+    "source": "https://www.wikidata.org/wiki/Q1391"
+   },
+   {
+    "name": "New Mexico",
+    "value": 2117522,
+    "source": "https://www.wikidata.org/wiki/Q1522"
+   }
+  ]
+ },
+ {
+  "id": "r240",
+  "prompt": "Sort these countries by area, biggest first",
+  "unit": "km²",
+  "asc": false,
+  "items": [
+   {
+    "name": "Portugal",
+    "value": 92225,
+    "source": "https://www.wikidata.org/wiki/Q45"
+   },
+   {
+    "name": "Croatia",
+    "value": 56594,
+    "source": "https://www.wikidata.org/wiki/Q224"
+   },
+   {
+    "name": "Egypt",
+    "value": 1010407.9,
+    "source": "https://www.wikidata.org/wiki/Q79"
+   },
+   {
+    "name": "Turkey",
+    "value": 783562.1,
+    "source": "https://www.wikidata.org/wiki/Q43"
+   },
+   {
+    "name": "Lithuania",
+    "value": 65300,
+    "source": "https://www.wikidata.org/wiki/Q37"
+   }
+  ]
+ }
+]
