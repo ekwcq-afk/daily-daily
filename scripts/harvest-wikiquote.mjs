@@ -1,6 +1,7 @@
 // Collect SOURCED real quotes from Wikiquote for Who Said It.
 //
-//   node scripts/harvest-wikiquote.mjs --out wikiquote-harvest.json [--per 5] [--delay 1500]
+//   node scripts/harvest-wikiquote.mjs --out wikiquote-harvest.json [--per 5] [--delay 1500] [--only "Plato|Napoleon"]
+// Behind a proxy, Node needs NODE_USE_ENV_PROXY=1.
 //
 // For each person in PEOPLE it reads the page's wikitext and keeps only top-level quotes
 // that have a source line under them (Wikiquote's "** source" convention), skipping the
@@ -11,7 +12,8 @@
 import fs from "node:fs";
 import { args } from "./lib/listings.mjs";
 
-const opt = args({ out: "wikiquote-harvest.json", per: "5", delay: "1500" });
+const opt = args({ out: "wikiquote-harvest.json", per: "5", delay: "1500", only: "" });
+const only = String(opt.only || "").split("|").filter(Boolean);
 
 // [Wikiquote page title, short description shown with the attribution]
 export const PEOPLE = [
@@ -38,7 +40,7 @@ export const PEOPLE = [
   ["Lord Byron", "English poet"], ["Percy Bysshe Shelley", "English poet"], ["John Keats", "English poet"], ["Alfred, Lord Tennyson", "English poet"],
   ["Robert Browning", "English poet"], ["Elizabeth Barrett Browning", "English poet"], ["Edgar Allan Poe", "American poet"], ["Walt Whitman", "American poet"],
   ["Emily Dickinson", "American poet"], ["Henry Wadsworth Longfellow", "American poet"], ["Christina Rossetti", "English poet"], ["Rudyard Kipling", "British writer"],
-  ["W. B. Yeats", "Irish poet"], ["Robert Frost", "American poet"], ["Rainer Maria Rilke", "Austrian poet"], ["T. S. Eliot", "poet"], ["Langston Hughes", "American poet"],
+  ["William Butler Yeats", "Irish poet"], ["Robert Frost", "American poet"], ["Rainer Maria Rilke", "Austrian poet"], ["T. S. Eliot", "poet"], ["Langston Hughes", "American poet"],
   ["Pablo Neruda", "Chilean poet"], ["Rabindranath Tagore", "Bengali poet"], ["Kahlil Gibran", "Lebanese poet"], ["Maya Angelou", "American poet"],
   ["Sylvia Plath", "American poet"], ["Dylan Thomas", "Welsh poet"], ["E. E. Cummings", "American poet"], ["Charles Bukowski", "American poet"],
   ["Johann Wolfgang von Goethe", "German writer"], ["Friedrich Schiller", "German poet"], ["Heinrich Heine", "German poet"], ["Charles Baudelaire", "French poet"],
@@ -60,9 +62,9 @@ export const PEOPLE = [
   // Rulers, conquerors, generals, statesmen
   ["Alexander the Great", "Macedonian king"], ["Julius Caesar", "Roman general"], ["Augustus", "Roman emperor"], ["Hannibal", "Carthaginian general"],
   ["Cleopatra", "Egyptian queen"], ["Genghis Khan", "Mongol emperor"], ["Charlemagne", "Frankish emperor"], ["Saladin", "Sultan of Egypt and Syria"],
-  ["Elizabeth I of England", "Queen of England"], ["Henry VIII of England", "King of England"], ["Louis XIV of France", "King of France"], ["Frederick the Great", "King of Prussia"],
-  ["Catherine the Great", "Empress of Russia"], ["Peter the Great", "Tsar of Russia"], ["Napoleon I of France", "French emperor"], ["Queen Victoria", "Queen of the UK"],
-  ["Otto von Bismarck", "German chancellor"], ["Duke of Wellington", "British general"], ["Horatio Nelson", "British admiral"], ["Simón Bolívar", "South American liberator"],
+  ["Elizabeth I of England", "Queen of England"], ["Henry VIII of England", "King of England"], ["Louis XIV of France", "King of France"], ["Frederick II of Prussia", "King of Prussia"],
+  ["Catherine II of Russia", "Empress of Russia"], ["Peter I of Russia", "Tsar of Russia"], ["Napoleon", "French emperor"], ["Queen Victoria", "Queen of the UK"],
+  ["Otto von Bismarck", "German chancellor"], ["Arthur Wellesley, 1st Duke of Wellington", "British general"], ["Horatio Nelson", "British admiral"], ["Simón Bolívar", "South American liberator"],
   ["George Washington", "US president"], ["John Adams", "US president"], ["Thomas Jefferson", "US president"], ["Benjamin Franklin", "American founding father"],
   ["Alexander Hamilton", "American founding father"], ["Abraham Lincoln", "US president"], ["Ulysses S. Grant", "US general"], ["Robert E. Lee", "Confederate general"],
   ["Theodore Roosevelt", "US president"], ["Woodrow Wilson", "US president"], ["Franklin D. Roosevelt", "US president"], ["Eleanor Roosevelt", "US first lady"],
@@ -98,7 +100,7 @@ export const PEOPLE = [
   ["Henry Ford", "industrialist"], ["Andrew Carnegie", "industrialist"], ["John D. Rockefeller", "industrialist"], ["J. P. Morgan", "financier"],
   ["Warren Buffett", "investor"], ["Charlie Munger", "investor"], ["Steve Jobs", "Apple co-founder"], ["Bill Gates", "Microsoft co-founder"],
   ["Jeff Bezos", "Amazon founder"], ["Elon Musk", "entrepreneur"], ["Peter Drucker", "management writer"], ["Coco Chanel", "fashion designer"],
-  ["Estée Lauder", "cosmetics entrepreneur"], ["Sam Walton", "Walmart founder"], ["Ray Kroc", "McDonald's executive"], ["Jack Welch", "GE chief executive"],
+  ["Sam Walton", "Walmart founder"], ["Ray Kroc", "McDonald's executive"], ["Jack Welch", "GE chief executive"],
 ];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -143,7 +145,7 @@ function harvest(wikitext, name) {
 const seen = new Set();
 const results = [];
 for (const [page, desc] of PEOPLE) {
-  if (seen.has(page)) continue;
+  if (seen.has(page) || (only.length && !only.includes(page))) continue;
   seen.add(page);
   const url = `https://en.wikiquote.org/wiki/${encodeURIComponent(page.replace(/ /g, "_"))}`;
   try {

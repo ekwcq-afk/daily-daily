@@ -8,7 +8,6 @@ import { whoSaidIt } from "./who-said-it/meta";
 import { unicorn } from "./unicorn/meta";
 import { ten } from "./ten/meta";
 import { shade } from "./shade/meta";
-import { howMany } from "./how-many/meta";
 
 export const games: GameDefinition[] = [
   { ...pricele, load: () => import("./pricele/Game") },
@@ -16,7 +15,6 @@ export const games: GameDefinition[] = [
   { ...unicorn, load: () => import("./unicorn/Game") },
   { ...ten, load: () => import("./ten/Game") },
   { ...shade, load: () => import("./shade/Game") },
-  { ...howMany, load: () => import("./how-many/Game") },
 ];
 
 export const getGame = (slug: string) => games.find((g) => g.slug === slug);

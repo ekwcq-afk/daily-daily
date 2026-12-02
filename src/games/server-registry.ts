@@ -6,7 +6,6 @@ import { whoSaidItServer } from "./who-said-it/server";
 import { unicornServer } from "./unicorn/server";
 import { tenServer } from "./ten/server";
 import { shadeServer } from "./shade/server";
-import { howManyServer } from "./how-many/server";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const gameServers: Record<string, GameServer<any, any, any>> = {
@@ -15,5 +14,4 @@ export const gameServers: Record<string, GameServer<any, any, any>> = {
   [unicornServer.slug]: unicornServer,
   [tenServer.slug]: tenServer,
   [shadeServer.slug]: shadeServer,
-  [howManyServer.slug]: howManyServer,
 };
