@@ -61,7 +61,7 @@ export default function Unicorn() {
       {/* Clues */}
       <div className="chunky bg-card p-4">
         <div className="mb-3 flex items-center justify-between">
-          <h2 className="font-display text-lg font-extrabold">Clues</h2>
+          <h2 className="font-display text-lg font-bold">Clues</h2>
           <span className="text-sm font-bold text-muted">{view.clues.length}/{view.totalClues}</span>
         </div>
         <ul className="space-y-2">
@@ -83,7 +83,7 @@ export default function Unicorn() {
       {view.answer && (
         <div className="chunky bg-gradient-to-br from-violet-500 to-cyan-400 p-5 text-center text-white animate-pop">
           {view.answer.logoUrl ? <img src={view.answer.logoUrl} alt="" className="mx-auto mb-2 h-12 w-12 rounded-lg bg-white object-contain p-1" /> : <div className="text-4xl">🦄</div>}
-          <div className="font-display text-3xl font-extrabold">{view.answer.name}</div>
+          <div className="font-display text-3xl font-bold">{view.answer.name}</div>
           <div className="mt-1 text-sm font-semibold opacity-90">{view.answer.oneLiner}</div>
         </div>
       )}
@@ -132,7 +132,7 @@ export default function Unicorn() {
       <ol className="space-y-2">
         {[...view.rows].reverse().map((r) => (
           <li key={r.id} className="animate-rise">
-            <div className={`mb-1 font-display font-extrabold ${r.correct ? "text-good" : ""}`}>
+            <div className={`mb-1 font-display font-bold ${r.correct ? "text-good" : ""}`}>
               {r.correct ? "🟩 " : "❌ "}
               {r.name}
             </div>

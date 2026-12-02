@@ -19,14 +19,14 @@ export function BoardView({ game, board, rows, basePath, meId }: Props) {
     <div className="space-y-4">
       <div className="grid grid-cols-3 gap-2">
         {games.map((g) => (
-          <Link key={g.slug} href={href(g.slug, board)} className={`chunky-sm press px-2 py-2 text-center font-display text-sm font-extrabold ${g.slug === game ? `bg-gradient-to-r ${g.gradient} text-white` : "bg-card"}`}>
+          <Link key={g.slug} href={href(g.slug, board)} className={`chunky-sm press px-2 py-2 text-center font-display text-sm font-bold ${g.slug === game ? `bg-gradient-to-r ${g.gradient} text-white` : "bg-card"}`}>
             {g.emoji} {g.name}
           </Link>
         ))}
       </div>
-      <div className="flex gap-1 rounded-xl border-2 border-ink bg-card p-1">
+      <div className="flex gap-1 rounded-xl border border-line bg-card p-1">
         {BOARDS.map((b) => (
-          <Link key={b.id} href={href(game, b.id)} className={`flex-1 rounded-lg py-1.5 text-center text-sm font-extrabold ${b.id === board ? "bg-ink text-paper" : ""}`}>
+          <Link key={b.id} href={href(game, b.id)} className={`flex-1 rounded-lg py-1.5 text-center text-sm font-bold ${b.id === board ? "bg-ink text-paper" : ""}`}>
             {b.label}
           </Link>
         ))}
@@ -43,18 +43,18 @@ export function BoardView({ game, board, rows, basePath, meId }: Props) {
         <ol className="chunky divide-y-2 divide-ink/10 overflow-hidden">
           {rows.map((r, i) => (
             <li key={r.user.id} className={`flex items-center gap-3 px-4 py-3 ${r.user.id === meId ? "bg-close/40" : ""}`}>
-              <span className="w-7 text-center font-display text-lg font-extrabold">{i < 3 ? ["🥇", "🥈", "🥉"][i] : i + 1}</span>
+              <span className="w-7 text-center font-display text-lg font-bold">{i < 3 ? ["🥇", "🥈", "🥉"][i] : i + 1}</span>
               {r.user.avatar_url ? (
-                <img src={r.user.avatar_url} alt="" referrerPolicy="no-referrer" className="h-9 w-9 rounded-full border-2 border-ink object-cover" />
+                <img src={r.user.avatar_url} alt="" referrerPolicy="no-referrer" className="h-9 w-9 rounded-full border border-line object-cover" />
               ) : (
-                <span className="grid h-9 w-9 place-items-center rounded-full border-2 border-ink bg-close font-extrabold text-onbright">{r.user.username[0].toUpperCase()}</span>
+                <span className="grid h-9 w-9 place-items-center rounded-full border border-line bg-close font-bold text-onbright">{r.user.username[0].toUpperCase()}</span>
               )}
               <Link href={`/u/${r.user.username}`} className="min-w-0 flex-1 truncate font-bold hover:underline">
                 {r.user.display_name || r.user.username}
                 <span className="ml-1 text-sm font-semibold text-muted">@{r.user.username}</span>
               </Link>
               <span className="text-right">
-                <span className="block font-display font-extrabold">{r.primary}</span>
+                <span className="block font-display font-bold">{r.primary}</span>
                 <span className="block text-xs text-muted">{r.secondary}</span>
               </span>
             </li>

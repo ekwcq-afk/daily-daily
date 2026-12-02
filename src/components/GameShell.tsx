@@ -15,6 +15,8 @@ import { HowToPlayModal } from "./HowToPlayModal";
 import { ShareButton } from "./ShareButton";
 import { Countdown } from "./Countdown";
 import { useAuth } from "./AuthProvider";
+import { GameIcon } from "./GameIcon";
+import { ArrowIcon, CheckIcon } from "./icons";
 
 async function fetchPuzzle(slug: string, date: string | undefined, guesses: unknown[]): Promise<PuzzleResponse> {
   const res = await fetch(`/api/puzzle/${slug}`, {
@@ -141,8 +143,8 @@ export function GameShell({ slug }: { slug: string }) {
 
         {data?.result && share && (
           <section className="chunky space-y-4 p-5 text-center animate-rise">
-            <div className="font-display text-3xl font-extrabold">{data.result.won ? "🎉 Nailed it!" : "😅 Not today!"}</div>
-            <div className="font-display text-xl font-bold">{data.result.summary}</div>
+            <div className="text-sm font-medium text-muted">{data.result.won ? "Nailed it" : "Not today"}</div>
+            <div className="font-display text-2xl font-semibold">{data.result.summary}</div>
             <div className="flex flex-wrap items-center justify-center gap-4">
               <ShareButton text={share} />
               <Countdown />
@@ -152,15 +154,15 @@ export function GameShell({ slug }: { slug: string }) {
                 <Link href="/login" className="font-bold underline">Sign in</Link> to save this result and get on the leaderboard.
               </p>
             )}
-            <div className="border-t-2 border-dashed border-ink/20 pt-4">
-              <div className="mb-2 text-xs font-bold uppercase tracking-wider text-muted">Keep the streak going</div>
-              <div className="grid gap-2 sm:grid-cols-2">
+            <div className="border-t border-line pt-4">
+              <div className="mb-3 text-left text-sm font-medium text-muted">Keep the streak going</div>
+              <div className="space-y-2">
                 {others.map((g) => (
                   <NextGameLink key={g.slug} slug={g.slug} puzzle={data.puzzle} />
                 ))}
               </div>
             </div>
-            <Link href={`/leaderboard?game=${slug}`} className="inline-block text-sm font-bold underline">See today&apos;s leaderboard 🏆</Link>
+            <Link href={`/leaderboard?game=${slug}`} className="inline-block text-sm font-medium text-muted underline-offset-4 hover:underline">See today&apos;s leaderboard</Link>
           </section>
         )}
         {data?.result && <AdSlot placement="result" />}
@@ -177,9 +179,10 @@ function NextGameLink({ slug, puzzle }: { slug: string; puzzle: number }) {
   const [done, setDone] = useState(false);
   useEffect(() => setDone(!!getDayFor(slug, puzzle)?.result), [slug, puzzle]);
   return (
-    <Link href={`/${slug}`} className={`chunky-sm press flex items-center justify-between bg-gradient-to-r ${g.gradient} px-4 py-3 font-display font-extrabold text-white`}>
-      <span>{g.emoji} {g.name}</span>
-      <span>{done ? "✓" : "Play →"}</span>
+    <Link href={`/${slug}`} className="chunky-sm press flex items-center gap-3 bg-card px-3 py-2.5 text-left">
+      <GameIcon game={g} size={32} />
+      <span className="flex-1 font-display font-semibold">{g.name}</span>
+      {done ? <CheckIcon className="h-4 w-4 text-good" /> : <ArrowIcon className="h-4 w-4 text-muted" />}
     </Link>
   );
 }

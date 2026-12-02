@@ -20,7 +20,7 @@ export default async function JoinPage({ params }: { params: Promise<{ code: str
     <Page>
       <div className="chunky p-6 text-center">
         <div className="text-4xl">😕</div>
-        <h1 className="mt-2 font-display text-2xl font-extrabold">Couldn&apos;t join</h1>
+        <h1 className="mt-2 font-display text-2xl font-bold">Couldn&apos;t join</h1>
         <p className="mt-2 text-muted">{error?.message ?? "That invite link isn't valid."}</p>
         <Link href="/leagues" className="mt-4 inline-block font-bold underline">Your leagues →</Link>
       </div>

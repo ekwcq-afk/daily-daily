@@ -21,9 +21,9 @@ export default function WhoSaidIt() {
             key={i}
             onClick={() => x.reveal && setViewing(i)}
             aria-label={`Quote ${i + 1}`}
-            className={`grid h-9 w-9 place-items-center rounded-full border-2 border-ink text-sm font-extrabold ${
-              x.reveal ? (x.reveal.correct ? "bg-good" : "bg-bad text-white") : i === viewing ? "bg-ink text-paper" : "bg-card"
-            } ${i === viewing ? "ring-4 ring-pink-300" : ""}`}
+            className={`grid h-9 w-9 place-items-center rounded-full border border-line text-sm font-bold ${
+              x.reveal ? (x.reveal.correct ? "bg-good text-onbright" : "bg-bad text-white") : i === viewing ? "bg-ink text-paper" : "bg-card"
+            } ${i === viewing ? "ring-2 ring-ink/20 ring-offset-2 ring-offset-paper" : ""}`}
           >
             {x.reveal ? (x.reveal.correct ? "✓" : "✗") : i + 1}
           </button>
@@ -31,17 +31,17 @@ export default function WhoSaidIt() {
       </div>
 
       <figure key={viewing} className="chunky relative bg-card p-6 pt-10 animate-rise">
-        <span className="absolute -top-5 left-5 font-display text-7xl leading-none text-pink-500">“</span>
+        <span className="absolute -top-5 left-5 font-display text-7xl leading-none text-muted/40">“</span>
         <blockquote className="font-display text-2xl font-semibold leading-snug sm:text-[1.7rem]">{q.text}</blockquote>
         {q.reveal && (
-          <figcaption className="mt-5 border-t-2 border-dashed border-ink/20 pt-4 animate-pop">
-            <div className="mb-1 text-lg font-extrabold">
+          <figcaption className="mt-5 border-t border-line pt-4 animate-pop">
+            <div className="mb-1 text-lg font-bold">
               {q.reveal.correct ? "✅ Correct!" : "❌ Nope!"}{" "}
-              <span className="font-semibold">{q.reveal.isReal ? "A real CEO said this." : "AI made this one up."}</span>
+              <span className="font-semibold">{q.reveal.isReal ? "Real. They really said this." : "AI made this one up."}</span>
             </div>
             <div className="text-muted">— {q.reveal.attribution}</div>
             {q.reveal.sourceUrl && (
-              <a href={q.reveal.sourceUrl} target="_blank" rel="noopener noreferrer" className="mt-1 inline-block text-sm font-bold text-pink-600 underline dark:text-pink-400">
+              <a href={q.reveal.sourceUrl} target="_blank" rel="noopener noreferrer" className="mt-1 inline-block text-sm font-medium text-muted underline underline-offset-4 hover:text-ink">
                 Source ↗
               </a>
             )}
@@ -51,16 +51,16 @@ export default function WhoSaidIt() {
 
       {!answered && (
         <div className="grid grid-cols-2 gap-3">
-          <button disabled={busy} onClick={() => submit(true)} className="chunky press bg-good py-4 font-display text-lg font-extrabold text-onbright disabled:opacity-50">
-            👔 Real CEO
+          <button disabled={busy} onClick={() => submit(true)} className="chunky press py-4 font-display text-lg font-semibold disabled:opacity-50">
+            Real quote
           </button>
-          <button disabled={busy} onClick={() => submit(false)} className="chunky press bg-fuchsia-500 py-4 font-display text-lg font-extrabold text-white disabled:opacity-50">
-            🤖 AI Made It Up
+          <button disabled={busy} onClick={() => submit(false)} className="chunky press py-4 font-display text-lg font-semibold disabled:opacity-50">
+            AI made it up
           </button>
         </div>
       )}
       {answered && !isLast && (
-        <button onClick={() => setViewing(Math.min(guesses.length, view.total - 1))} className="chunky press w-full bg-ink py-4 font-display text-lg font-extrabold text-paper">
+        <button onClick={() => setViewing(Math.min(guesses.length, view.total - 1))} className="press w-full rounded-2xl bg-ink py-4 font-display text-lg font-semibold text-paper">
           {viewing < guesses.length - 1 ? "Back to current quote →" : "Next quote →"}
         </button>
       )}

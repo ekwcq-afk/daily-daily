@@ -68,7 +68,7 @@ export default function Pricele() {
                   <img src={view.photos[i]} alt="" className="h-full w-full object-cover" />
                 </button>
               ) : (
-                <div key={i} className="grid h-12 w-16 shrink-0 place-items-center rounded-lg border-2 border-dashed border-ink/30 text-lg" title="Unlocks after a miss">🔒</div>
+                <div key={i} className="grid h-12 w-16 shrink-0 place-items-center rounded-lg border border-dashed border-line text-lg" title="Unlocks after a miss">🔒</div>
               ),
             )}
           </div>
@@ -81,11 +81,11 @@ export default function Pricele() {
         {view.details.map((d) => (
           <div key={d.label + d.value} className="chunky-sm bg-card px-3 py-2 animate-rise">
             <div className="text-[11px] font-bold uppercase tracking-wide text-muted">{d.label}</div>
-            <div className="font-display text-lg font-extrabold">{d.value}</div>
+            <div className="font-display text-lg font-bold">{d.value}</div>
           </div>
         ))}
         {Array.from({ length: view.hiddenDetails }).map((_, i) => (
-          <div key={i} className="grid place-items-center rounded-[0.8rem] border-2 border-dashed border-ink/30 px-3 py-2 text-sm font-semibold text-muted">🔒 Miss to unlock</div>
+          <div key={i} className="grid place-items-center rounded-[0.8rem] border border-dashed border-line px-3 py-2 text-sm font-semibold text-muted">🔒 Miss to unlock</div>
         ))}
       </div>
 
@@ -93,7 +93,7 @@ export default function Pricele() {
       <ol className="space-y-2">
         {Array.from({ length: view.maxGuesses }).map((_, i) => {
           const r = view.rows[i];
-          if (!r) return <li key={i} className="h-12 rounded-xl border-2 border-dashed border-ink/20" />;
+          if (!r) return <li key={i} className="h-12 rounded-xl border border-dashed border-line" />;
           return (
             <li key={i} className={`chunky-sm flex h-12 items-center justify-between px-3 font-bold animate-pop ${toneCls[r.tone]}`}>
               <span className="font-display text-lg">{tierLabel(r.guess, view.currency)}</span>
@@ -106,7 +106,7 @@ export default function Pricele() {
       {view.answer !== null && (
         <div className="chunky bg-card p-4 text-center animate-pop">
           <div className="text-sm font-bold uppercase text-muted">Sold in the range</div>
-          <div className="font-display text-4xl font-extrabold">{tierLabel(view.answer, view.currency)}</div>
+          <div className="font-display text-4xl font-bold">{tierLabel(view.answer, view.currency)}</div>
         </div>
       )}
 
@@ -123,8 +123,8 @@ export default function Pricele() {
                   disabled={busy || ruledOut}
                   onClick={() => setPicked(t)}
                   aria-pressed={picked === t}
-                  className={`rounded-xl border-2 px-1 py-2 text-xs font-bold transition sm:text-sm ${
-                    picked === t ? "border-ink bg-ink text-paper" : ruledOut ? "border-ink/10 text-muted/40 line-through" : "border-ink/30 bg-card hover:border-ink"
+                  className={`rounded-xl border px-1 py-2 text-xs font-bold transition sm:text-sm ${
+                    picked === t ? "border-ink bg-ink text-paper" : ruledOut ? "border-transparent text-muted/40 line-through" : "border-line bg-card hover:border-ink/40"
                   }`}
                 >
                   {tierLabel(t, view.currency)}
@@ -135,7 +135,7 @@ export default function Pricele() {
           <button
             onClick={onGuess}
             disabled={busy || picked === null}
-            className="chunky-sm press w-full bg-ink py-3 font-display text-lg font-extrabold text-paper disabled:opacity-50"
+            className="chunky-sm press w-full bg-ink py-3 font-display text-lg font-bold text-paper disabled:opacity-50"
           >
             {busy ? "…" : picked === null ? "Pick a price range" : `Guess ${tierLabel(picked, view.currency)}`}
           </button>

@@ -13,7 +13,7 @@ export function ProfileForm({ username, displayName, avatarUrl }: { username: st
   const field = "chunky-sm w-full bg-card px-3 py-2 outline-none focus:ring-4 focus:ring-close";
   return (
     <form action={action} className="chunky space-y-3 p-5">
-      <h2 className="font-display text-lg font-extrabold">Edit profile</h2>
+      <h2 className="font-display text-lg font-bold">Edit profile</h2>
       <label className="block text-sm font-bold">
         Username
         <input name="username" defaultValue={username} required pattern="[a-z0-9_]{3,20}" className={field} />

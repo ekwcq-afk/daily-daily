@@ -35,7 +35,7 @@ export function LoginForm() {
 
   return (
     <div className="chunky mx-auto max-w-sm p-6">
-      <h1 className="font-display text-3xl font-extrabold">Sign in</h1>
+      <h1 className="font-display text-3xl font-bold">Sign in</h1>
       <p className="mt-1 text-muted">Save your streaks across devices, get on the leaderboards and start a league with friends. Results you already played here come with you.</p>
 
       <button onClick={google} className="chunky-sm press mt-6 flex w-full items-center justify-center gap-3 bg-card py-3 font-bold">
@@ -48,7 +48,7 @@ export function LoginForm() {
       </div>
 
       {state === "sent" ? (
-        <div className="rounded-xl border-2 border-ink bg-good/30 p-4 text-center font-semibold">
+        <div className="rounded-xl border border-line bg-good/30 p-4 text-center font-semibold">
           📬 Check <b>{email}</b> for a sign-in link. You can close this tab.
         </div>
       ) : (

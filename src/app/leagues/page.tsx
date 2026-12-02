@@ -19,11 +19,11 @@ export default async function LeaguesPage() {
 
   return (
     <Page>
-      <h1 className="mb-5 font-display text-4xl font-extrabold">🏟️ Friend leagues</h1>
+      <h1 className="mb-5 font-display text-4xl font-bold">🏟️ Friend leagues</h1>
       <div className="space-y-3">
         {(leagues ?? []).map((l) => (
           <Link key={l.id} href={`/leagues/${l.id}`} className="chunky press flex items-center justify-between p-4">
-            <span className="font-display text-xl font-extrabold">{l.name}</span>
+            <span className="font-display text-xl font-bold">{l.name}</span>
             <span className="text-sm font-semibold text-muted">
               {(l.league_members as unknown as { count: number }[])?.[0]?.count ?? 0} members {l.owner_id === auth.user!.id && "· owner"}
             </span>

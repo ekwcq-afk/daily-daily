@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { writeJSON } from "@/lib/storage";
+import { MoonIcon, SunIcon } from "./icons";
 
 export function ThemeToggle() {
   const [dark, setDark] = useState<boolean | null>(null);
@@ -13,7 +14,7 @@ export function ThemeToggle() {
   }
   return (
     <button onClick={toggle} aria-label="Toggle dark mode" className="icon-btn">
-      {dark === null ? "◐" : dark ? "☀️" : "🌙"}
+      {dark ? <SunIcon /> : <MoonIcon />}
     </button>
   );
 }

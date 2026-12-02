@@ -33,10 +33,10 @@ export default async function EditItemPage({ params }: { params: Promise<{ game:
   return (
     <Page>
       <Link href={`/admin?game=${game}`} className="text-sm font-bold underline">← {meta.name}</Link>
-      <h1 className="mb-5 mt-2 font-display text-3xl font-extrabold">{isNew ? `New ${meta.contentLabel.toLowerCase()}` : `Edit ${meta.contentLabel.toLowerCase()}`}</h1>
+      <h1 className="mb-5 mt-2 font-display text-3xl font-bold">{isNew ? `New ${meta.contentLabel.toLowerCase()}` : `Edit ${meta.contentLabel.toLowerCase()}`}</h1>
       <ItemForm game={game} isNew={isNew} fields={server.fields} row={row} />
       {!isNew && (
-        <form action={deleteItem} className="mt-8 border-t-2 border-dashed border-ink/20 pt-4">
+        <form action={deleteItem} className="mt-8 border-t border-line pt-4">
           <input type="hidden" name="game" value={game} />
           <input type="hidden" name="id" value={id} />
           <p className="mb-2 text-sm text-muted">Prefer switching it “Off” — past puzzles that used this item will stop loading for late players if you delete it.</p>

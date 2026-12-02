@@ -9,8 +9,8 @@ export default function PrivacyPage() {
   const n = siteConfig.name;
   return (
     <Page>
-      <article className="chunky space-y-4 p-6 leading-relaxed [&_h2]:mt-6 [&_h2]:font-display [&_h2]:text-xl [&_h2]:font-extrabold">
-        <h1 className="font-display text-3xl font-extrabold">Privacy policy</h1>
+      <article className="chunky space-y-4 p-6 leading-relaxed [&_h2]:mt-6 [&_h2]:font-display [&_h2]:text-xl [&_h2]:font-bold">
+        <h1 className="font-display text-3xl font-bold">Privacy policy</h1>
         <p className="text-sm text-muted">Last updated: December 1, 2026</p>
         <p>{n} is a set of free daily games. This page explains what data we collect and why.</p>
 

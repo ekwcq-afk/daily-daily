@@ -38,7 +38,7 @@ export function AdSlot({ placement, className = "" }: { placement: Placement; cl
 
   if (!clientId || !slot) {
     return (
-      <div aria-hidden className={`grid place-items-center rounded-xl border-2 border-dashed border-ink/25 text-xs font-bold uppercase tracking-widest text-muted/70 ${sizes[placement]} ${className}`}>
+      <div aria-hidden className={`grid place-items-center rounded-xl border border-dashed border-line text-xs font-bold uppercase tracking-widest text-muted/70 ${sizes[placement]} ${className}`}>
         Ad · {placement}
       </div>
     );

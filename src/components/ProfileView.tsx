@@ -7,7 +7,7 @@ import { puzzleNumberForDate } from "@/lib/date";
 function Big({ v, l }: { v: string | number; l: string }) {
   return (
     <div className="text-center">
-      <div className="font-display text-3xl font-extrabold tabular-nums">{v}</div>
+      <div className="font-display text-3xl font-bold tabular-nums">{v}</div>
       <div className="text-[11px] font-bold uppercase leading-tight text-muted">{l}</div>
     </div>
   );
@@ -18,20 +18,20 @@ export function ProfileView({ profile, stats }: { profile: PublicProfile; stats:
     <div className="space-y-5">
       <div className="chunky flex items-center gap-4 p-5">
         {profile.avatar_url ? (
-          <img src={profile.avatar_url} alt="" referrerPolicy="no-referrer" className="h-16 w-16 rounded-full border-2 border-ink object-cover" />
+          <img src={profile.avatar_url} alt="" referrerPolicy="no-referrer" className="h-16 w-16 rounded-full border border-line object-cover" />
         ) : (
-          <div className="grid h-16 w-16 place-items-center rounded-full border-2 border-ink bg-close font-display text-3xl font-extrabold text-onbright">
+          <div className="grid h-16 w-16 place-items-center rounded-full border border-line bg-close font-display text-3xl font-bold text-onbright">
             {profile.username[0].toUpperCase()}
           </div>
         )}
         <div className="min-w-0">
-          <h1 className="truncate font-display text-2xl font-extrabold">{profile.display_name || profile.username}</h1>
+          <h1 className="truncate font-display text-2xl font-bold">{profile.display_name || profile.username}</h1>
           <div className="font-semibold text-muted">@{profile.username}</div>
         </div>
       </div>
 
       <section className="chunky bg-close p-5 text-onbright">
-        <h2 className="mb-3 font-display text-lg font-extrabold">All games</h2>
+        <h2 className="mb-3 font-display text-lg font-bold">All games</h2>
         <div className="grid grid-cols-4 gap-2">
           <Big v={stats.overall.played} l="Played" />
           <Big v={`${stats.overall.winPct}%`} l="Win %" />
@@ -45,7 +45,7 @@ export function ProfileView({ profile, stats }: { profile: PublicProfile; stats:
         const max = Math.max(1, ...Object.values(s?.distribution ?? {}));
         return (
           <section key={g.slug} className="chunky overflow-hidden">
-            <div className={`bg-gradient-to-r ${g.gradient} px-5 py-3 font-display text-xl font-extrabold text-white`}>
+            <div className={`bg-gradient-to-r ${g.gradient} px-5 py-3 font-display text-xl font-bold text-white`}>
               {g.emoji} {g.name}
             </div>
             {s ? (
@@ -79,7 +79,7 @@ export function ProfileView({ profile, stats }: { profile: PublicProfile; stats:
 
       {stats.recent.length > 0 && (
         <section className="chunky p-5">
-          <h2 className="mb-3 font-display text-lg font-extrabold">Recent games</h2>
+          <h2 className="mb-3 font-display text-lg font-bold">Recent games</h2>
           <ul className="divide-y-2 divide-dashed divide-ink/10 text-sm">
             {stats.recent.map((p) => {
               const g = games.find((x) => x.slug === p.game);

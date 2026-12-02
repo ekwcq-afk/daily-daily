@@ -13,7 +13,7 @@ import { useAuth } from "./AuthProvider";
 function Stat({ value, label }: { value: string | number; label: string }) {
   return (
     <div className="text-center">
-      <div className="font-display text-3xl font-extrabold tabular-nums">{value}</div>
+      <div className="font-display text-3xl font-bold tabular-nums">{value}</div>
       <div className="text-[11px] font-bold uppercase leading-tight text-muted">{label}</div>
     </div>
   );
@@ -73,13 +73,13 @@ export function StatsModal({ open, onClose, game, puzzle, result, share }: Props
             <Stat value={liveStreak(s, today)} label="Current streak" />
             <Stat value={s.maxStreak} label="Max streak" />
           </div>
-          <h3 className="mb-2 text-sm font-extrabold uppercase tracking-wide">{game.distributionLabel ?? "Distribution"}</h3>
+          <h3 className="mb-2 text-sm font-bold uppercase tracking-wide">{game.distributionLabel ?? "Distribution"}</h3>
           <Distribution game={game} stats={s} highlight={result?.bucket} />
         </>
       )}
 
-      <div className={game ? "mt-6 border-t-2 border-dashed border-ink/20 pt-4" : ""}>
-        <h3 className="mb-3 text-sm font-extrabold uppercase tracking-wide">All games</h3>
+      <div className={game ? "mt-6 border-t border-line pt-4" : ""}>
+        <h3 className="mb-3 text-sm font-bold uppercase tracking-wide">All games</h3>
         <div className="grid grid-cols-4 gap-2">
           <Stat value={totals.played} label="Played" />
           <Stat value={totals.played ? Math.round((totals.wins / totals.played) * 100) : 0} label="Win %" />
@@ -105,7 +105,7 @@ export function StatsModal({ open, onClose, game, puzzle, result, share }: Props
       </div>
 
       {result && share && (
-        <div className="mt-6 flex items-center justify-between gap-3 border-t-2 border-dashed border-ink/20 pt-4">
+        <div className="mt-6 flex items-center justify-between gap-3 border-t border-line pt-4">
           <Countdown />
           <ShareButton text={share} />
         </div>

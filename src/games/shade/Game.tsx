@@ -20,7 +20,7 @@ function Slider({ label, value, max, unit, track, onChange }: { label: string; v
         max={max}
         value={value}
         onChange={(e) => onChange(Number(e.target.value))}
-        className="shade-slider h-9 w-full cursor-pointer appearance-none rounded-xl border-2 border-ink"
+        className="shade-slider h-9 w-full cursor-pointer appearance-none rounded-xl border border-line"
         style={{ background: track }}
       />
     </label>
@@ -69,7 +69,7 @@ export default function Shade() {
         </div>
         <div className="chunky bg-card p-4 text-center animate-pop">
           <div className="text-sm font-bold uppercase text-muted">Match</div>
-          <div className="font-display text-5xl font-extrabold">{view.match}%</div>
+          <div className="font-display text-5xl font-bold">{view.match}%</div>
         </div>
         <div className="grid grid-cols-3 gap-2 text-center">
           {[
@@ -79,7 +79,7 @@ export default function Shade() {
           ].map(([k, v]) => (
             <div key={k} className="chunky-sm bg-card px-2 py-2">
               <div className="text-[11px] font-bold uppercase tracking-wide text-muted">{k}</div>
-              <div className="font-display text-lg font-extrabold">{v}</div>
+              <div className="font-display text-lg font-bold">{v}</div>
             </div>
           ))}
         </div>
@@ -92,7 +92,7 @@ export default function Shade() {
       <div className="chunky grid place-items-center gap-4 bg-card px-6 py-14 text-center">
         <div className="text-6xl">👀</div>
         <p className="max-w-xs font-semibold">Today&apos;s color shows for {view.flashMs / 1000} seconds, once. Ready?</p>
-        <button onClick={show} className="chunky-sm press bg-ink px-8 py-4 font-display text-2xl font-extrabold text-paper">Show me</button>
+        <button onClick={show} className="chunky-sm press bg-ink px-8 py-4 font-display text-2xl font-bold text-paper">Show me</button>
       </div>
     );
   }
@@ -100,7 +100,7 @@ export default function Shade() {
   if (phase === "flash") {
     return (
       <div className="chunky relative aspect-square w-full overflow-hidden" style={{ background: hsbCss(view.target) }}>
-        <span className="absolute right-3 top-3 rounded-full bg-black/60 px-3 py-1 font-display font-extrabold tabular-nums text-white">{(left / 1000).toFixed(1)}s</span>
+        <span className="absolute right-3 top-3 rounded-full bg-black/60 px-3 py-1 font-display font-bold tabular-nums text-white">{(left / 1000).toFixed(1)}s</span>
       </div>
     );
   }
@@ -116,7 +116,7 @@ export default function Shade() {
         <Slider label="Saturation" value={c.s} max={100} unit="%" track={satTrack} onChange={(s) => setC({ ...c, s })} />
         <Slider label="Brightness" value={c.b} max={100} unit="%" track={briTrack} onChange={(b) => setC({ ...c, b })} />
       </div>
-      <button onClick={() => submit(c)} disabled={busy} className="chunky-sm press w-full bg-ink py-4 font-display text-xl font-extrabold text-paper disabled:opacity-50">
+      <button onClick={() => submit(c)} disabled={busy} className="chunky-sm press w-full bg-ink py-4 font-display text-xl font-bold text-paper disabled:opacity-50">
         {busy ? "…" : "Lock it in"}
       </button>
       {error && <p className="text-center text-sm font-semibold text-bad">{error}</p>}

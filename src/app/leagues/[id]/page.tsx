@@ -32,12 +32,12 @@ export default async function LeaguePage({ params, searchParams }: { params: Pro
 
   return (
     <Page>
-      <h1 className="font-display text-4xl font-extrabold">{league.name}</h1>
+      <h1 className="font-display text-4xl font-bold">{league.name}</h1>
       <p className="mb-5 text-muted">{memberIds.length} member{memberIds.length === 1 ? "" : "s"}</p>
 
       <div className="chunky mb-6 space-y-3 bg-close p-5 text-onbright">
-        <div className="font-display text-lg font-extrabold">Invite friends</div>
-        <code className="block break-all rounded-lg border-2 border-ink bg-white/70 px-3 py-2 text-sm">{invite}</code>
+        <div className="font-display text-lg font-bold">Invite friends</div>
+        <code className="block break-all rounded-lg border border-line bg-white/70 px-3 py-2 text-sm">{invite}</code>
         <ShareButton text={`Join my ${siteConfig.name} league "${league.name}": ${invite}`} />
       </div>
 

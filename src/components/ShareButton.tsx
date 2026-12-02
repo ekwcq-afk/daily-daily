@@ -10,7 +10,7 @@ export function ShareButton({ text, className = "" }: { text: string; className?
     if (r !== "shared") setTimeout(() => setLabel(null), 2000);
   }
   return (
-    <button onClick={go} className={`chunky press bg-good px-6 py-3 font-display text-lg font-extrabold text-onbright ${className}`}>
+    <button onClick={go} className={`chunky press bg-good px-6 py-3 font-display text-lg font-bold text-onbright ${className}`}>
       {label ?? "Share 📤"}
     </button>
   );

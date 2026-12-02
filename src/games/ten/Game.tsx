@@ -63,11 +63,11 @@ export default function Ten() {
 
   return (
     <div className="space-y-4">
-      <div className="chunky grid place-items-center gap-2 bg-gradient-to-br from-amber-300 via-orange-400 to-rose-400 px-4 py-10 text-onbright">
-        <div className="text-xs font-bold uppercase tracking-widest opacity-80">Target {secs(view.targetMs)}s</div>
-        <div className={`font-display text-7xl font-extrabold tabular-nums transition-opacity duration-300 ${running && hidden ? "opacity-40" : ""}`}>{display}</div>
-        {!running && last !== null && lastTry && <div className="font-display text-xl font-extrabold animate-pop">{signedOff(lastTry.offMs)}</div>}
-        {running && <div className="text-sm font-semibold opacity-80">{hidden ? "Timer hidden. Trust your gut…" : "Watch the rhythm…"}</div>}
+      <div className="chunky grid place-items-center gap-2 px-4 py-12">
+        <div className="text-xs font-medium text-muted">Target {secs(view.targetMs)}s</div>
+        <div className={`font-display text-8xl font-semibold tabular-nums tracking-tighter transition-opacity duration-300 ${running && hidden ? "opacity-40" : ""}`}>{display}</div>
+        {!running && last !== null && lastTry && <div className="font-display text-xl font-bold animate-pop">{signedOff(lastTry.offMs)}</div>}
+        {running && <div className="text-sm text-muted">{hidden ? "Timer hidden. Trust your gut…" : "Watch the rhythm…"}</div>}
       </div>
 
       {canPlay || running ? (
@@ -76,7 +76,7 @@ export default function Ten() {
             e.preventDefault();
             press();
           }}
-          className={`chunky press w-full select-none py-6 font-display text-3xl font-extrabold ${running ? "bg-bad text-white" : "bg-ink text-paper"}`}
+          className={`press w-full select-none rounded-2xl py-5 font-display text-2xl font-semibold ${running ? "bg-bad text-white" : "bg-ink text-paper"}`}
         >
           {running ? "STOP" : view.tries.length ? "Try again" : "Start"}
         </button>
@@ -86,7 +86,7 @@ export default function Ten() {
       <ol className="space-y-2">
         {Array.from({ length: view.maxTries }).map((_, i) => {
           const t = view.tries[i];
-          if (!t) return <li key={i} className="h-12 rounded-xl border-2 border-dashed border-ink/20" />;
+          if (!t) return <li key={i} className="h-12 rounded-xl border border-dashed border-line" />;
           const best = view.bestOffMs === t.offMs;
           return (
             <li key={i} className={`chunky-sm flex h-12 items-center justify-between px-4 font-bold animate-pop ${tone(t.offMs)}`}>

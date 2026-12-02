@@ -31,12 +31,12 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
 
   return (
     <Page wide>
-      <h1 className="mb-1 font-display text-4xl font-extrabold">🛠️ Admin</h1>
+      <h1 className="mb-1 font-display text-4xl font-bold">🛠️ Admin</h1>
       <p className="mb-5 text-sm text-muted">Today is {today} (puzzle #{puzzleNumberForDate(today)}). Each day&apos;s puzzle is pinned the first time anyone loads it, so edits only affect future days.</p>
 
       <div className="mb-5 grid grid-cols-3 gap-2">
         {games.map((g) => (
-          <Link key={g.slug} href={`/admin?game=${g.slug}`} className={`chunky-sm press px-2 py-2 text-center font-display text-sm font-extrabold ${g.slug === game.slug ? `bg-gradient-to-r ${g.gradient} text-white` : "bg-card"}`}>
+          <Link key={g.slug} href={`/admin?game=${g.slug}`} className={`chunky-sm press px-2 py-2 text-center font-display text-sm font-bold ${g.slug === game.slug ? `bg-gradient-to-r ${g.gradient} text-white` : "bg-card"}`}>
             {g.emoji} {g.name}
           </Link>
         ))}
@@ -55,7 +55,7 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
         <span>{(items ?? []).filter((i) => i.active).length} active</span>
         <span className={neverUsed < 7 ? "text-bad" : ""}>{neverUsed} never used{neverUsed < 7 && " — add more soon!"}</span>
       </div>
-      {sp.saved && <p className="mb-3 rounded-lg border-2 border-ink bg-good/30 px-3 py-2 text-sm font-bold">Saved {sp.saved} ✓</p>}
+      {sp.saved && <p className="mb-3 rounded-lg border border-line bg-good/30 px-3 py-2 text-sm font-bold">Saved {sp.saved} ✓</p>}
 
       {!items?.length ? (
         <form action={importSeed} className="chunky p-6 text-center">
@@ -77,7 +77,7 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
                 <input type="hidden" name="game" value={game.slug} />
                 <input type="hidden" name="id" value={i.id} />
                 <input type="hidden" name="active" value={String(i.active)} />
-                <button className="rounded-md border-2 border-ink px-2 text-xs font-bold">{i.active ? "Active" : "Off"}</button>
+                <button className="rounded-md border border-line px-2 text-xs font-bold">{i.active ? "Active" : "Off"}</button>
               </form>
             </li>
           ))}

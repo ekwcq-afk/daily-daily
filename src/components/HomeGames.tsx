@@ -7,6 +7,8 @@ import { useDayIndex, useStorageVersion } from "@/lib/hooks";
 import { AdSlot } from "./AdSlot";
 import { Countdown } from "./Countdown";
 import { StatsModal } from "./StatsModal";
+import { GameIcon } from "./GameIcon";
+import { ArrowIcon, CheckIcon, FlameIcon } from "./icons";
 
 export function HomeGames() {
   const day = useDayIndex();
@@ -23,45 +25,55 @@ export function HomeGames() {
   }, [puzzle, v]);
 
   const finished = Object.values(done).filter(Boolean).length;
+  const pct = games.length ? (finished / games.length) * 100 : 0;
 
   return (
     <>
-      <button onClick={() => setStatsOpen(true)} className="chunky press mb-5 flex w-full items-center justify-between bg-close px-4 py-3 text-left text-onbright">
-        <span>
-          <span className="block font-display text-2xl font-extrabold">🔥 {streak.current}-day streak</span>
-          <span className="text-sm font-semibold">
-            {finished === games.length ? "All done today. See you tomorrow!" : `${finished}/${games.length} played today — finish all ${games.length} to keep it alive`}
-          </span>
-        </span>
-        <span className="font-display text-sm font-extrabold">Stats →</span>
+      <button onClick={() => setStatsOpen(true)} className="chunky press mb-6 block w-full px-5 py-4 text-left">
+        <div className="flex items-center justify-between">
+          <div className="flex items-center gap-3">
+            <span className={`grid h-10 w-10 place-items-center rounded-full ${streak.current ? "bg-orange-500/10 text-orange-500" : "bg-ink/[0.05] text-muted"}`}>
+              <FlameIcon />
+            </span>
+            <div>
+              <div className="font-display text-lg font-semibold tabular-nums">{streak.current}-day streak</div>
+              <div className="text-sm text-muted">
+                {finished === games.length ? "All done today. See you tomorrow." : `${finished} of ${games.length} played today`}
+              </div>
+            </div>
+          </div>
+          <span className="text-sm font-medium text-muted">Stats</span>
+        </div>
+        <div className="mt-4 h-1.5 overflow-hidden rounded-full bg-ink/[0.06]">
+          <div className="h-full rounded-full bg-ink transition-all duration-500" style={{ width: `${pct}%` }} />
+        </div>
       </button>
 
-      <div className="space-y-4">
+      <div className="space-y-3">
         {games.map((g, i) => (
           <Fragment key={g.slug}>
-            <Link href={`/${g.slug}`} className="chunky press group block overflow-hidden">
-              <div className={`flex items-center gap-4 bg-gradient-to-r ${g.gradient} px-5 py-5 text-white`}>
-                <span className="text-5xl drop-shadow-[2px_2px_0_rgba(0,0,0,0.35)] transition-transform group-hover:-rotate-6 group-hover:scale-110">{g.emoji}</span>
-                <div className="min-w-0 flex-1">
-                  <div className="font-display text-3xl font-extrabold leading-none drop-shadow-[2px_2px_0_rgba(0,0,0,0.25)]">{g.name}</div>
-                  <div className="mt-1 text-sm font-semibold opacity-95">{g.tagline}</div>
-                </div>
+            <Link href={`/${g.slug}`} className="chunky press group flex items-center gap-4 px-4 py-4">
+              <GameIcon game={g} size={52} />
+              <div className="min-w-0 flex-1">
+                <div className="font-display text-lg font-semibold leading-tight">{g.name}</div>
+                <div className="mt-0.5 truncate text-sm text-muted">{done[g.slug] ?? g.tagline}</div>
               </div>
-              <div className="flex items-center justify-between px-5 py-3">
-                <span className="text-sm font-bold text-muted">{puzzle ? `Puzzle #${puzzle}` : "Today's puzzle"}</span>
-                {done[g.slug] ? (
-                  <span className="rounded-full border-2 border-ink bg-good px-3 py-0.5 text-sm font-extrabold text-onbright">✓ Played · {done[g.slug]!.match(/(\d+|X)\/\d+/)?.[0]}</span>
-                ) : (
-                  <span className="rounded-full bg-ink px-4 py-1 font-display text-sm font-extrabold text-paper">Play →</span>
-                )}
-              </div>
+              {done[g.slug] ? (
+                <span className="grid h-8 w-8 place-items-center rounded-full bg-good/15 text-good" aria-label="Played">
+                  <CheckIcon className="h-4 w-4" />
+                </span>
+              ) : (
+                <span className="flex items-center gap-1 rounded-full bg-ink px-3.5 py-1.5 text-sm font-semibold text-paper transition-transform group-hover:translate-x-0.5">
+                  Play <ArrowIcon className="h-3.5 w-3.5" />
+                </span>
+              )}
             </Link>
-            {i < games.length - 1 && <AdSlot placement="home" />}
+            {i === 1 && <AdSlot placement="home" />}
           </Fragment>
         ))}
       </div>
 
-      <Countdown className="mt-8" />
+      <Countdown className="mt-10" />
       <StatsModal open={statsOpen} onClose={() => setStatsOpen(false)} puzzle={puzzle ?? undefined} />
     </>
   );
