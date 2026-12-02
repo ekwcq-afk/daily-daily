@@ -42,6 +42,11 @@ check("startups.json", { id: "string", name: "string", aliases: "array", hq: "st
   if (s.oneLiner.toLowerCase().includes(s.name.toLowerCase())) fail(f, s, "oneLiner gives away the name");
 });
 
+check("ten.json", { id: "string", targetMs: "number" });
+check("shades.json", { id: "string", h: "number", s: "number", b: "number" }, (c, f) => {
+  if (c.h < 0 || c.h > 360 || c.s < 0 || c.s > 100 || c.b < 0 || c.b > 100) fail(f, c, "h 0–360, s/b 0–100");
+});
+
 if (problems) {
   console.error(`\n${problems} problem(s)`);
   process.exit(1);

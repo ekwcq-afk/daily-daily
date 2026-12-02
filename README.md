@@ -1,12 +1,14 @@
 # Daily Deal 🎲
 
-Three Wordle-style daily games under one brand, with accounts, leaderboards and friend leagues.
+Wordle-style daily games under one brand, with accounts, leaderboards and friend leagues.
 
 | Game | Path | What you do |
 |---|---|---|
 | 🏡 **Pricele** | `/pricele` | Guess a real home's price range (100k tiers) in 5 tries |
 | 🎤 **Who Said It** | `/who-said-it` | 5 quotes a day: real CEO or AI made it up? |
 | 🦄 **Unicorn** | `/unicorn` | Name the startup from its clues in 6 tries |
+| ⏱️ **10.00** | `/ten` | Stop a hidden timer at exactly 10 seconds, 3 tries, shares as "+0.07s" |
+| 🎨 **Shade** | `/shade` | A color flashes for 2 seconds; rebuild it with sliders, scored by % match |
 
 **Stack:** Next.js 15 (App Router) + TypeScript + Tailwind v4 + Supabase (Auth + Postgres), deployed on Vercel.
 
