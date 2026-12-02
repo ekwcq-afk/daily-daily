@@ -96,7 +96,7 @@ export default function Pricele() {
           if (!r) return <li key={i} className="h-12 rounded-xl border border-dashed border-line" />;
           return (
             <li key={i} className={`chunky-sm flex h-12 items-center justify-between px-3 font-bold animate-pop ${toneCls[r.tone]}`}>
-              <span className="font-display text-lg">{tierLabel(r.guess, view.currency)}</span>
+              <span className="font-display text-lg">{tierLabel(r.guess)}</span>
               <span className="text-sm">{directionText[r.direction]}</span>
             </li>
           );
@@ -106,7 +106,8 @@ export default function Pricele() {
       {view.answer !== null && (
         <div className="chunky bg-card p-4 text-center animate-pop">
           <div className="text-sm font-bold uppercase text-muted">Sold in the range</div>
-          <div className="font-display text-4xl font-bold">{tierLabel(view.answer, view.currency)}</div>
+          <div className="font-display text-4xl font-bold">{tierLabel(view.answer)}</div>
+          {view.localRange && <div className="mt-1 text-sm text-muted">≈ {view.localRange} in local currency</div>}
         </div>
       )}
 
@@ -127,7 +128,7 @@ export default function Pricele() {
                     picked === t ? "border-ink bg-ink text-paper" : ruledOut ? "border-transparent text-muted/40 line-through" : "border-line bg-card hover:border-ink/40"
                   }`}
                 >
-                  {tierLabel(t, view.currency)}
+                  {tierLabel(t)}
                 </button>
               );
             })}
@@ -137,7 +138,7 @@ export default function Pricele() {
             disabled={busy || picked === null}
             className="chunky-sm press w-full bg-ink py-3 font-display text-lg font-bold text-paper disabled:opacity-50"
           >
-            {busy ? "…" : picked === null ? "Pick a price range" : `Guess ${tierLabel(picked, view.currency)}`}
+            {busy ? "…" : picked === null ? "Pick a price range" : `Guess ${tierLabel(picked)}`}
           </button>
         </div>
       )}

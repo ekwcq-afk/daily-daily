@@ -1,13 +1,15 @@
 import "server-only";
 import type { GameServer } from "../types";
 import type { Listing, PriceleView, Tone } from "./types";
-import { TIER_COUNT, tierOf } from "./tiers";
+import { TIER_COUNT, localRangeLabel, tierOf } from "./tiers";
+import { USD_PER } from "./fx";
 import seed from "@data/listings.json";
 
 const MAX = 5;
 const EMOJI: Record<Tone, string> = { good: "🟩", close: "🟨", bad: "🟥" };
 
 const currencyOf = (l: Listing) => (typeof l.currency === "string" && l.currency ? l.currency.toUpperCase() : "USD");
+const usdOf = (l: Listing) => (typeof l.priceUsd === "number" && l.priceUsd > 0 ? l.priceUsd : Number(l.price) * (USD_PER[currencyOf(l)] ?? 1));
 const locationOf = (l: Listing) => l.location || [l.city, l.state].filter(Boolean).join(", ") || "Somewhere";
 
 /** Clue cards, revealed one per miss. Location is always shown, so it isn't one of them. */
@@ -29,14 +31,14 @@ export const priceleServer: GameServer<number, PriceleView, Listing> = {
   slug: "pricele",
   itemsPerDay: 1,
   seed: seed as Listing[],
-  titleOf: (l) => `${locationOf(l)} — ${currencyOf(l)} ${Number(l.price).toLocaleString("en-US")}${l.photos?.length ? "" : " · ⚠️ no photo"}`,
+  titleOf: (l) => `${locationOf(l)} — ${currencyOf(l)} ${Number(l.price).toLocaleString("en-US")} (≈ $${Math.round(usdOf(l) / 1000)}k)${l.photos?.length ? "" : " · ⚠️ no photo"}`,
   // A listing without a photo is imported switched off; add a photo in the editor, then switch it on.
   isPlayable: (l) => Array.isArray(l.photos) && l.photos.length > 0,
   fields: [
     { name: "location", label: "Location (shown)", type: "text", required: true, help: "Area only, e.g. \"Tampines, Singapore\" or \"Leeds (LS6), England\". Never a street or unit number." },
     { name: "country", label: "Country code", type: "text", help: "SG, GB, US…" },
-    { name: "currency", label: "Currency", type: "text", required: true, help: "SGD, GBP, USD… Tiers are 100k steps in this currency." },
-    { name: "price", label: "Sale price", type: "number", required: true, help: "Exact price. Players only ever see its 100k tier." },
+    { name: "currency", label: "Currency", type: "text", required: true, help: "Currency of the price: SGD, GBP, EUR, JPY, AED, AUD, TWD, USD… Players guess in USD (converted automatically)." },
+    { name: "price", label: "Sale price", type: "number", required: true, help: "Exact price in local currency. Players only ever see its $100k range." },
     { name: "details", label: "Clues", type: "list", required: true, help: "One per line as \"Label: value\", e.g. \"Floor area: 92 m²\". Revealed one per wrong guess." },
     { name: "photos", label: "Photo URLs", type: "list", required: true, help: "One URL per line, best photo first. Only photos you're allowed to use (your own, licensed, or CC with credit)." },
     { name: "photoCredit", label: "Photo credit", type: "text", help: "Required for Creative Commons photos, e.g. \"Photo: Jane Doe, CC BY-SA 4.0, via Wikimedia Commons\"." },
@@ -56,7 +58,7 @@ export const priceleServer: GameServer<number, PriceleView, Listing> = {
   },
 
   evaluate([listing], guesses) {
-    const answer = tierOf(listing.price);
+    const answer = tierOf(usdOf(listing));
     const rows: PriceleView["rows"] = [];
     let won = false;
     for (const g of guesses) {
@@ -76,7 +78,6 @@ export const priceleServer: GameServer<number, PriceleView, Listing> = {
 
     const view: PriceleView = {
       maxGuesses: MAX,
-      currency,
       location: locationOf(listing),
       photos: photos.slice(0, shownPhotos),
       totalPhotos: photos.length,
@@ -86,6 +87,7 @@ export const priceleServer: GameServer<number, PriceleView, Listing> = {
       hiddenDetails: allDetails.length - shownDetails,
       rows,
       answer: finished ? answer : null,
+      localRange: finished ? localRangeLabel(answer, currency, USD_PER[currency] ?? 0) : null,
     };
     if (!finished) return { view, result: null };
     const n = rows.length;

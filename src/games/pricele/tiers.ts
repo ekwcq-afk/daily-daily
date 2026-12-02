@@ -1,6 +1,6 @@
 /** Price tiers, shared by the server (scoring) and the client (labels). No answers here. */
 
-/** Width of one tier in the listing's own currency: 0–100k, 100k–200k, … */
+/** Width of one tier in US dollars: $0–100k, $100k–200k, … (every country is guessed in USD). */
 export const TIER_SIZE = 100_000;
 /** Number of tiers on the board. The last one is open-ended ("3M+"). */
 export const TIER_COUNT = 31;
@@ -17,10 +17,22 @@ function short(n: number) {
   return String(n);
 }
 
-/** Full label, e.g. "£300k–400k" or "S$3M+". */
-export function tierLabel(tier: number, currency: string) {
-  const sym = currencySymbol(currency);
+/** USD tier label, e.g. "$300k–400k" or "$3M+". */
+export function tierLabel(tier: number) {
   const lo = tier * TIER_SIZE;
+  if (tier >= TIER_COUNT - 1) return `$${short(lo)}+`;
+  return `$${short(lo)}–${short(lo + TIER_SIZE)}`;
+}
+
+/** The same USD tier in local money, e.g. "¥75M–90M" (rounded, never the exact price). */
+export function localRangeLabel(tier: number, currency: string, usdPerUnit: number) {
+  if (currency === "USD" || !usdPerUnit) return null;
+  const sym = currencySymbol(currency);
+  const round = (n: number) => {
+    const mag = 10 ** Math.max(0, Math.floor(Math.log10(Math.max(n, 1))) - 1);
+    return Math.round(n / mag) * mag;
+  };
+  const lo = round((tier * TIER_SIZE) / usdPerUnit);
   if (tier >= TIER_COUNT - 1) return `${sym}${short(lo)}+`;
-  return `${sym}${short(lo)}–${short(lo + TIER_SIZE)}`;
+  return `${sym}${short(lo)}–${short(round((tier * TIER_SIZE + TIER_SIZE) / usdPerUnit))}`;
 }

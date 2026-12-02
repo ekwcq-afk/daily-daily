@@ -12,8 +12,10 @@ export interface Listing {
   country?: string;
   /** ISO currency of `price`, e.g. SGD, GBP. Defaults to USD. */
   currency?: string;
-  /** Exact sale price. Server-only: players only ever see the tier. */
+  /** Exact sale price in `currency`. Server-only: players only ever see the tier. */
   price: number;
+  /** Optional USD value (e.g. converted at the sale date). Otherwise converted with fx.ts. */
+  priceUsd?: number;
   /** "Label: value" lines, revealed one per miss, e.g. "Flat type: 4 ROOM". */
   details?: string[];
   photos: string[];
@@ -37,7 +39,6 @@ export type Tone = "good" | "close" | "bad";
 
 export interface PriceleView {
   maxGuesses: number;
-  currency: string;
   location: string;
   photos: string[];
   totalPhotos: number;
@@ -50,6 +51,8 @@ export interface PriceleView {
    * without saying which side (with a direction it would give the answer away).
    */
   rows: { guess: number; direction: "higher" | "lower" | "exact" | "near"; tone: Tone }[];
-  /** Answer tier, only once the round is over. The exact price is never sent. */
+  /** Answer tier (USD), only once the round is over. The exact price is never sent. */
   answer: number | null;
+  /** The answer tier in local money, e.g. "¥75M–90M" (only when finished, null for USD). */
+  localRange: string | null;
 }
