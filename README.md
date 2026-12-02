@@ -96,10 +96,14 @@ src/
 **Authentication → Emails → Templates.** In both **Magic Link** and **Confirm signup**, change the link to:
 
 ```html
-<a href="{{ .RedirectTo }}&token_hash={{ .TokenHash }}&type=email">Sign in to Daily Deal</a>
+<p>Your Daily Deal sign-in code:</p>
+<p style="font-size:28px;font-weight:600;letter-spacing:6px">{{ .Token }}</p>
+<p>Type it on the sign-in page, or <a href="{{ .RedirectTo }}&token_hash={{ .TokenHash }}&type=email">tap here to sign in</a>.</p>
 ```
 
-With this link, sign-in works even if the email is opened on another device, and the player returns to the page they started from (e.g. a league invite).
+The code signs the player in in the same browser they started from. That matters on phones, where a
+tapped link often opens inside the mail app's own browser, so the player seems signed out back in
+Safari/Chrome. The link still works too, even on another device.
 
 > ⚠️ **Email delivery on the free tier:** Supabase's built-in email server only sends to your own team's addresses and is heavily rate-limited, so it's for testing only. Before launch, set up custom SMTP under **Authentication → Emails → SMTP Settings**. [Resend](https://resend.com) has a free tier (3,000 emails/month). It needs a domain you own (see §6). Google sign-in doesn't depend on email, so it works from day one.
 
