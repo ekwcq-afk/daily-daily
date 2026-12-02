@@ -8,6 +8,7 @@ import { useAuth } from "./AuthProvider";
 import { Avatar } from "./UserMenu";
 import { GameIcon } from "./GameIcon";
 import { FlameIcon } from "./icons";
+import { ThemeToggle } from "./ThemeToggle";
 
 /**
  * A quick look at your progress for signed-in players: streak, today's games,
@@ -114,6 +115,10 @@ export function StatsCard({ onClose }: { onClose: () => void }) {
         </div>
       </div>
 
+      <div className="flex items-center justify-between border-t border-line pt-3 text-sm sm:hidden">
+        <span className="font-medium">Theme</span>
+        <ThemeToggle />
+      </div>
       <div className="flex items-center justify-between border-t border-line pt-3 text-sm">
         <div className="flex gap-4">
           <Link href="/leaderboard" onClick={onClose} className="font-medium text-muted hover:text-ink">Leaderboards</Link>

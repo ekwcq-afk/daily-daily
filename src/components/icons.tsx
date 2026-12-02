@@ -35,6 +35,9 @@ export const ArrowIcon = ({ className }: P) => (
 export const CheckIcon = ({ className }: P) => (
   <svg {...base(className)}><path d="m5 12.5 4.5 4.5L19 7.5" /></svg>
 );
+export const UserIcon = ({ className }: P) => (
+  <svg {...base(className)}><circle cx="12" cy="8" r="3.2" /><path d="M5.5 19.2a6.5 6.5 0 0 1 13 0" /></svg>
+);
 export const FlameIcon = ({ className }: P) => (
   <svg {...base(className)}><path d="M12 21a6 6 0 0 0 6-6c0-3.5-2.5-5.5-3.5-8.5-.5 2-1.5 3-2.5 3.5C12 7 11 4.5 9 3c.5 3-3 5.5-3 10a6 6 0 0 0 6 8Z" /></svg>
 );

@@ -104,7 +104,7 @@ export function BoardView({ game, board, rows, basePath, meId }: Props) {
 
 export function parseBoardParams(sp: Record<string, string | string[] | undefined>) {
   const raw = typeof sp.game === "string" ? sp.game : "";
-  const g = raw === ALL_GAMES || games.some((x) => x.slug === raw) ? raw : games[0].slug;
+  const g = raw === ALL_GAMES || games.some((x) => x.slug === raw) ? raw : ALL_GAMES;
   const b = (BOARDS.find((x) => x.id === sp.board)?.id ?? "today") as Board;
   return { game: g, board: b };
 }

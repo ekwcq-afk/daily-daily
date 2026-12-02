@@ -1,7 +1,10 @@
 "use client";
 /* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
+import { useEffect, useRef, useState } from "react";
 import { useAuth } from "./AuthProvider";
+import { ThemeToggle } from "./ThemeToggle";
+import { UserIcon } from "./icons";
 
 export function Avatar({ url, name, size = 32 }: { url?: string | null; name?: string | null; size?: number }) {
   const letter = (name ?? "?").slice(0, 1).toUpperCase();
@@ -14,15 +17,57 @@ export function Avatar({ url, name, size = 32 }: { url?: string | null; name?: s
   );
 }
 
+/** Theme and sign-in, only on small screens, so the game name has room. */
+function PhoneMenu() {
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const onDown = (e: PointerEvent) => {
+      if (ref.current && !ref.current.contains(e.target as Node)) setOpen(false);
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpen(false);
+    };
+    document.addEventListener("pointerdown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("pointerdown", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [open]);
+  return (
+    <div ref={ref} className="relative sm:hidden">
+      <button type="button" onClick={() => setOpen((v) => !v)} aria-label="Theme and sign in" aria-expanded={open} className="icon-btn">
+        <UserIcon />
+      </button>
+      {open && (
+        <div className="chunky absolute right-0 top-full z-40 mt-2 w-44 space-y-1 p-2 text-left shadow-[var(--shadow-lift)]">
+          <div className="flex items-center justify-between px-1.5 py-1">
+            <span className="text-sm font-medium">Theme</span>
+            <ThemeToggle />
+          </div>
+          <Link href="/login" className="block rounded-lg px-1.5 py-2 text-sm font-semibold hover:bg-ink/[0.05]">
+            Sign in
+          </Link>
+        </div>
+      )}
+    </div>
+  );
+}
+
 export function UserMenu({ onOpen, open }: { onOpen?: () => void; open?: boolean }) {
   const { enabled, loading, user, profile } = useAuth();
   if (!enabled) return null;
   if (loading) return <span className="icon-btn opacity-40">·</span>;
   if (!user)
     return (
-      <Link href="/login" className="press rounded-full bg-ink px-3.5 py-1.5 text-sm font-semibold text-paper">
-        Sign in
-      </Link>
+      <>
+        <Link href="/login" className="press hidden rounded-full bg-ink px-3.5 py-1.5 text-sm font-semibold text-paper sm:inline-block">
+          Sign in
+        </Link>
+        <PhoneMenu />
+      </>
     );
   if (onOpen)
     return (
