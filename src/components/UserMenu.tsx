@@ -14,15 +14,21 @@ export function Avatar({ url, name, size = 32 }: { url?: string | null; name?: s
   );
 }
 
-export function UserMenu() {
+export function UserMenu({ onOpen, open }: { onOpen?: () => void; open?: boolean }) {
   const { enabled, loading, user, profile } = useAuth();
   if (!enabled) return null;
   if (loading) return <span className="icon-btn opacity-40">·</span>;
   if (!user)
     return (
-      <Link href="/login" className="chunky-sm press bg-ink px-3 py-1.5 text-sm font-bold text-paper">
+      <Link href="/login" className="press rounded-full bg-ink px-3.5 py-1.5 text-sm font-semibold text-paper">
         Sign in
       </Link>
+    );
+  if (onOpen)
+    return (
+      <button onClick={onOpen} aria-label="Your stats and profile" aria-expanded={open} className={`shrink-0 rounded-full transition ${open ? "ring-2 ring-ink/20 ring-offset-2 ring-offset-paper" : ""}`}>
+        <Avatar url={profile?.avatar_url} name={profile?.username ?? user.email} />
+      </button>
     );
   return (
     <Link href="/profile" aria-label="Your profile" className="shrink-0">

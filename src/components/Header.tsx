@@ -1,8 +1,11 @@
 "use client";
 import Link from "next/link";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { siteConfig } from "@config";
 import { ThemeToggle } from "./ThemeToggle";
 import { UserMenu } from "./UserMenu";
+import { StatsCard } from "./StatsCard";
+import { useAuth } from "./AuthProvider";
 import { ChartIcon, HelpIcon, TrophyIcon } from "./icons";
 
 interface Props {
@@ -14,10 +17,42 @@ interface Props {
 }
 
 export function Header({ title, subtitle, onHelp, onStats }: Props) {
+  const { user } = useAuth();
+  // Stats card for signed-in players: hover the logo (mouse) or tap the avatar.
+  const [card, setCard] = useState<null | "logo" | "avatar">(null);
+  const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
+  const wrap = useRef<HTMLDivElement>(null);
+  const close = useCallback(() => setCard(null), []);
+  const hoverOpen = () => {
+    if (!user || !window.matchMedia("(hover: hover)").matches) return;
+    clearTimeout(timer.current);
+    timer.current = setTimeout(() => setCard((c) => c ?? "logo"), 180);
+  };
+  const hoverClose = () => {
+    clearTimeout(timer.current);
+    timer.current = setTimeout(() => setCard((c) => (c === "logo" ? null : c)), 220);
+  };
+  useEffect(() => {
+    if (!card) return;
+    const onDown = (e: PointerEvent) => { if (wrap.current && !wrap.current.contains(e.target as Node)) setCard(null); };
+    document.addEventListener("pointerdown", onDown);
+    return () => document.removeEventListener("pointerdown", onDown);
+  }, [card]);
+  useEffect(() => () => clearTimeout(timer.current), []);
+
   return (
     <header className="sticky top-0 z-30 border-b border-line bg-paper/75 backdrop-blur-xl backdrop-saturate-150">
-      <div className="mx-auto flex h-14 max-w-xl items-center gap-2 px-3">
-        <Link href="/" className="flex shrink-0 items-center gap-2 font-display text-[17px] font-semibold" aria-label={`${siteConfig.name} home`}>
+      <div ref={wrap} className="relative mx-auto flex h-14 max-w-xl items-center gap-2 px-3">
+        {card && (
+          <div
+            className={`absolute top-full z-40 mt-2 ${card === "logo" ? "left-3" : "right-3"}`}
+            onMouseEnter={() => clearTimeout(timer.current)}
+            onMouseLeave={card === "logo" ? hoverClose : undefined}
+          >
+            <StatsCard onClose={close} />
+          </div>
+        )}
+        <Link href="/" onMouseEnter={hoverOpen} onMouseLeave={hoverClose} className="flex shrink-0 items-center gap-2 font-display text-[17px] font-semibold" aria-label={`${siteConfig.name} home`}>
           <span className="grid h-7 w-7 place-items-center rounded-lg bg-ink text-[13px] font-bold text-paper">D</span>
           <span className={title ? "hidden sm:inline" : ""}>{siteConfig.name}</span>
         </Link>
@@ -38,7 +73,7 @@ export function Header({ title, subtitle, onHelp, onStats }: Props) {
           )}
           <Link href="/leaderboard" aria-label="Leaderboards" className="icon-btn"><TrophyIcon /></Link>
           <ThemeToggle />
-          <UserMenu />
+          <UserMenu open={card === "avatar"} onOpen={user ? () => setCard((c) => (c === "avatar" ? null : "avatar")) : undefined} />
         </nav>
       </div>
     </header>
