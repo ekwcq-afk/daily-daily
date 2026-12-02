@@ -12,7 +12,7 @@ import { importSeed, toggleActive } from "./actions";
 export const metadata: Metadata = { title: "Admin", robots: { index: false } };
 export const dynamic = "force-dynamic";
 
-async function AdminPageInner({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
+export default async function AdminPage({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
   const access = await adminPageAccess();
   if (!access.ok) return <NoAccess reason={access.reason} />;
   const { db } = access;
@@ -94,22 +94,4 @@ async function AdminPageInner({ searchParams }: { searchParams: Promise<Record<s
       )}
     </Page>
   );
-}
-
-/** Runs the page body here so a crash shows its real message instead of a hidden production error. */
-export default async function AdminPage(props: { searchParams: Promise<Record<string, string | undefined>> }) {
-  try {
-    return await AdminPageInner(props);
-  } catch (e) {
-    if (e && typeof e === "object" && "digest" in e && String((e as { digest: unknown }).digest).startsWith("NEXT_")) throw e; // redirects / notFound
-    const err = e as Error;
-    console.error("AdminPage", e);
-    return (
-      <main className="mx-auto max-w-md px-4 py-16 text-center">
-        <h1 className="font-display text-2xl font-semibold">This page hit an error</h1>
-        <p className="mt-4 break-words font-mono text-xs text-muted">{err?.name}: {err?.message}</p>
-        <pre className="mt-3 whitespace-pre-wrap break-words text-left font-mono text-[10px] text-muted">{(err?.stack ?? "").split("\n").slice(1, 6).join("\n")}</pre>
-      </main>
-    );
-  }
 }
