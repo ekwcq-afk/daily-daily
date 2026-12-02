@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { siteConfig } from "@config";
 import { Page } from "@/components/Page";
 
-export const metadata: Metadata = { title: "Privacy policy" };
+export const metadata: Metadata = { alternates: { canonical: "/privacy" }, title: "Privacy policy" };
 
 // TODO: have this reviewed before launch — it's a sensible starting point, not legal advice.
 export default function PrivacyPage() {

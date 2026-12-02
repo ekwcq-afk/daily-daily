@@ -11,8 +11,10 @@ const body = Inter({ subsets: ["latin"], variable: "--font-body-face", display: 
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
-  title: { default: `${siteConfig.name} — daily games`, template: `%s · ${siteConfig.name}` },
-  description: siteConfig.tagline,
+  title: { default: `${siteConfig.name}: free daily games`, template: `%s · ${siteConfig.name}` },
+  description: "Ten quick daily games, free and about a minute each: skill games like On the Dot, Shade, Sweet Spot and Balance, plus trivia like Who Said It, Ranked and How Old? A new set every day.",
+  alternates: { canonical: "/" },
+  applicationName: siteConfig.name,
   openGraph: { title: siteConfig.name, description: siteConfig.tagline, url: siteConfig.url, siteName: siteConfig.name, type: "website" },
   twitter: { card: "summary_large_image", title: siteConfig.name, description: siteConfig.tagline },
 };

@@ -1,4 +1,5 @@
 import "server-only";
+import { unstable_cache } from "next/cache";
 import { getAdminSupabase } from "./supabase/admin";
 import { addDays, todayKey } from "./date";
 
@@ -142,3 +143,10 @@ export async function getProfileStats(userId: string, slugs: string[]): Promise<
     recent: (plays ?? []).slice(0, 15),
   };
 }
+
+/**
+ * Public leaderboards change slowly, so cache each one for a minute.
+ * (League boards and profiles stay live.)
+ */
+export const getBoardCached = (game: string, board: Board) =>
+  unstable_cache(() => getBoard(game, board), ["board", game, board, todayKey()], { revalidate: 60 })();

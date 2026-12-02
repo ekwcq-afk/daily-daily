@@ -4,6 +4,7 @@ import { Footer } from "@/components/Footer";
 import { HomeGames } from "@/components/HomeGames";
 import { AdSlot } from "@/components/AdSlot";
 import { TodayLabel } from "@/components/TodayLabel";
+import { games } from "@/games/registry";
 
 export default function Home() {
   return (
@@ -18,6 +19,19 @@ export default function Home() {
         </section>
         <HomeGames />
       </main>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            name: siteConfig.name,
+            url: siteConfig.url,
+            description: siteConfig.tagline,
+            hasPart: games.map((g) => ({ "@type": "VideoGame", name: g.name, url: `${siteConfig.url}/${g.slug}`, description: g.tagline, isAccessibleForFree: true })),
+          }),
+        }}
+      />
       <Footer />
     </>
   );

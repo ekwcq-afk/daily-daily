@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { games } from "@/games/registry";
 import { BOARDS, MIN_PLAYS_FOR_WINPCT, type Board, type BoardRow } from "@/lib/leaderboard";
+import { GameIcon } from "./GameIcon";
 
 interface Props {
   game: string;
@@ -12,53 +13,76 @@ interface Props {
   meId?: string | null;
 }
 
+const MEDAL = ["bg-amber-400 text-amber-950", "bg-slate-300 text-slate-800", "bg-orange-300 text-orange-950"];
+
 export function BoardView({ game, board, rows, basePath, meId }: Props) {
   const href = (g: string, b: Board) => `${basePath}?game=${g}&board=${b}`;
   const meta = games.find((g) => g.slug === game)!;
   return (
     <div className="space-y-4">
-      <div className="grid grid-cols-3 gap-2">
-        {games.map((g) => (
-          <Link key={g.slug} href={href(g.slug, board)} className={`chunky-sm press px-2 py-2 text-center font-display text-sm font-bold ${g.slug === game ? `bg-gradient-to-r ${g.gradient} text-white` : "bg-card"}`}>
-            {g.emoji} {g.name}
-          </Link>
-        ))}
+      {/* Game picker: one scrollable row of chips */}
+      <div className="-mx-4 overflow-x-auto px-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+        <div className="flex w-max gap-2 pb-1">
+          {games.map((g) => (
+            <Link
+              key={g.slug}
+              href={href(g.slug, board)}
+              scroll={false}
+              aria-current={g.slug === game ? "page" : undefined}
+              className={`flex items-center gap-2 rounded-full border py-1.5 pl-1.5 pr-3.5 text-sm font-medium transition ${g.slug === game ? "border-ink bg-ink text-paper" : "border-line bg-card hover:border-ink/30"}`}
+            >
+              <GameIcon game={g} size={22} />
+              {g.name}
+            </Link>
+          ))}
+        </div>
       </div>
-      <div className="flex gap-1 rounded-xl border border-line bg-card p-1">
+
+      <div className="grid grid-cols-4 gap-1 rounded-xl bg-ink/[0.05] p-1">
         {BOARDS.map((b) => (
-          <Link key={b.id} href={href(game, b.id)} className={`flex-1 rounded-lg py-1.5 text-center text-sm font-bold ${b.id === board ? "bg-ink text-paper" : ""}`}>
+          <Link
+            key={b.id}
+            href={href(game, b.id)}
+            scroll={false}
+            aria-current={b.id === board ? "page" : undefined}
+            className={`rounded-lg py-1.5 text-center text-sm font-medium transition ${b.id === board ? "bg-card shadow-sm" : "text-muted hover:text-ink"}`}
+          >
             {b.label}
           </Link>
         ))}
       </div>
-      {board === "winpct" && <p className="text-center text-xs text-muted">Minimum {MIN_PLAYS_FOR_WINPCT} games played.</p>}
+      {board === "winpct" && <p className="text-center text-xs text-muted">Players with at least {MIN_PLAYS_FOR_WINPCT} games.</p>}
 
       {rows.length === 0 ? (
         <div className="chunky p-8 text-center">
-          <div className="text-4xl">🏁</div>
-          <p className="mt-2 font-semibold">No one here yet. Be the first!</p>
-          <Link href={`/${game}`} className="chunky-sm press mt-4 inline-block bg-ink px-4 py-2 font-bold text-paper">Play {meta.name}</Link>
+          <GameIcon game={meta} size={44} />
+          <p className="mt-3 font-medium">No one here yet. Be the first!</p>
+          <Link href={`/${game}`} className="press mt-4 inline-block rounded-full bg-ink px-5 py-2 text-sm font-semibold text-paper">Play {meta.name}</Link>
         </div>
       ) : (
-        <ol className="chunky divide-y-2 divide-ink/10 overflow-hidden">
-          {rows.map((r, i) => (
-            <li key={r.user.id} className={`flex items-center gap-3 px-4 py-3 ${r.user.id === meId ? "bg-close/40" : ""}`}>
-              <span className="w-7 text-center font-display text-lg font-bold">{i < 3 ? ["🥇", "🥈", "🥉"][i] : i + 1}</span>
-              {r.user.avatar_url ? (
-                <img src={r.user.avatar_url} alt="" referrerPolicy="no-referrer" className="h-9 w-9 rounded-full border border-line object-cover" />
-              ) : (
-                <span className="grid h-9 w-9 place-items-center rounded-full border border-line bg-close font-bold text-onbright">{r.user.username[0].toUpperCase()}</span>
-              )}
-              <Link href={`/u/${r.user.username}`} className="min-w-0 flex-1 truncate font-bold hover:underline">
-                {r.user.display_name || r.user.username}
-                <span className="ml-1 text-sm font-semibold text-muted">@{r.user.username}</span>
-              </Link>
-              <span className="text-right">
-                <span className="block font-display font-bold">{r.primary}</span>
-                <span className="block text-xs text-muted">{r.secondary}</span>
-              </span>
-            </li>
-          ))}
+        <ol className="chunky divide-y divide-line overflow-hidden">
+          {rows.map((r, i) => {
+            const me = r.user.id === meId;
+            return (
+              <li key={r.user.id} className={`flex items-center gap-3 px-4 py-3 ${me ? "bg-ink/[0.04]" : ""}`}>
+                <span className={`grid h-7 w-7 shrink-0 place-items-center rounded-full text-xs font-semibold tabular-nums ${i < 3 ? MEDAL[i] : "text-muted"}`}>{i + 1}</span>
+                {r.user.avatar_url ? (
+                  <img src={r.user.avatar_url} alt="" referrerPolicy="no-referrer" className="h-9 w-9 rounded-full object-cover ring-1 ring-line" />
+                ) : (
+                  <span className="grid h-9 w-9 place-items-center rounded-full bg-ink/[0.06] text-sm font-semibold">{r.user.username[0].toUpperCase()}</span>
+                )}
+                <Link href={`/u/${r.user.username}`} className="min-w-0 flex-1 truncate font-medium hover:underline">
+                  {r.user.display_name || r.user.username}
+                  {me && <span className="ml-1.5 rounded-full bg-ink px-1.5 py-0.5 align-middle text-[10px] font-semibold text-paper">You</span>}
+                  <span className="block truncate text-xs font-normal text-muted">@{r.user.username}</span>
+                </Link>
+                <span className="text-right">
+                  <span className="block font-display font-semibold tabular-nums">{r.primary}</span>
+                  <span className="block text-xs text-muted">{r.secondary}</span>
+                </span>
+              </li>
+            );
+          })}
         </ol>
       )}
     </div>

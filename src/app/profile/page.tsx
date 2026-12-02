@@ -27,20 +27,20 @@ export default async function ProfilePage() {
   return (
     <Page>
       <ProfileView profile={profile} stats={stats} />
-      <div className="mt-5 chunky flex flex-wrap items-center justify-between gap-3 p-5">
+      <div className="mt-4 chunky flex flex-wrap items-center justify-between gap-3 p-4">
         <div className="min-w-0">
-          <div className="text-xs font-bold uppercase text-muted">Public profile</div>
-          <Link href={`/u/${profile.username}`} className="block truncate font-semibold underline">{publicUrl.replace(/^https?:\/\//, "")}</Link>
+          <div className="text-xs text-muted">Your public profile</div>
+          <Link href={`/u/${profile.username}`} className="block truncate text-sm font-medium underline-offset-4 hover:underline">{publicUrl.replace(/^https?:\/\//, "")}</Link>
         </div>
         <ShareButton text={`My ${siteConfig.name} stats: ${publicUrl}`} />
       </div>
-      <div className="mt-5 space-y-5">
+      <div className="mt-4 space-y-4">
         <ProfileForm username={profile.username} displayName={profile.display_name ?? ""} avatarUrl={profile.avatar_url ?? ""} />
         <div className="flex flex-wrap gap-3">
-          <Link href="/leagues" className="chunky-sm press bg-card px-4 py-2 font-bold">🏟️ My leagues</Link>
-          {isAdmin(user) && <Link href="/admin" className="chunky-sm press bg-close px-4 py-2 font-bold text-onbright">🛠️ Admin</Link>}
+          <Link href="/leagues" className="chunky-sm press bg-card px-4 py-2 text-sm font-semibold">My leagues</Link>
+          {isAdmin(user) && <Link href="/admin" className="chunky-sm press bg-card px-4 py-2 text-sm font-semibold">Admin</Link>}
           <form action="/auth/signout" method="post">
-            <button className="chunky-sm press bg-card px-4 py-2 font-bold">Sign out</button>
+            <button className="chunky-sm press bg-card px-4 py-2 text-sm font-semibold text-muted">Sign out</button>
           </form>
         </div>
       </div>

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { siteConfig } from "@config";
 import { Page } from "@/components/Page";
 
-export const metadata: Metadata = { title: "Terms of use" };
+export const metadata: Metadata = { alternates: { canonical: "/terms" }, title: "Terms of use" };
 
 // A sensible starting point, not legal advice: have it reviewed before you rely on it.
 export default function TermsPage() {
