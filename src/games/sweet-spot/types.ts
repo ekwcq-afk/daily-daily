@@ -6,6 +6,6 @@ export type SweetSpotGuess = number[];
 export interface SweetSpotView {
   runs: number;
   zones: Zone[];
-  results: { hits: number }[];
+  results: { hits: number; tone: "good" | "close" | "bad" }[];
   best: number | null;
 }

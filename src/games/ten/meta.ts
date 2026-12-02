@@ -11,7 +11,7 @@ export const ten: GameMeta = {
     "Tap Start. The timer counts up, then disappears partway through.",
     "Tap Stop when you think it hits the target exactly.",
     "You get 3 tries a day. Your best try counts.",
-    "🟩 within 0.05s · 🟨 within 0.25s · 🟥 further off. Within 0.25s counts as a win.",
+    "🟩 within 0.05s · 🟨 within 0.25s · 🟥 further off. Your best try counts, and within 0.25s is a win.",
   ],
   distributionBuckets: ["0.00", "<0.05", "<0.10", "<0.25", "<0.50", "0.50+"],
   distributionLabel: "Best try, seconds off",

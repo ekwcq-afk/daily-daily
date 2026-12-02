@@ -7,6 +7,7 @@ import { posAt, START_SPEED, SPEEDUP } from "./sim";
 import { readJSON, writeJSON } from "@/lib/storage";
 
 const W = 440, H = 150, X0 = 24, X1 = W - 24, BY = 70, BH = 26;
+const toneCls = { good: "bg-good text-onbright", close: "bg-close text-onbright", bad: "bg-bad text-white" };
 
 export default function SweetSpot() {
   const { view, submit, busy, result, error, date } = useGame<SweetSpotGuess, SweetSpotView>();
@@ -136,7 +137,7 @@ export default function SweetSpot() {
         {Array.from({ length: view.runs }).map((_, i) => {
           const r = view.results[i];
           return r ? (
-            <div key={i} className={`chunky-sm grid h-14 place-items-center text-center ${r.hits === view.best ? "bg-good text-onbright" : "bg-card"}`}>
+            <div key={i} className={`chunky-sm grid h-14 place-items-center text-center ${toneCls[r.tone]}`}>
               <span className="font-display text-lg font-semibold leading-tight tabular-nums">{r.hits}<span className="block text-[11px] font-medium opacity-70">run {i + 1}</span></span>
             </div>
           ) : (

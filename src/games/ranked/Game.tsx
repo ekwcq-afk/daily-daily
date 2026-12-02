@@ -2,6 +2,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { useGame } from "../context";
 import type { RankedGuess, RankedView } from "./types";
+import { markTiles } from "@/lib/scoring";
+import { Summary } from "@/components/Summary";
 
 export default function Ranked() {
   const { view, submit, busy, result, error } = useGame<RankedGuess, RankedView>();
@@ -68,9 +70,9 @@ export default function Ranked() {
       )}
 
       {view.attempts.length > 0 && (
-        <div className="flex flex-wrap justify-center gap-3 text-lg" aria-label="Your attempts">
+        <div className="flex flex-wrap justify-center gap-3" aria-label="Your attempts">
           {view.attempts.map((a, i) => (
-            <span key={i} className="tracking-tight">{a.correct.map((c) => (c ? "🟩" : "⬜")).join("")}</span>
+            <Summary key={i} text={markTiles(a.correct)} />
           ))}
         </div>
       )}

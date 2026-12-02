@@ -3,8 +3,9 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { useGame } from "../context";
 import type { TenView } from "./types";
 import { secs, signedOff } from "./format";
+import { TEN_BANDS, toneOf } from "@/lib/scoring";
 
-const tone = (off: number) => (Math.abs(off) < 50 ? "bg-good text-onbright" : Math.abs(off) < 250 ? "bg-close text-onbright" : "bg-bad text-white");
+const toneCls = { good: "bg-good text-onbright", close: "bg-close text-onbright", bad: "bg-bad text-white" };
 
 export default function Ten() {
   const { view, submit, busy, result, error } = useGame<number, TenView>();
@@ -89,7 +90,7 @@ export default function Ten() {
           if (!t) return <li key={i} className="h-12 rounded-xl border border-dashed border-line" />;
           const best = view.bestOffMs === t.offMs;
           return (
-            <li key={i} className={`chunky-sm flex h-12 items-center justify-between px-4 font-bold animate-pop ${tone(t.offMs)}`}>
+            <li key={i} className={`chunky-sm flex h-12 items-center justify-between px-4 font-bold animate-pop ${toneCls[toneOf(Math.abs(t.offMs), TEN_BANDS, false, true)]}`}>
               <span className="font-display text-lg tabular-nums">{secs(t.ms)}s</span>
               <span className="text-sm tabular-nums">{signedOff(t.offMs)}{best && view.tries.length > 1 ? " · best" : ""}</span>
             </li>

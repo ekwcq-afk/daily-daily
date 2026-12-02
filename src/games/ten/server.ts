@@ -2,6 +2,7 @@ import "server-only";
 import type { GameServer } from "../types";
 import type { TenItem, TenView } from "./types";
 import { signedOff } from "./format";
+import { TEN_BANDS, formatSummary, gradeOf, toneOf } from "@/lib/scoring";
 import seed from "@data/ten.json";
 
 const TRIES = 3;
@@ -14,10 +15,7 @@ function targetFor(date: string) {
   for (const ch of `ten:${date}`) h = Math.imul(h ^ ch.charCodeAt(0), 16777619);
   return (MIN_S + ((h >>> 0) % (MAX_S - MIN_S + 1))) * 1000;
 }
-// Bucket upper bounds in ms, matching meta.distributionBuckets. "0.00" = rounds to 10.00.
-const BOUNDS = [5, 50, 100, 250, 500, Infinity];
-const BUCKETS = ["0.00", "<0.05", "<0.10", "<0.25", "<0.50", "0.50+"];
-const square = (off: number) => (Math.abs(off) < 50 ? "🟩" : Math.abs(off) < 250 ? "🟨" : "🟥");
+// "0.00" = rounds to the target. Bounds are exclusive (under 5 ms, under 50 ms, …).
 
 /**
  * Timing happens in the player's browser, so a determined cheater could fake it
@@ -49,14 +47,16 @@ export const tenServer: GameServer<number, TenView, TenItem> = {
     const view: TenView = { targetMs: target, maxTries: TRIES, visibleFor, tries, bestOffMs: best?.offMs ?? null };
     const finished = tries.length >= TRIES || (best !== null && Math.abs(best.offMs) < 5);
     if (!finished || !best) return { view, result: null };
-    const b = BOUNDS.findIndex((x) => Math.abs(best.offMs) < x);
+    const off = Math.abs(best.offMs);
+    const grade = gradeOf(off, TEN_BANDS, { exclusive: true, exact: off < 5 });
     return {
       view,
       result: {
-        won: Math.abs(best.offMs) < 250,
-        bucket: BUCKETS[b],
-        score: 5 - b,
-        summary: `${signedOff(best.offMs)} ${tries.map((t) => square(t.offMs)).join("")}`,
+        won: grade.won,
+        bucket: grade.bucket,
+        score: grade.score,
+        label: grade.label,
+        summary: formatSummary(signedOff(best.offMs), tries.map((t) => toneOf(Math.abs(t.offMs), TEN_BANDS, false, true))),
       },
     };
   },

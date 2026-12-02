@@ -10,6 +10,7 @@ export const ranked: GameMeta = {
     "Each day you get five things and one rule, like \"sort by population, biggest first\".",
     "Move them into order with the arrows, then tap Check.",
     "Anything in the right spot turns green and locks. You get 3 tries.",
+    "🟩 a spot in the right place · 🟥 a wrong one. Sorting them within 3 tries is a win.",
     "Facts come from Wikidata; every answer links to its source.",
   ],
   distributionBuckets: ["1", "2", "3", "X"],

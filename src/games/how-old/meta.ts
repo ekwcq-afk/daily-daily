@@ -9,7 +9,7 @@ export const howOld: GameMeta = {
   howToPlay: [
     "Each day there's a photo of a famous person and the month it was taken.",
     "Guess how old they were in that photo. You get 3 tries, with ⬆️ older / ⬇️ younger after each.",
-    "🟩 exactly right · 🟨 within 2 years · 🟥 further off.",
+    "🟩 exactly right · 🟨 within 2 years · 🟥 further off. Only an exact age wins.",
     "Birth dates come from Wikidata; photos are openly licensed from Wikimedia Commons.",
   ],
   distributionBuckets: ["1", "2", "3", "X"],

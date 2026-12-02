@@ -1,10 +1,10 @@
 import "server-only";
 import type { GameServer } from "../types";
 import type { Quote, WhoSaidItView } from "./types";
+import { WHO_SAID_IT_BANDS, formatSummary, gradeOf, type Tone } from "@/lib/scoring";
 import seed from "@data/quotes.json";
 
 const PER_DAY = 5;
-const WIN_AT = 3;
 
 /** Author of a real quote, or null for an AI line. "Steve Jobs, Apple (2005 …)" → "Steve Jobs". */
 export function realQuoteAuthor(item: { isReal?: unknown; attribution?: unknown }): string | null {
@@ -67,11 +67,12 @@ export const whoSaidItServer: GameServer<boolean, WhoSaidItView, Quote> = {
       }),
     };
     if (guesses.length < quotes.length) return { view, result: null };
-    const marks = view.quotes.map((q) => (q.reveal!.correct ? "✅" : "❌"));
-    const correct = marks.filter((m) => m === "✅").length;
+    const correct = view.quotes.filter((q) => q.reveal!.correct).length;
+    const grade = gradeOf(correct, WHO_SAID_IT_BANDS, { higher: true, exact: correct === quotes.length });
+    const tones = view.quotes.map((q): Tone => (q.reveal!.correct ? "good" : "bad"));
     return {
       view,
-      result: { won: correct >= WIN_AT, bucket: String(correct), score: correct, summary: `${correct}/${quotes.length} ${marks.join("")}` },
+      result: { won: grade.won, bucket: grade.bucket, score: grade.score, label: grade.label, summary: formatSummary(`${correct}/${quotes.length}`, tones) },
     };
   },
 };
