@@ -6,10 +6,43 @@ import seed from "@data/quotes.json";
 const PER_DAY = 5;
 const WIN_AT = 3;
 
+/** Author of a real quote, or null for an AI line. "Steve Jobs, Apple (2005 …)" → "Steve Jobs". */
+export function realQuoteAuthor(item: { isReal?: unknown; attribution?: unknown }): string | null {
+  if (!item.isReal) return null;
+  const name = String(item.attribution ?? "").split(",")[0]?.trim();
+  return name || null;
+}
+
+/**
+ * Next `count` quotes in order, but never two real quotes by the same author
+ * in one day. A repeat is left unused so it can lead a later day.
+ */
+export function takeWhoSaidIt<T extends { isReal?: unknown; attribution?: unknown }>(ordered: T[], count: number): T[] {
+  const picked: T[] = [];
+  const authors = new Set<string>();
+  const skipped: T[] = [];
+  for (const item of ordered) {
+    if (picked.length >= count) break;
+    const author = realQuoteAuthor(item);
+    if (author && authors.has(author)) {
+      skipped.push(item);
+      continue;
+    }
+    picked.push(item);
+    if (author) authors.add(author);
+  }
+  for (const item of skipped) {
+    if (picked.length >= count) break;
+    picked.push(item);
+  }
+  return picked;
+}
+
 export const whoSaidItServer: GameServer<boolean, WhoSaidItView, Quote> = {
   slug: "who-said-it",
   itemsPerDay: PER_DAY,
   seed: seed as Quote[],
+  takeDaily: (ordered, count) => takeWhoSaidIt(ordered, count),
   titleOf: (q) => `${q.isReal ? "✅ REAL" : "🤖 AI"} — ${String(q.text).slice(0, 80)}`,
   fields: [
     { name: "text", label: "Quote", type: "textarea", required: true },
