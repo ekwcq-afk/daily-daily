@@ -79,6 +79,62 @@ export async function toggleActive(form: FormData) {
   revalidatePath("/admin");
 }
 
+/** Corrections already in the live database. New ids are inserted; these six are overwritten from the seed. */
+const CROWD_GUESS_CORRECTIONS = new Set(["c001", "c009", "c010", "c026", "c034", "c037"]);
+
+function sameCrowdData(seedItem: { [k: string]: unknown }, stored: { [k: string]: unknown }) {
+  for (const key of ["question", "answer", "source", "year", "url", "checked"]) {
+    const a = seedItem[key] ?? null;
+    const b = stored[key] ?? null;
+    if (a !== b) return false;
+  }
+  return true;
+}
+
+/**
+ * Apply the verified Crowd Guess seed: insert rows that are not in the database yet,
+ * and refresh the six corrected questions. Does not touch daily_puzzles.
+ * Preview deploys share the production database, so this refuses to write unless
+ * it is actually running on production.
+ */
+export async function updateCrowdGuess() {
+  const { db } = await requireAdmin();
+  if (process.env.VERCEL_ENV !== "production") {
+    redirect("/admin?game=crowd-guess&note=preview");
+  }
+  const server = getGameServer("crowd-guess");
+  if (!server) return;
+  const { data: existing, error } = await db.from("content_items").select("id, data").eq("game", "crowd-guess");
+  if (error) throw error;
+  const have = new Map((existing ?? []).map((row) => [row.id as string, (row.data ?? {}) as { [k: string]: unknown }]));
+  const toInsert: { game: string; id: string; data: unknown; active: boolean; sort_order: number }[] = [];
+  let updated = 0;
+  for (let i = 0; i < server.seed.length; i++) {
+    const item = server.seed[i];
+    const active = server.isPlayable ? server.isPlayable(item) : true;
+    const stored = have.get(item.id);
+    if (!stored) {
+      toInsert.push({ game: "crowd-guess", id: item.id, data: item, active, sort_order: i });
+      continue;
+    }
+    if (!CROWD_GUESS_CORRECTIONS.has(item.id) || sameCrowdData(item, stored)) continue;
+    const { error: upErr } = await db
+      .from("content_items")
+      .update({ data: item, active, updated_at: new Date().toISOString() })
+      .eq("game", "crowd-guess")
+      .eq("id", item.id);
+    if (upErr) throw upErr;
+    updated += 1;
+  }
+  for (let i = 0; i < toInsert.length; i += 500) {
+    const { error: insErr } = await db.from("content_items").insert(toInsert.slice(i, i + 500));
+    if (insErr) throw insErr;
+  }
+  clearPuzzleCaches();
+  revalidatePath("/admin");
+  redirect(`/admin?game=crowd-guess&updated=${updated}&added=${toInsert.length}`);
+}
+
 /** Copy /data/*.json seed rows into the database. Never overwrites rows you've edited. */
 export async function importSeed(form: FormData) {
   const { db } = await requireAdmin();
