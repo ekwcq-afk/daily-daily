@@ -37,7 +37,7 @@ export const shadeServer: GameServer<{ h: number; s: number; b: number }, ShadeV
     const view: ShadeView = { target, flashMs: FLASH_MS, guess, match };
     if (match === null) return { view, result: null };
     const i = CUTS.findIndex((c) => match >= c);
-    const square = match >= 90 ? "🟩" : match >= 80 ? "🟨" : "🟥";
-    return { view, result: { won: match >= 80, bucket: BUCKETS[i], score: 5 - i, summary: `${match}% match ${square}` } };
+    const square = match >= 85 ? "🟩" : match >= 70 ? "🟨" : "🟥";
+    return { view, result: { won: match >= 70, bucket: BUCKETS[i], score: 5 - i, summary: `${match}% match ${square}` } };
   },
 };

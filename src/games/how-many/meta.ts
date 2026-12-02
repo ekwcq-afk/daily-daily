@@ -9,7 +9,7 @@ export const howMany: GameMeta = {
   howToPlay: [
     "Each day there's a new picture: a jar of candies, a gumball machine, balloons, coins or stars.",
     "Guess how many there are. You get 3 tries, with ⬆️ higher / ⬇️ lower and how far off you were.",
-    "🟩 within 5% · 🟨 within 15% · 🟥 further off. Within 10% keeps your streak.",
+    "🟩 within 5% · 🟨 within 15% · 🟥 further off. Within 10% counts as a win.",
     "Every picture is drawn by us, so the true count is exact.",
   ],
   distributionBuckets: ["Exact", "≤5%", "≤10%", "≤25%", "≤50%", ">50%"],

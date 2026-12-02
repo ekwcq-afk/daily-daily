@@ -86,7 +86,7 @@ export function StatsModal({ open, onClose, game, puzzle, result, share }: Props
           <Stat value={combo.current} label="🔥 Daily streak" />
           <Stat value={combo.max} label="Best" />
         </div>
-        <p className="mt-2 text-center text-xs text-muted">Daily streak = days in a row you finished all {games.length} games.</p>
+        <p className="mt-2 text-center text-xs text-muted">Streaks count days in a row you play, win or lose. Daily streak = days you finished all {games.length} games.</p>
         {!game && (
           <ul className="mt-4 space-y-1 text-sm">
             {games.map((g) => {

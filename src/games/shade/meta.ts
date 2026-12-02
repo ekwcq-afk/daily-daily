@@ -10,7 +10,7 @@ export const shade: GameMeta = {
     "When you're ready, a color flashes on screen for 2 seconds.",
     "Then rebuild it with the hue, saturation and brightness sliders.",
     "You get one shot a day, scored by % match (how alike the colors look to the human eye).",
-    "80% or better keeps your streak.",
+    "🟩 85%+ · 🟨 70%+ · 🟥 below 70%. 70% or better counts as a win.",
   ],
   distributionBuckets: ["95+", "90+", "80+", "70+", "50+", "<50"],
   distributionLabel: "% match",

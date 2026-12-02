@@ -85,6 +85,6 @@ export interface GameServer<G = unknown, V = unknown, C extends ContentData = Co
   usesPool?: boolean;
   /** Validate the untrusted guesses array from the client. Return null if invalid. */
   parseGuesses: (raw: unknown, items: C[], pool: C[]) => G[] | null;
-  /** Compute what the player can see given their guesses, plus the result when finished. */
-  evaluate: (items: C[], guesses: G[], pool: C[]) => { view: V; result: GameResult | null };
+  /** Compute what the player can see given their guesses, plus the result when finished. `date` is the puzzle date (YYYY-MM-DD). */
+  evaluate: (items: C[], guesses: G[], pool: C[], date: string) => { view: V; result: GameResult | null };
 }

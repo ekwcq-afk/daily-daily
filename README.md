@@ -7,7 +7,7 @@ Wordle-style daily games under one brand, with accounts, leaderboards and friend
 | 🏡 **Pricele** | `/pricele` | Guess a real home's price range (100k tiers) in 5 tries |
 | 🎤 **Who Said It** | `/who-said-it` | 5 quotes a day: real CEO or AI made it up? |
 | 🦄 **Unicorn** | `/unicorn` | Name the startup from its clues in 6 tries |
-| ⏱️ **10.00** | `/ten` | Stop a hidden timer at exactly 10 seconds, 3 tries, shares as "+0.07s" |
+| ⏱️ **On the Dot** | `/ten` | Stop a hidden timer on a daily target of 4–10 whole seconds, 3 tries, shares as "+0.07s" |
 | 🎨 **Shade** | `/shade` | A color flashes for 2 seconds; rebuild it with sliders, scored by % match |
 | 🫙 **How Many?** | `/how-many` | Guess how many candies/gumballs/balloons/coins/stars are in a server-drawn picture (exact count by construction), 3 tries |
 

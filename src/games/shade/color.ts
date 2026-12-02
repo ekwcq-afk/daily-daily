@@ -45,8 +45,11 @@ export function deltaE2000(a: [number, number, number], b: [number, number, numb
   return Math.sqrt((dL / SL) ** 2 + (dC / SC) ** 2 + (dH / SH) ** 2 + RT * (dC / SC) * (dH / SH));
 }
 
-/** 0–100 "% match". ΔE 2 ≈ 95%, 5 ≈ 88%, 10 ≈ 76%, 25 ≈ 44%, 60+ = 0%. */
+/**
+ * 0–100 "% match". ΔE ≈ 1 is barely visible: 1 → 94%, 2 → 88%, 5 → 73%,
+ * 8 → 61% (clearly a different shade), 15 → 39%, 35 → 11%.
+ */
 export function matchPercent(a: HSB, b: HSB) {
   const d = deltaE2000(hsbToRgb(a), hsbToRgb(b));
-  return Math.round(100 * Math.max(0, 1 - d / 60) ** 1.5);
+  return Math.round(100 * Math.exp(-d / 16));
 }

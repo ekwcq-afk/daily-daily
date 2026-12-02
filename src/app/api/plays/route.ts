@@ -47,7 +47,7 @@ export async function POST(req: Request) {
     }
     const pool = await getContentPool(game.slug);
     const guesses = game.parseGuesses(e.guesses, items, pool);
-    const evaluated = guesses && game.evaluate(items, guesses, pool);
+    const evaluated = guesses && game.evaluate(items, guesses, pool, e.date);
     if (!guesses || !evaluated || !evaluated.result) {
       r("invalid", "game not finished");
       continue;

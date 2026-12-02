@@ -29,7 +29,7 @@ export async function POST(req: Request, { params }: { params: Promise<{ slug: s
     const pool = await getContentPool(slug);
     const guesses = game.parseGuesses(raw, items, pool);
     if (!guesses) return NextResponse.json({ error: "Invalid guesses" }, { status: 400, headers: noStore });
-    const { view, result } = game.evaluate(items, guesses, pool);
+    const { view, result } = game.evaluate(items, guesses, pool, today);
     const res: PuzzleResponse = { date: today, puzzle: puzzleNumberForDate(today), view, result };
     return NextResponse.json(res, { headers: noStore });
   } catch (e) {

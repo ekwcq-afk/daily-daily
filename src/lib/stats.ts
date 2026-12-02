@@ -42,8 +42,8 @@ export const emptyStats = (): GameStats => ({
 
 export const getStats = (slug: string) => readJSON<GameStats>(`${slug}:stats`, emptyStats());
 
-/** Current streak, accounting for missed days since the last win. */
-export const liveStreak = (s: GameStats, todayPuzzle: number) => (s.lastWonPuzzle >= todayPuzzle - 1 ? s.currentStreak : 0);
+/** Current streak (days played in a row, win or lose), accounting for missed days. */
+export const liveStreak = (s: GameStats, todayPuzzle: number) => (s.lastPlayedPuzzle >= todayPuzzle - 1 ? s.currentStreak : 0);
 
 export const getDay = (slug: string) => readJSON<DayRecord | null>(`${slug}:day`, null);
 export const saveDay = (slug: string, rec: DayRecord) => writeJSON(`${slug}:day`, rec);
@@ -61,16 +61,15 @@ export function recordResult(slug: string, rec: DayRecord) {
   const result = rec.result!;
   const s = getStats(slug);
   if (s.lastPlayedPuzzle === rec.puzzle) return;
+  // Streaks reward showing up: a hard day you finish still counts.
+  s.currentStreak = s.lastPlayedPuzzle === rec.puzzle - 1 ? s.currentStreak + 1 : 1;
+  s.maxStreak = Math.max(s.maxStreak, s.currentStreak);
   s.played += 1;
   s.lastPlayedPuzzle = rec.puzzle;
   s.distribution[result.bucket] = (s.distribution[result.bucket] ?? 0) + 1;
   if (result.won) {
     s.wins += 1;
-    s.currentStreak = s.lastWonPuzzle === rec.puzzle - 1 ? s.currentStreak + 1 : 1;
     s.lastWonPuzzle = rec.puzzle;
-    s.maxStreak = Math.max(s.maxStreak, s.currentStreak);
-  } else {
-    s.currentStreak = 0;
   }
   writeJSON(`${slug}:stats`, s);
 

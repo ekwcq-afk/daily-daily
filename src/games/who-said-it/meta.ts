@@ -10,7 +10,7 @@ export const whoSaidIt: GameMeta = {
     "You get 5 quotes a day.",
     "For each one, decide: did a real famous person say it (a CEO, poet, philosopher, conqueror, president…), or did AI make it up?",
     "We reveal the answer (and the source) after every pick.",
-    "Get 3 or more right to win the day and keep your streak.",
+    "Get 3 or more right to win the day.",
   ],
   distributionBuckets: ["0", "1", "2", "3", "4", "5"],
   distributionLabel: "Correct answers",
