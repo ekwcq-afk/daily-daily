@@ -7,6 +7,8 @@ import { GameContext } from "@/games/context";
 import type { GameContextValue, PuzzleResponse } from "@/games/types";
 import { getDay, getDayFor, recordResult, saveDay, type DayRecord } from "@/lib/stats";
 import { resultHeadline } from "@/lib/result-label";
+import { fetchOwnPlay } from "@/lib/plays";
+import { todayKey } from "@/lib/date";
 import { readJSON, writeJSON } from "@/lib/storage";
 import { useDayIndex } from "@/lib/hooks";
 import { Header } from "./Header";
@@ -35,7 +37,7 @@ export function GameShell({ slug }: { slug: string }) {
   const game = getGame(slug)!;
   const Comp = useMemo(() => lazy(game.load), [game]);
   const dayIndex = useDayIndex(); // changes at midnight PT → reload
-  const { enabled, user } = useAuth();
+  const { enabled, loading, user } = useAuth();
 
   const [data, setData] = useState<PuzzleResponse | null>(null);
   const [guesses, setGuesses] = useState<unknown[]>([]);
@@ -46,13 +48,15 @@ export function GameShell({ slug }: { slug: string }) {
   const prevDay = useRef<number | null>(null);
 
   const persist = useCallback(
-    (res: PuzzleResponse, g: unknown[]) => {
+    (res: PuzzleResponse, g: unknown[], synced = false) => {
       const rec: DayRecord = { date: res.date, puzzle: res.puzzle, guesses: g, result: res.result };
       saveDay(slug, rec);
-      if (res.result) recordResult(slug, rec);
+      if (res.result) recordResult(slug, rec, { synced });
     },
     [slug],
   );
+
+  const userId = user?.id ?? null;
 
   // A tab left open past midnight should not keep yesterday's puzzle on screen.
   useEffect(() => {
@@ -66,25 +70,47 @@ export function GameShell({ slug }: { slug: string }) {
     prevDay.current = dayIndex;
   }, [dayIndex]);
 
-  // Load (or restore) today's puzzle.
+  // Load (or restore) today's puzzle. Signed-in players use the account's
+  // finished guesses, so a private window or a second device can't replay.
+  // Signed-out play stays in localStorage.
   useEffect(() => {
     if (dayIndex === null) return;
+    if (enabled && loading) return;
     let cancelled = false;
-    const saved = getDay(slug);
-    fetchPuzzle(slug, saved?.date, saved?.guesses ?? [])
-      .then((res) => {
+    (async () => {
+      const saved = getDay(slug);
+      let date = saved?.date;
+      let guesses = saved?.guesses ?? [];
+      let fromAccount = false;
+      if (userId) {
+        try {
+          const remote = await fetchOwnPlay(slug, todayKey());
+          if (cancelled) return;
+          if (remote) {
+            date = todayKey();
+            guesses = remote;
+            fromAccount = true;
+          }
+        } catch {
+          // Offline, or the account couldn't be read: keep the local copy.
+        }
+      }
+      try {
+        const res = await fetchPuzzle(slug, date, guesses);
         if (cancelled) return;
-        const g = saved && saved.date === res.date ? saved.guesses : [];
+        const g = date === res.date ? guesses : [];
         setGuesses(g);
         setData(res);
         setError(null);
-        persist(res, g);
-      })
-      .catch((e) => !cancelled && setError(e.message));
+        persist(res, g, fromAccount && g === guesses);
+      } catch (e) {
+        if (!cancelled) setError((e as Error).message);
+      }
+    })();
     return () => {
       cancelled = true;
     };
-  }, [slug, dayIndex, persist]);
+  }, [slug, dayIndex, persist, enabled, loading, userId]);
 
   // First visit → show how to play.
   useEffect(() => {

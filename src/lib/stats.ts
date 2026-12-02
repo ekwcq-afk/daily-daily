@@ -58,8 +58,8 @@ export function getDayFor(slug: string, puzzle: number) {
 export const getLog = () => readJSON<LogEntry[]>("log", []);
 export const setLog = (log: LogEntry[]) => writeJSON("log", log.slice(-400));
 
-/** Record a finished game locally. Idempotent per puzzle. */
-export function recordResult(slug: string, rec: DayRecord) {
+/** Record a finished game locally. Idempotent per puzzle. `synced` marks a result we just read back from the account, so it is not posted again. */
+export function recordResult(slug: string, rec: DayRecord, opts?: { synced?: boolean }) {
   const result = rec.result!;
   const s = getStats(slug);
   if (s.lastPlayedPuzzle === rec.puzzle) return;
@@ -80,8 +80,13 @@ export function recordResult(slug: string, rec: DayRecord) {
   writeJSON("history", history);
 
   const log = getLog();
-  if (!log.some((l) => l.game === slug && l.date === rec.date)) {
-    log.push({ game: slug, date: rec.date, guesses: rec.guesses, synced: false });
+  const i = log.findIndex((l) => l.game === slug && l.date === rec.date);
+  const synced = opts?.synced ?? false;
+  if (i === -1) {
+    log.push({ game: slug, date: rec.date, guesses: rec.guesses, synced });
+    setLog(log);
+  } else if (synced && !log[i].synced) {
+    log[i] = { ...log[i], synced: true };
     setLog(log);
   }
 }
