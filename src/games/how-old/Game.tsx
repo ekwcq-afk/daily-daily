@@ -31,9 +31,10 @@ export default function HowOld() {
           ) : (
             <img src={view.photo} alt={`Photo of ${view.name}`} className="h-full w-full object-cover object-[50%_22%]" onError={() => setPhotoFailed(true)} referrerPolicy="no-referrer" />
           )}
-          {view.photoYear && <span className="absolute right-3 top-3 rounded-full bg-black/65 px-2.5 py-1 text-xs font-semibold text-white">Photo from {view.photoYear}</span>}
+          {view.photoTaken && <span className="absolute right-3 top-3 rounded-full bg-black/65 px-2.5 py-1 text-xs font-semibold text-white">Taken {view.photoTaken}</span>}
         </div>
         <figcaption className="space-y-1 p-4">
+          <div className="text-xs font-medium text-muted">How old were they in this photo?</div>
           <div className="font-display text-2xl font-semibold">{view.name}</div>
           {view.known && <div className="text-sm text-muted">{view.known}</div>}
           {view.photoCredit && (
@@ -59,10 +60,10 @@ export default function HowOld() {
 
       {view.answer && (
         <div className="chunky p-4 text-center animate-pop">
-          <div className="text-sm text-muted">{view.name} is</div>
+          <div className="text-sm text-muted">In this photo, {view.name} was</div>
           <div className="font-display text-4xl font-semibold tabular-nums">{view.answer.age}</div>
           <div className="mt-1 text-sm text-muted">
-            Born {view.answer.born}
+            Born {view.answer.born} · photo taken {view.answer.taken}
             {view.answer.source && (
               <> · <a href={view.answer.source} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">source</a></>
             )}
@@ -77,7 +78,7 @@ export default function HowOld() {
             onChange={(e) => setInput(e.target.value.replace(/\D/g, "").slice(0, 3))}
             inputMode="numeric"
             autoComplete="off"
-            placeholder="Their age today"
+            placeholder="Their age in this photo"
             aria-label="Age guess"
             className="chunky-sm min-w-0 flex-1 bg-card px-4 py-3 font-display text-xl font-semibold tabular-nums outline-none focus:ring-2 focus:ring-ink/20"
           />

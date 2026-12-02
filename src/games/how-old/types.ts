@@ -9,6 +9,8 @@ export interface HowOldItem {
   photo: string;
   photoPage?: string;
   photoYear?: number | null;
+  /** The exact day the photo was taken (YYYY-MM-DD), from its Commons page. The answer is their age on this day. */
+  photoDate?: string;
   photoCredit?: string;
   source?: string;
   [k: string]: unknown;
@@ -18,11 +20,12 @@ export interface HowOldView {
   name: string;
   known: string | null;
   photo: string;
-  photoYear: number | null;
+  /** e.g. "March 2012" */
+  photoTaken: string | null;
   photoCredit: string | null;
   photoPage: string | null;
   maxTries: number;
   rows: { guess: number; direction: "older" | "younger" | "exact"; off: number; tone: "good" | "close" | "bad" }[];
-  /** Once finished: age today and birth date. */
-  answer: { age: number; born: string; source: string | null } | null;
+  /** Once finished: their age in the photo, birth date and the photo's date. */
+  answer: { age: number; born: string; taken: string; source: string | null } | null;
 }

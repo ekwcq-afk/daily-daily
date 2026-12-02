@@ -131,7 +131,8 @@ export function GameShell({ slug }: { slug: string }) {
     <>
       <Header title={`${game.emoji} ${game.name}`} subtitle={data ? `#${data.puzzle}` : undefined} onHelp={() => setHelpOpen(true)} onStats={() => setStatsOpen(true)} />
       <main className="mx-auto max-w-xl space-y-5 px-4 pb-16 pt-4">
-        <AdSlot placement="top" />
+        {/* No banner above skill games: fast tapping near an ad invites accidental clicks. */}
+        {game.group !== "skill" && <AdSlot placement="top" />}
         {!ctx ? (
           error ? (
             <div className="chunky p-6 text-center">

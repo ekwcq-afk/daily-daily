@@ -13,6 +13,10 @@ export function ageOn(born: string, date: string) {
 }
 
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const monthYear = (iso: string) => {
+  const [y, m] = iso.split("-").map(Number);
+  return `${MONTHS[m - 1]} ${y}`;
+};
 const longDate = (iso: string) => {
   const [y, m, d] = iso.split("-").map(Number);
   return `${MONTHS[m - 1]} ${d}, ${y}`;
@@ -28,7 +32,7 @@ export const howOldServer: GameServer<number, HowOldView, HowOldItem> = {
     { name: "known", label: "Known for", type: "text", help: 'Short, e.g. "Singer" or "Tennis player"' },
     { name: "born", label: "Birth date (YYYY-MM-DD)", type: "text", required: true },
     { name: "photo", label: "Photo URL", type: "url", required: true, help: "Openly licensed (e.g. Wikimedia Commons), as recent as possible." },
-    { name: "photoYear", label: "Year the photo was taken", type: "number" },
+    { name: "photoDate", label: "Date the photo was taken (YYYY-MM-DD)", type: "text", required: true, help: "The answer is their age on this day. Use the date from the photo's page." },
     { name: "photoCredit", label: "Photo credit", type: "text", help: 'e.g. "Photo: Jane Doe, CC BY-SA 4.0, via Wikimedia Commons"' },
     { name: "photoPage", label: "Photo page URL", type: "url" },
     { name: "source", label: "Birth date source URL", type: "url" },
@@ -41,7 +45,9 @@ export const howOldServer: GameServer<number, HowOldView, HowOldItem> = {
   },
 
   evaluate([p], guesses, _pool, date) {
-    const age = ageOn(p.born, date);
+    // Their age on the day the photo was taken (or today, for an entry without a photo date).
+    const when = p.photoDate && /^\d{4}-\d{2}-\d{2}$/.test(p.photoDate) ? p.photoDate : date;
+    const age = ageOn(p.born, when);
     const rows: HowOldView["rows"] = [];
     for (const g of guesses) {
       const off = Math.abs(g - age);
@@ -54,12 +60,12 @@ export const howOldServer: GameServer<number, HowOldView, HowOldItem> = {
       name: p.name,
       known: p.known ?? null,
       photo: p.photo,
-      photoYear: p.photoYear ?? null,
+      photoTaken: p.photoDate ? monthYear(p.photoDate) : null,
       photoCredit: p.photoCredit ?? null,
       photoPage: p.photoPage ?? null,
       maxTries: TRIES,
       rows,
-      answer: finished ? { age, born: longDate(p.born), source: p.source ?? null } : null,
+      answer: finished ? { age, born: longDate(p.born), taken: longDate(when), source: p.source ?? null } : null,
     };
     if (!finished) return { view, result: null };
     const best = Math.min(...rows.map((r) => r.off));
