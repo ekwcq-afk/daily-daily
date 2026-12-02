@@ -1,0 +1,77 @@
+import "server-only";
+import type { GameServer } from "../types";
+import type { HowOldItem, HowOldView } from "./types";
+import seed from "@data/howold.json";
+
+const TRIES = 3;
+
+/** Age in whole years on `date` (YYYY-MM-DD). */
+export function ageOn(born: string, date: string) {
+  const [by, bm, bd] = born.split("-").map(Number);
+  const [y, m, d] = date.split("-").map(Number);
+  return y - by - (m < bm || (m === bm && d < bd) ? 1 : 0);
+}
+
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const longDate = (iso: string) => {
+  const [y, m, d] = iso.split("-").map(Number);
+  return `${MONTHS[m - 1]} ${d}, ${y}`;
+};
+
+export const howOldServer: GameServer<number, HowOldView, HowOldItem> = {
+  slug: "how-old",
+  itemsPerDay: 1,
+  seed: seed as HowOldItem[],
+  titleOf: (p) => `${p.name} (born ${p.born})${p.photo ? "" : " · ⚠️ no photo"}`,
+  fields: [
+    { name: "name", label: "Name", type: "text", required: true },
+    { name: "known", label: "Known for", type: "text", help: 'Short, e.g. "Singer" or "Tennis player"' },
+    { name: "born", label: "Birth date (YYYY-MM-DD)", type: "text", required: true },
+    { name: "photo", label: "Photo URL", type: "url", required: true, help: "Openly licensed (e.g. Wikimedia Commons), as recent as possible." },
+    { name: "photoYear", label: "Year the photo was taken", type: "number" },
+    { name: "photoCredit", label: "Photo credit", type: "text", help: 'e.g. "Photo: Jane Doe, CC BY-SA 4.0, via Wikimedia Commons"' },
+    { name: "photoPage", label: "Photo page URL", type: "url" },
+    { name: "source", label: "Birth date source URL", type: "url" },
+  ],
+
+  parseGuesses(raw) {
+    if (!Array.isArray(raw) || raw.length > TRIES) return null;
+    if (!raw.every((g) => typeof g === "number" && Number.isInteger(g) && g >= 1 && g <= 130)) return null;
+    return raw as number[];
+  },
+
+  evaluate([p], guesses, _pool, date) {
+    const age = ageOn(p.born, date);
+    const rows: HowOldView["rows"] = [];
+    for (const g of guesses) {
+      const off = Math.abs(g - age);
+      rows.push({ guess: g, off, tone: off === 0 ? "good" : off <= 2 ? "close" : "bad", direction: off === 0 ? "exact" : g < age ? "older" : "younger" });
+      if (off === 0) break;
+    }
+    const won = rows.at(-1)?.off === 0;
+    const finished = won || rows.length >= TRIES;
+    const view: HowOldView = {
+      name: p.name,
+      known: p.known ?? null,
+      photo: p.photo,
+      photoYear: p.photoYear ?? null,
+      photoCredit: p.photoCredit ?? null,
+      photoPage: p.photoPage ?? null,
+      maxTries: TRIES,
+      rows,
+      answer: finished ? { age, born: longDate(p.born), source: p.source ?? null } : null,
+    };
+    if (!finished) return { view, result: null };
+    const best = Math.min(...rows.map((r) => r.off));
+    const sq = { good: "🟩", close: "🟨", bad: "🟥" };
+    return {
+      view,
+      result: {
+        won,
+        bucket: won ? String(rows.length) : "X",
+        score: won ? [5, 3, 2][rows.length - 1] : best <= 2 ? 1 : 0,
+        summary: `${won ? rows.length : "X"}/${TRIES} ${rows.map((r) => sq[r.tone]).join("")}`,
+      },
+    };
+  },
+};

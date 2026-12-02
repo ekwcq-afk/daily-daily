@@ -1,0 +1,233 @@
+# Famous living people for How Old? (English Wikipedia article titles, one per line).
+# Add freely; scripts/harvest-how-old.mjs looks up birth dates on Wikidata and the newest
+# openly licensed photo on Wikimedia Commons, and skips anyone it can't verify.
+# Actors
+Tom Hanks
+Meryl Streep
+Denzel Washington
+Julia Roberts
+Leonardo DiCaprio
+Brad Pitt
+Jennifer Aniston
+Morgan Freeman
+Keanu Reeves
+Sandra Bullock
+Will Smith
+Nicole Kidman
+Tom Cruise
+Johnny Depp
+Scarlett Johansson
+Jennifer Lawrence
+Dwayne Johnson
+Harrison Ford
+Samuel L. Jackson
+Robert De Niro
+Al Pacino
+Jack Nicholson
+Anthony Hopkins
+Judi Dench
+Helen Mirren
+Cate Blanchett
+Kate Winslet
+Hugh Jackman
+Ryan Reynolds
+Ryan Gosling
+Emma Stone
+Margot Robbie
+Zendaya
+Timothée Chalamet
+Tom Holland
+Chris Hemsworth
+Chris Evans
+Robert Downey Jr.
+Mark Ruffalo
+Natalie Portman
+Anne Hathaway
+Viola Davis
+Halle Berry
+Angelina Jolie
+Matt Damon
+Ben Affleck
+George Clooney
+Julia Louis-Dreyfus
+Jennifer Lopez
+Michelle Yeoh
+Jackie Chan
+Jet Li
+Salma Hayek
+Penélope Cruz
+Antonio Banderas
+Jamie Lee Curtis
+Michael J. Fox
+Danny DeVito
+Arnold Schwarzenegger
+Sylvester Stallone
+Clint Eastwood
+Dolly Parton
+Daniel Radcliffe
+Emma Watson
+Rupert Grint
+Pedro Pascal
+Florence Pugh
+Idris Elba
+Benedict Cumberbatch
+Tilda Swinton
+Jodie Foster
+Sigourney Weaver
+Goldie Hawn
+Kurt Russell
+Bryan Cranston
+Steve Carell
+Jim Carrey
+Adam Sandler
+Eddie Murphy
+Kevin Hart
+Melissa McCarthy
+Reese Witherspoon
+Drew Barrymore
+Cameron Diaz
+Gwyneth Paltrow
+Oprah Winfrey
+Ellen DeGeneres
+Jimmy Fallon
+Gordon Ramsay
+David Attenborough
+# Musicians
+Taylor Swift
+Beyoncé
+Rihanna
+Adele
+Ed Sheeran
+Lady Gaga
+Bruno Mars
+Billie Eilish
+Ariana Grande
+Justin Bieber
+Selena Gomez
+Shakira
+Madonna
+Cher
+Paul McCartney
+Ringo Starr
+Mick Jagger
+Keith Richards
+Elton John
+Bruce Springsteen
+Bob Dylan
+Stevie Wonder
+Celine Dion
+Mariah Carey
+Snoop Dogg
+Eminem
+Jay-Z
+Kanye West
+Drake (musician)
+Harry Styles
+Dua Lipa
+Olivia Rodrigo
+Bad Bunny
+Shania Twain
+Willie Nelson
+Barbra Streisand
+Pharrell Williams
+Lionel Richie
+Sting (musician)
+Bono
+Ozzy Osbourne
+Billy Joel
+Rod Stewart
+Kylie Minogue
+Katy Perry
+Miley Cyrus
+Post Malone
+The Weeknd
+Lizzo
+Usher (musician)
+Alicia Keys
+Jennifer Hudson
+Gwen Stefani
+Pink (singer)
+Sabrina Carpenter
+Chappell Roan
+# Athletes
+Serena Williams
+Venus Williams
+Roger Federer
+Rafael Nadal
+Novak Djokovic
+Andy Murray
+Lionel Messi
+Cristiano Ronaldo
+Neymar
+Kylian Mbappé
+David Beckham
+Zinedine Zidane
+LeBron James
+Stephen Curry
+Michael Jordan
+Shaquille O'Neal
+Magic Johnson
+Kareem Abdul-Jabbar
+Tom Brady
+Patrick Mahomes
+Travis Kelce
+Usain Bolt
+Simone Biles
+Michael Phelps
+Tiger Woods
+Rory McIlroy
+Lewis Hamilton
+Max Verstappen
+Wayne Gretzky
+Mike Tyson
+Floyd Mayweather Jr.
+Shohei Ohtani
+Derek Jeter
+Naomi Osaka
+Coco Gauff
+Caitlin Clark
+Katie Ledecky
+Erling Haaland
+Mo Salah
+# Business, tech, public figures
+Bill Gates
+Warren Buffett
+Elon Musk
+Jeff Bezos
+Mark Zuckerberg
+Tim Cook
+Oprah Winfrey
+Martha Stewart
+Richard Branson
+Jack Ma
+Sundar Pichai
+Satya Nadella
+Steve Wozniak
+Jane Goodall
+Malala Yousafzai
+Greta Thunberg
+Dalai Lama
+Pope Leo XIV
+King Charles III
+Prince William
+Catherine, Princess of Wales
+Prince Harry
+Meghan, Duchess of Sussex
+Barack Obama
+Michelle Obama
+Bill Clinton
+Joe Biden
+Donald Trump
+Emmanuel Macron
+Justin Trudeau
+Neil deGrasse Tyson
+Bill Nye
+Stephen King
+J. K. Rowling
+George R. R. Martin
+Dan Brown
+Paul Rudd
+Hugh Grant
+Colin Firth
+Jeff Goldblum
+Christopher Walken
