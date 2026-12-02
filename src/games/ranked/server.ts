@@ -1,6 +1,7 @@
 import "server-only";
 import type { GameServer } from "../types";
 import type { RankedGuess, RankedItem, RankedView } from "./types";
+import { formatSummary, solveGrade } from "@/lib/scoring";
 import seed from "@data/ranked.json";
 
 const TRIES = 3;
@@ -69,13 +70,16 @@ export const rankedServer: GameServer<RankedGuess, RankedView, RankedItem> = {
     };
     if (!finished) return { view, result: null };
     const n = attempts.length;
+    const bestCorrect = Math.max(0, ...attempts.map((a) => a.correct.filter(Boolean).length));
+    const grade = solveGrade({ won, tries: n, winScores: [5, 4, 3], close: !won && bestCorrect >= 3, exact: won });
     return {
       view,
       result: {
-        won,
-        bucket: won ? String(n) : "X",
-        score: won ? [5, 3, 1][n - 1] : 0,
-        summary: `${won ? n : "X"}/${TRIES} ${attempts[attempts.length - 1].correct.map((c) => (c ? "🟩" : "⬜")).join("")}`,
+        won: grade.won,
+        bucket: grade.bucket,
+        score: grade.score,
+        label: grade.label,
+        summary: formatSummary(`${won ? n : "X"}/${TRIES}`, attempts[attempts.length - 1].correct.map((c) => (c ? "good" : "bad"))),
       },
     };
   },

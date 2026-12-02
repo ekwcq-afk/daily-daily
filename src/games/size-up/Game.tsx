@@ -6,7 +6,6 @@ import type { ShapeKind, SizeUpShape, SizeUpView } from "./types";
 import { readJSON, writeJSON } from "@/lib/storage";
 
 const S = 360;
-const ICON: Record<ShapeKind, string> = { circle: "⭕", square: "⬛", triangle: "🔺", hexagon: "⬢", star: "⭐" };
 const toneCls = { good: "bg-good text-onbright", close: "bg-close text-onbright", bad: "bg-bad text-white" };
 type Phase = "ready" | "flash" | "guess" | "reveal";
 
@@ -154,7 +153,7 @@ export default function SizeUp() {
           const s = view.shapes[i];
           return r && s ? (
             <button key={i} onClick={() => { if (finished) { setRound(i); setPhase("reveal"); } }} className={`chunky-sm grid h-14 place-items-center text-center font-display font-semibold tabular-nums ${toneCls[r.tone]}`}>
-              <span className="leading-tight">{ICON[s.kind]} {r.match}%<span className="block text-[11px] font-medium opacity-80">{r.offPct}% {r.bigger ? "big" : "small"}</span></span>
+              <span className="leading-tight">{r.match}%<span className="block text-[11px] font-medium opacity-80">{r.offPct}% {r.bigger ? "big" : "small"}</span></span>
             </button>
           ) : (
             <div key={i} className="grid h-14 place-items-center rounded-xl border border-dashed border-line text-sm text-muted">{i + 1}</div>

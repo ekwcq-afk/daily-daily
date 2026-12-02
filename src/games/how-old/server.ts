@@ -1,6 +1,7 @@
 import "server-only";
 import type { GameServer } from "../types";
 import type { HowOldItem, HowOldView } from "./types";
+import { formatSummary, solveGrade } from "@/lib/scoring";
 import seed from "@data/howold.json";
 
 const TRIES = 3;
@@ -95,14 +96,15 @@ export const howOldServer: GameServer<number, HowOldView, HowOldItem> = {
     };
     if (!finished) return { view, result: null };
     const best = Math.min(...rows.map((r) => r.off));
-    const sq = { good: "🟩", close: "🟨", bad: "🟥" };
+    const grade = solveGrade({ won, tries: rows.length, winScores: [5, 4, 3], close: best <= 2, exact: won });
     return {
       view,
       result: {
-        won,
-        bucket: won ? String(rows.length) : "X",
-        score: won ? [5, 3, 2][rows.length - 1] : best <= 2 ? 1 : 0,
-        summary: `${won ? rows.length : "X"}/${TRIES} ${rows.map((r) => sq[r.tone]).join("")}`,
+        won: grade.won,
+        bucket: grade.bucket,
+        score: grade.score,
+        label: grade.label,
+        summary: formatSummary(`${won ? rows.length : "X"}/${TRIES}`, rows.map((r) => r.tone)),
       },
     };
   },

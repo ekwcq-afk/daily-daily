@@ -9,7 +9,7 @@ export const crowdGuess: GameMeta = {
   howToPlay: [
     "Each day there's one \"what % of people…\" question from a real survey or dataset.",
     "Slide to your guess and lock it in. You only get one try.",
-    "🎯 within 2 points · 🟩 within 5 · 🟨 within 10 · 🟥 further off.",
+    "🟩 within 5 points · 🟨 within 10 · 🟥 further off. Within 2 is the top score, and within 10 is a win.",
     "Every answer shows its source, like Pew Research, Gallup or the US Census.",
   ],
   distributionBuckets: ["±2", "±5", "±10", "±20", "20+"],

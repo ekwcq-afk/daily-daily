@@ -1,3 +1,8 @@
+/** One share message: a line per result, then the URL. */
+export function formatShare(lines: string[], url: string): string {
+  return `${lines.join("\n")}\n${url}`;
+}
+
 export type ShareOutcome = "shared" | "copied" | "failed";
 
 export async function shareText(text: string): Promise<ShareOutcome> {

@@ -62,7 +62,7 @@ export function BoardView({ game, board, rows, basePath, meId }: Props) {
         ))}
       </div>
       {board === "winpct" && <p className="text-center text-xs text-muted">Players with at least {MIN_PLAYS_FOR_WINPCT} games.</p>}
-      {all && board !== "winpct" && board !== "streak" && <p className="text-center text-xs text-muted">Every game is worth up to 5 points. Total adds them up.</p>}
+      {all && board !== "winpct" && board !== "streak" && <p className="text-center text-xs text-muted">Every game scores 0–5. A win is 3 to 5. Total adds them up.</p>}
       {all && board === "streak" && <p className="text-center text-xs text-muted">Days in a row with at least one game played.</p>}
       {all && <ShareTotal />}
 

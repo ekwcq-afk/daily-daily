@@ -1,15 +1,8 @@
 import "server-only";
 import type { GameServer } from "../types";
 import type { CrowdGuessItem, CrowdGuessView } from "./types";
+import { CROWD_BANDS, formatSummary, gradeOf } from "@/lib/scoring";
 import seed from "@data/crowdguess.json";
-
-const BANDS = [
-  { max: 2, bucket: "±2", score: 5, sq: "🎯" },
-  { max: 5, bucket: "±5", score: 4, sq: "🟩" },
-  { max: 10, bucket: "±10", score: 3, sq: "🟨" },
-  { max: 20, bucket: "±20", score: 1, sq: "🟥" },
-  { max: 100, bucket: "20+", score: 0, sq: "🟥" },
-];
 
 export const crowdGuessServer: GameServer<number, CrowdGuessView, CrowdGuessItem> = {
   slug: "crowd-guess",
@@ -37,10 +30,10 @@ export const crowdGuessServer: GameServer<number, CrowdGuessView, CrowdGuessItem
     const guess = guesses[0] ?? null;
     if (guess === null) return { view: { question: q.question, guess: null, answer: null }, result: null };
     const off = Math.abs(guess - q.answer);
-    const band = BANDS.find((b) => off <= b.max)!;
+    const grade = gradeOf(off, CROWD_BANDS, { exact: off === 0 });
     return {
       view: { question: q.question, guess, answer: { value: q.answer, off, source: q.source, year: q.year ?? null, url: q.url ?? null } },
-      result: { won: off <= 10, bucket: band.bucket, score: band.score, summary: `${band.sq} off by ${off}` },
+      result: { won: grade.won, bucket: grade.bucket, score: grade.score, label: grade.label, summary: formatSummary(`off by ${off}`, [grade.tone]) },
     };
   },
 };

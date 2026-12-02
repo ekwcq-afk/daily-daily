@@ -2,15 +2,13 @@ import "server-only";
 import type { GameServer } from "../types";
 import type { ShapeKind, SizeUpShape, SizeUpView } from "./types";
 import { seeded } from "@/lib/seeded";
+import { SIZE_UP_BANDS, formatSummary, gradeOf, toneOf } from "@/lib/scoring";
 import seed from "@data/size-up.json";
 
 const ROUNDS = 3;
 const S = 360;
 const KINDS: ShapeKind[] = ["circle", "square", "triangle", "hexagon", "star"];
 const COLORS = ["#ef476f", "#f4a261", "#2a9d8f", "#3a86ff", "#8338ec", "#e76f51", "#06d6a0"];
-const ICON: Record<ShapeKind, string> = { circle: "⭕", square: "⬛", triangle: "🔺", hexagon: "⬢", star: "⭐" };
-const CUTS = [95, 90, 80, 70, 0];
-const BUCKETS = ["95+", "90+", "80+", "70+", "<70"];
 
 /** Today's three shapes (the same for everyone on a date): different kinds, sizes spread out. */
 export function shapesFor(date: string): SizeUpShape[] {
@@ -27,7 +25,6 @@ export function shapesFor(date: string): SizeUpShape[] {
 }
 
 const matchOf = (offPct: number) => Math.max(0, Math.round(100 - offPct * 2.5)); // 2% off → 95%, 10% → 75%, 40%+ → 0%
-const toneOf = (offPct: number) => (offPct <= 3 ? "good" : offPct <= 8 ? "close" : "bad") as "good" | "close" | "bad";
 
 export const sizeUpServer: GameServer<number, SizeUpView, { id: string }> = {
   slug: "size-up",
@@ -47,17 +44,17 @@ export const sizeUpServer: GameServer<number, SizeUpView, { id: string }> = {
     const results = guesses.map((guess, i) => {
       const t = all[i].size;
       const offPct = Math.round((Math.abs(guess - t) / t) * 1000) / 10;
-      return { guess, offPct, match: matchOf(offPct), tone: toneOf(offPct), bigger: guess > t };
+      const match = matchOf(offPct);
+      return { guess, offPct, match, tone: toneOf(match, SIZE_UP_BANDS, true), bigger: guess > t };
     });
     const finished = results.length >= ROUNDS;
     const average = finished ? Math.round(results.reduce((s, r) => s + r.match, 0) / results.length) : null;
     const view: SizeUpView = { rounds: ROUNDS, flashMs: 2000, shapes: all.slice(0, Math.min(ROUNDS, results.length + 1)), results, average };
     if (average === null) return { view, result: null };
-    const b = CUTS.findIndex((c) => average >= c);
-    const sq = { good: "🟩", close: "🟨", bad: "🟥" };
+    const grade = gradeOf(average, SIZE_UP_BANDS, { higher: true, exact: average === 100 });
     return {
       view,
-      result: { won: average >= 80, bucket: BUCKETS[b], score: [5, 4, 3, 1, 0][b], summary: `${average}% match ${all.map((s, i) => `${ICON[s.kind]}${sq[results[i].tone]}`).join(" ")}` },
+      result: { won: grade.won, bucket: grade.bucket, score: grade.score, label: grade.label, summary: formatSummary(`${average}% match`, results.map((r) => r.tone)) },
     };
   },
 };

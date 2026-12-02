@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { siteConfig } from "@config";
+import { formatShare } from "@/lib/share";
 import { games, getGame } from "@/games/registry";
 import { GameContext } from "@/games/context";
 import type { GameContextValue, PuzzleResponse } from "@/games/types";
@@ -152,7 +153,7 @@ export function GameShell({ slug }: { slug: string }) {
     ? { puzzle: data.puzzle, date: data.date, view: data.view, guesses, result: data.result, submit, busy, error }
     : null;
 
-  const share = data?.result ? `${game.name} #${data.puzzle} ${data.result.summary}\n${siteConfig.url}/${slug}` : undefined;
+  const share = data?.result ? formatShare([`${game.name} #${data.puzzle} ${data.result.summary}`], `${siteConfig.url}/${slug}`) : undefined;
   const others = games.filter((g) => g.slug !== slug);
   // Next up: the games not finished yet today (up to 4), so the list stays short.
   const [upNext, setUpNext] = useState<string[] | null>(null);

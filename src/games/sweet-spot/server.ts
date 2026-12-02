@@ -2,10 +2,8 @@ import "server-only";
 import type { GameServer } from "../types";
 import type { SweetSpotGuess, SweetSpotView } from "./types";
 import { RUNS, replay, zonesFor } from "./sim";
+import { SWEET_SPOT_BANDS, formatSummary, gradeOf, toneOf } from "@/lib/scoring";
 import seed from "@data/sweet-spot.json";
-
-const CUTS = [20, 15, 10, 5, 0];
-const BUCKETS = ["20+", "15+", "10+", "5+", "0–4"];
 
 export const sweetSpotServer: GameServer<SweetSpotGuess, SweetSpotView, { id: string }> = {
   slug: "sweet-spot",
@@ -30,15 +28,18 @@ export const sweetSpotServer: GameServer<SweetSpotGuess, SweetSpotView, { id: st
 
   evaluate(_items, guesses, _pool, date) {
     const zones = zonesFor(date);
-    const results = guesses.map((taps) => ({ hits: replay(zones, taps).hits }));
+    const results = guesses.map((taps) => {
+      const hits = replay(zones, taps).hits;
+      return { hits, tone: toneOf(hits, SWEET_SPOT_BANDS, true) };
+    });
     const finished = results.length >= RUNS;
     const best = finished ? Math.max(...results.map((r) => r.hits)) : null;
     const view: SweetSpotView = { runs: RUNS, zones, results, best };
     if (best === null) return { view, result: null };
-    const b = CUTS.findIndex((c) => best >= c);
+    const grade = gradeOf(best, SWEET_SPOT_BANDS, { higher: true });
     return {
       view,
-      result: { won: best >= 10, bucket: BUCKETS[b], score: [5, 4, 3, 1, 0][b], summary: `${best} in a row · runs ${results.map((r) => r.hits).join(", ")}` },
+      result: { won: grade.won, bucket: grade.bucket, score: grade.score, label: grade.label, summary: formatSummary(`${best} in a row`, results.map((r) => r.tone)) },
     };
   },
 };

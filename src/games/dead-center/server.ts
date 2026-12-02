@@ -2,14 +2,12 @@ import "server-only";
 import type { GameServer } from "../types";
 import type { DcGuess, DcShape, DeadCenterView } from "./types";
 import { seeded } from "@/lib/seeded";
+import { DEAD_CENTER_BANDS, formatSummary, gradeOf, toneOf } from "@/lib/scoring";
 import seed from "@data/dead-center.json";
 
 const ROUNDS = 3;
 const S = 360;
 const COLORS = ["#ef476f", "#3a86ff", "#2a9d8f", "#f4a261", "#8338ec", "#e76f51"];
-const CUTS = [2, 4, 6, 10, Infinity];
-const BUCKETS = ["≤2%", "≤4%", "≤6%", "≤10%", "10%+"];
-const toneOf = (p: number) => (p <= 2 ? "good" : p <= 6 ? "close" : "bad") as "good" | "close" | "bad";
 type Pt = [number, number];
 
 /** Shape outlines centred on the canvas (simple polygons, no holes). */
@@ -147,14 +145,13 @@ export const deadCenterServer: GameServer<DcGuess, DeadCenterView, { id: string 
     const results = guesses.map((tap, i) => {
       const { center, size } = all[i];
       const pct = Math.round((Math.hypot(tap.x - center.x, tap.y - center.y) / size) * 1000) / 10;
-      return { tap, center: { x: Math.round(center.x * 10) / 10, y: Math.round(center.y * 10) / 10 }, pct, tone: toneOf(pct) };
+      return { tap, center: { x: Math.round(center.x * 10) / 10, y: Math.round(center.y * 10) / 10 }, pct, tone: toneOf(pct, DEAD_CENTER_BANDS) };
     });
     const finished = results.length >= ROUNDS;
     const average = finished ? Math.round((results.reduce((s, r) => s + r.pct, 0) / ROUNDS) * 10) / 10 : null;
     const view: DeadCenterView = { rounds: ROUNDS, shapes: all.slice(0, Math.min(ROUNDS, results.length + 1)).map((a) => a.shape), results, average };
     if (average === null) return { view, result: null };
-    const b = CUTS.findIndex((c) => average <= c);
-    const sq = { good: "🟩", close: "🟨", bad: "🟥" };
-    return { view, result: { won: average <= 5, bucket: BUCKETS[b], score: [5, 4, 3, 1, 0][b], summary: `${average}% off ${results.map((r) => sq[r.tone]).join("")}` } };
+    const grade = gradeOf(average, DEAD_CENTER_BANDS, { exact: average === 0 });
+    return { view, result: { won: grade.won, bucket: grade.bucket, score: grade.score, label: grade.label, summary: formatSummary(`${average}% off`, results.map((r) => r.tone)) } };
   },
 };

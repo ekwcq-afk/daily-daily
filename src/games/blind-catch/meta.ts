@@ -10,7 +10,7 @@ export const blindCatch: GameMeta = {
     "Tap to roll the ball. It disappears behind the wall.",
     "Tap again the moment you think it reaches the flag.",
     "Three rolls a day, each a different speed. Your score is the average time off.",
-    "🟩 within 40 ms · 🟨 within 120 ms · 🟥 further off. An average within 100 ms counts as a win.",
+    "🟩 within 60 ms · 🟨 within 100 ms · 🟥 further off. An average within 100 ms is a win.",
   ],
   distributionBuckets: ["≤30ms", "≤60ms", "≤100ms", "≤200ms", "200ms+"],
   distributionLabel: "Average time off",

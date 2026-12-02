@@ -2,6 +2,7 @@
 import { siteConfig } from "@config";
 import { games } from "@/games/registry";
 import { readJSON, writeJSON } from "./storage";
+import { formatShare } from "./share";
 import type { GameResult } from "@/games/types";
 
 /** Local (guest) stats — mirrors what the server computes for accounts. */
@@ -108,10 +109,10 @@ export function todayShareText(puzzle: number): string | null {
     if (!result) continue;
     played += 1;
     points += result.score;
-    lines.push(`${g.name}  ${result.summary}`);
+    lines.push(`${g.name} #${puzzle} ${result.summary}`);
   }
   if (!played) return null;
-  return `${siteConfig.name} #${puzzle} · ${played}/${games.length} · ${points} pts\n${lines.join("\n")}\n${siteConfig.url}`;
+  return formatShare([`${siteConfig.name} #${puzzle} · ${played}/${games.length} · ${points} pts`, ...lines], siteConfig.url);
 }
 
 /**

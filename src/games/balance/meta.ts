@@ -10,7 +10,7 @@ export const balance: GameMeta = {
     "Each day there's a new hanging sculpture. Tap below it where you think it balances.",
     "If you're off, it tips toward the heavy side. You get 3 tries.",
     "Bigger weights are heavier. The beam counts too.",
-    "🟩 within 1.5% of the width · 🟨 within 5% · 🟥 further off. Within 5% counts as a win.",
+    "🟩 within 3% of the width · 🟨 within 5% · 🟥 further off. Within 5% is a win.",
   ],
   distributionBuckets: ["≤1.5%", "≤3%", "≤5%", "≤10%", "10%+"],
   distributionLabel: "Best try, % off",

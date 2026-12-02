@@ -7,7 +7,7 @@ export interface GameResult {
   bucket: string;
   /** Text after "<Game name> #<n> " in the share message, e.g. "3/5 🟥🟨🟩". */
   summary: string;
-  /** Leaderboard points for the day (higher is better). */
+  /** Leaderboard points for the day, 0–5 (higher is better). */
   score: number;
   /** "Spot on" | "You won" | "Close" | "Not today". Absent on results saved before this field. */
   label?: string;

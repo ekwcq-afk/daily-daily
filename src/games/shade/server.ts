@@ -2,11 +2,10 @@ import "server-only";
 import type { GameServer } from "../types";
 import type { ShadeItem, ShadeView } from "./types";
 import { matchPercent } from "./color";
+import { SHADE_BANDS, formatSummary, gradeOf } from "@/lib/scoring";
 import seed from "@data/shades.json";
 
 const FLASH_MS = 2000;
-const CUTS = [95, 90, 80, 70, 50, 0];
-const BUCKETS = ["95+", "90+", "80+", "70+", "50+", "<50"];
 const inRange = (v: unknown, max: number) => typeof v === "number" && Number.isFinite(v) && v >= 0 && v <= max;
 
 export const shadeServer: GameServer<{ h: number; s: number; b: number }, ShadeView, ShadeItem> = {
@@ -36,8 +35,7 @@ export const shadeServer: GameServer<{ h: number; s: number; b: number }, ShadeV
     const match = guess ? matchPercent(target, guess) : null;
     const view: ShadeView = { target, flashMs: FLASH_MS, guess, match };
     if (match === null) return { view, result: null };
-    const i = CUTS.findIndex((c) => match >= c);
-    const square = match >= 85 ? "🟩" : match >= 70 ? "🟨" : "🟥";
-    return { view, result: { won: match >= 70, bucket: BUCKETS[i], score: 5 - i, summary: `${match}% match ${square}` } };
+    const grade = gradeOf(match, SHADE_BANDS, { higher: true, exact: match === 100 });
+    return { view, result: { won: grade.won, bucket: grade.bucket, score: grade.score, label: grade.label, summary: formatSummary(`${match}% match`, [grade.tone]) } };
   },
 };
