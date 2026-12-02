@@ -11,7 +11,7 @@ export const siteConfig = {
   /** Emoji used as the logo mark and favicon-ish touches. */
   logoEmoji: "🎲",
   /** Public URL (no trailing slash). Used in share text, sitemap, metadata. */
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://daily-deal.vercel.app",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://daily-deal.app",
   /** Contact email shown on the privacy page. */
   contactEmail: "hello@example.com",
 
