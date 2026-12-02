@@ -22,6 +22,27 @@ const longDate = (iso: string) => {
   return `${MONTHS[m - 1]} ${d}, ${y}`;
 };
 
+const seedById = new Map((seed as HowOldItem[]).map((s) => [s.id, s]));
+
+/**
+ * Rows imported before photo dates were added still have the same photo URL
+ * but no photoDate. Without that date the game scores their age today, not
+ * their age in the picture. Fill the missing facts from the bundled seed when
+ * the photo is still the seed photo.
+ */
+function withPhotoFacts(p: HowOldItem): HowOldItem {
+  const s = seedById.get(p.id);
+  if (!s) return p;
+  const samePhoto = !p.photo || p.photo === s.photo;
+  return {
+    ...p,
+    photo: p.photo || s.photo,
+    photoDate: p.photoDate || (samePhoto ? s.photoDate : p.photoDate),
+    photoCredit: p.photoCredit || (samePhoto ? s.photoCredit : p.photoCredit),
+    photoPage: p.photoPage || (samePhoto ? s.photoPage : p.photoPage),
+  };
+}
+
 export const howOldServer: GameServer<number, HowOldView, HowOldItem> = {
   slug: "how-old",
   itemsPerDay: 1,
@@ -44,7 +65,8 @@ export const howOldServer: GameServer<number, HowOldView, HowOldItem> = {
     return raw as number[];
   },
 
-  evaluate([p], guesses, _pool, date) {
+  evaluate([raw], guesses, _pool, date) {
+    const p = withPhotoFacts(raw);
     // Their age on the day the photo was taken (or today, for an entry without a photo date).
     const when = p.photoDate && /^\d{4}-\d{2}-\d{2}$/.test(p.photoDate) ? p.photoDate : date;
     const age = ageOn(p.born, when);
