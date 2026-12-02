@@ -1,5 +1,10 @@
 import { ImageResponse } from "next/og";
+import { readFileSync } from "node:fs";
+import path from "node:path";
 import { siteConfig } from "@config";
+
+// The logo, inlined so share cards render without a network request.
+const LOGO = `data:image/png;base64,${readFileSync(path.join(process.cwd(), "public/brand/logo-192.png")).toString("base64")}`;
 
 export const ogSize = { width: 1200, height: 630 };
 
@@ -25,7 +30,7 @@ export function ogCard({ title, line, slug }: { title: string; line: string; slu
     (
       <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 72, background: "#f6f6f3", color: "#111318", fontFamily: "sans-serif" }}>
         <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
-          <div style={{ width: 64, height: 64, borderRadius: 18, background: `linear-gradient(135deg, ${a}, ${b})` }} />
+          <img src={LOGO} width={64} height={64} style={{ borderRadius: 16 }} alt="" />
           <div style={{ fontSize: 34, fontWeight: 600, color: "#6b6f7a" }}>{siteConfig.name}</div>
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>

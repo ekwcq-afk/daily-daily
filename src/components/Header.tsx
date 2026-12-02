@@ -53,7 +53,8 @@ export function Header({ title, subtitle, onHelp, onStats }: Props) {
           </div>
         )}
         <Link href="/" onMouseEnter={hoverOpen} onMouseLeave={hoverClose} className="flex shrink-0 items-center gap-2 font-display text-[17px] font-semibold" aria-label={`${siteConfig.name} home`}>
-          <span className="grid h-7 w-7 place-items-center rounded-lg bg-ink text-[13px] font-bold text-paper">D</span>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/brand/logo-96.png" alt="" width={28} height={28} className="h-7 w-7 rounded-lg ring-1 ring-black/5 dark:ring-white/15" />
           <span className={title ? "hidden sm:inline" : ""}>{siteConfig.name}</span>
         </Link>
         <div className="min-w-0 flex-1 text-center">
