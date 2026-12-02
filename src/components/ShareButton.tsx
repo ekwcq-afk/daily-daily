@@ -8,16 +8,16 @@ const ShareIcon = () => (
   </svg>
 );
 
-export function ShareButton({ text, className = "" }: { text: string; className?: string }) {
-  const [label, setLabel] = useState<string | null>(null);
+export function ShareButton({ text, label = "Share result", className = "" }: { text: string; label?: string; className?: string }) {
+  const [note, setNote] = useState<string | null>(null);
   async function go() {
     const r = await shareText(text);
-    setLabel(r === "copied" ? "Copied" : r === "failed" ? "Couldn't copy" : null);
-    if (r !== "shared") setTimeout(() => setLabel(null), 2000);
+    setNote(r === "copied" ? "Copied" : r === "failed" ? "Couldn't copy" : null);
+    if (r !== "shared") setTimeout(() => setNote(null), 2000);
   }
   return (
     <button onClick={go} className={`press inline-flex items-center gap-2 rounded-2xl bg-ink px-6 py-3 font-display text-base font-semibold text-paper ${className}`}>
-      {label ?? (<><ShareIcon /> Share result</>)}
+      {note ?? (<><ShareIcon /> {label}</>)}
     </button>
   );
 }

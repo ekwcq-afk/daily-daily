@@ -1,4 +1,6 @@
 "use client";
+import { siteConfig } from "@config";
+import { games } from "@/games/registry";
 import { readJSON, writeJSON } from "./storage";
 import type { GameResult } from "@/games/types";
 
@@ -86,6 +88,26 @@ export function recordResult(slug: string, rec: DayRecord) {
 
 /** puzzle number → slugs completed that day */
 export const getHistory = () => readJSON<Record<number, string[]>>("history", {});
+
+/**
+ * Compact share text for every game finished today, in the same shape as a
+ * single game's share line. Null when nothing is finished yet.
+ * Each game scores 0–5; the header total is the sum of those points.
+ */
+export function todayShareText(puzzle: number): string | null {
+  const lines: string[] = [];
+  let points = 0;
+  let played = 0;
+  for (const g of games) {
+    const result = getDayFor(g.slug, puzzle)?.result;
+    if (!result) continue;
+    played += 1;
+    points += result.score;
+    lines.push(`${g.name}  ${result.summary}`);
+  }
+  if (!played) return null;
+  return `${siteConfig.name} #${puzzle} · ${played}/${games.length} · ${points} pts\n${lines.join("\n")}\n${siteConfig.url}`;
+}
 
 /**
  * Combined streak = consecutive days on which EVERY game was finished.

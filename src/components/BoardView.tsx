@@ -1,8 +1,9 @@
 /* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
 import { games } from "@/games/registry";
-import { BOARDS, MIN_PLAYS_FOR_WINPCT, type Board, type BoardRow } from "@/lib/leaderboard";
+import { ALL_GAMES, BOARDS, MIN_PLAYS_FOR_WINPCT, type Board, type BoardRow } from "@/lib/leaderboard";
 import { GameIcon } from "./GameIcon";
+import { ShareTotal } from "./ShareTotal";
 
 interface Props {
   game: string;
@@ -17,12 +18,21 @@ const MEDAL = ["bg-amber-400 text-amber-950", "bg-slate-300 text-slate-800", "bg
 
 export function BoardView({ game, board, rows, basePath, meId }: Props) {
   const href = (g: string, b: Board) => `${basePath}?game=${g}&board=${b}`;
-  const meta = games.find((g) => g.slug === game)!;
+  const all = game === ALL_GAMES;
+  const meta = games.find((g) => g.slug === game);
   return (
     <div className="space-y-4">
       {/* Game picker: one scrollable row of chips */}
       <div className="-mx-4 overflow-x-auto px-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         <div className="flex w-max gap-2 pb-1">
+          <Link
+            href={href(ALL_GAMES, board)}
+            scroll={false}
+            aria-current={all ? "page" : undefined}
+            className={`flex items-center rounded-full border px-3.5 py-1.5 text-sm font-medium transition ${all ? "border-ink bg-ink text-paper" : "border-line bg-card hover:border-ink/30"}`}
+          >
+            Total
+          </Link>
           {games.map((g) => (
             <Link
               key={g.slug}
@@ -52,12 +62,15 @@ export function BoardView({ game, board, rows, basePath, meId }: Props) {
         ))}
       </div>
       {board === "winpct" && <p className="text-center text-xs text-muted">Players with at least {MIN_PLAYS_FOR_WINPCT} games.</p>}
+      {all && board !== "winpct" && board !== "streak" && <p className="text-center text-xs text-muted">Every game is worth up to 5 points. Total adds them up.</p>}
+      {all && board === "streak" && <p className="text-center text-xs text-muted">Days in a row with at least one game played.</p>}
+      {all && <ShareTotal />}
 
       {rows.length === 0 ? (
         <div className="chunky p-8 text-center">
-          <GameIcon game={meta} size={44} />
-          <p className="mt-3 font-medium">No one here yet. Be the first!</p>
-          <Link href={`/${game}`} className="press mt-4 inline-block rounded-full bg-ink px-5 py-2 text-sm font-semibold text-paper">Play {meta.name}</Link>
+          {meta && <GameIcon game={meta} size={44} />}
+          <p className={`${meta ? "mt-3" : ""} font-medium`}>No one here yet. Be the first!</p>
+          {meta && <Link href={`/${game}`} className="press mt-4 inline-block rounded-full bg-ink px-5 py-2 text-sm font-semibold text-paper">Play {meta.name}</Link>}
         </div>
       ) : (
         <ol className="chunky divide-y divide-line overflow-hidden">
@@ -90,7 +103,8 @@ export function BoardView({ game, board, rows, basePath, meId }: Props) {
 }
 
 export function parseBoardParams(sp: Record<string, string | string[] | undefined>) {
-  const g = typeof sp.game === "string" && games.some((x) => x.slug === sp.game) ? sp.game : games[0].slug;
+  const raw = typeof sp.game === "string" ? sp.game : "";
+  const g = raw === ALL_GAMES || games.some((x) => x.slug === raw) ? raw : games[0].slug;
   const b = (BOARDS.find((x) => x.id === sp.board)?.id ?? "today") as Board;
   return { game: g, board: b };
 }
