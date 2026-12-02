@@ -35,7 +35,7 @@ export async function getDailyItems(
   const db = getAdminSupabase();
   let items: ContentData[] | null;
   if (!db) {
-    items = rotate(game.seed, puzzleNumberForDate(date) - 1, game.itemsPerDay);
+    items = rotate(game.seed as ContentData[], puzzleNumberForDate(date) - 1, game.itemsPerDay, game.takeDaily);
   } else {
     items = await fromDatabase(game, date, assign);
   }
@@ -43,15 +43,46 @@ export async function getDailyItems(
   return items;
 }
 
-function rotate<T>(list: T[], dayIndex: number, count: number): T[] {
+function rotate<T>(list: T[], dayIndex: number, count: number, take?: (ordered: T[], count: number) => T[]): T[] {
   if (!list.length) return [];
-  const start = Math.max(0, dayIndex) * count;
-  return Array.from({ length: count }, (_, i) => list[(start + i) % list.length]);
+  if (!take) {
+    const start = Math.max(0, dayIndex) * count;
+    return Array.from({ length: count }, (_, i) => list[(start + i) % list.length]);
+  }
+  // Walk day by day so a skipped item (same author) is still available tomorrow.
+  let unused = list.slice();
+  let picked: T[] = [];
+  for (let day = 0; day <= Math.max(0, dayIndex); day++) {
+    picked = take(unused, count);
+    const chosen = new Set(picked);
+    unused = unused.filter((item) => !chosen.has(item));
+    if (!unused.length) unused = list.slice();
+  }
+  return picked;
+}
+
+/** Point sort_order at the seed file index. Does not change row data or pinned days. */
+async function syncSeedSortOrder(db: NonNullable<ReturnType<typeof getAdminSupabase>>, game: GameServer<unknown, unknown, ContentData>) {
+  const want = new Map(game.seed.map((item, i) => [item.id, i]));
+  const { data, error } = await db.from("content_items").select("id, sort_order").eq("game", game.slug);
+  if (error) throw error;
+  const changed = (data ?? []).filter((row) => want.has(row.id as string) && row.sort_order !== want.get(row.id as string));
+  // Update only sort_order. An upsert would try to insert `data` and fail the NOT NULL check.
+  for (let i = 0; i < changed.length; i += 40) {
+    const slice = changed.slice(i, i + 40);
+    const results = await Promise.all(slice.map((row) => db.from("content_items").update({ sort_order: want.get(row.id as string) }).eq("game", game.slug).eq("id", row.id)));
+    const failed = results.find((r) => r.error);
+    if (failed?.error) throw failed.error;
+  }
 }
 
 async function fromDatabase(game: GameServer<unknown, unknown, ContentData>, date: string, assign: boolean) {
   const db = getAdminSupabase()!;
   const slug = game.slug;
+
+  // Who Said It: rewrite sort_order to the seed file before choosing a new day.
+  // Pinned daily_puzzles rows are left alone.
+  if (slug === "who-said-it") await syncSeedSortOrder(db, game);
 
   const pinned = await db.from("daily_puzzles").select("content_ids").eq("game", slug).eq("puzzle_date", date).maybeSingle();
   if (pinned.error) throw pinned.error;
@@ -59,17 +90,14 @@ async function fromDatabase(game: GameServer<unknown, unknown, ContentData>, dat
 
   if (!ids) {
     if (!assign) return null;
-    const { data: pool, error } = await db
-      .from("content_items")
-      .select("id")
-      .eq("game", slug)
-      .eq("active", true)
-      .order("sort_order", { ascending: true })
-      .order("created_at", { ascending: true });
-    if (error) throw error;
+    const listed = game.takeDaily
+      ? await db.from("content_items").select("id, data, sort_order").eq("game", slug).eq("active", true).order("sort_order", { ascending: true }).order("created_at", { ascending: true })
+      : await db.from("content_items").select("id").eq("game", slug).eq("active", true).order("sort_order", { ascending: true }).order("created_at", { ascending: true });
+    if (listed.error) throw listed.error;
+    const pool = listed.data;
     if (!pool?.length) {
       // Nothing imported yet — fall back to the bundled seed so the site still works.
-      return rotate(game.seed, puzzleNumberForDate(date) - 1, game.itemsPerDay);
+      return rotate(game.seed as ContentData[], puzzleNumberForDate(date) - 1, game.itemsPerDay, game.takeDaily);
     }
     const { data: history } = await db
       .from("daily_puzzles")
@@ -78,14 +106,16 @@ async function fromDatabase(game: GameServer<unknown, unknown, ContentData>, dat
       .order("puzzle_date", { ascending: true });
     const lastUsed = new Map<string, string>();
     for (const h of history ?? []) for (const id of h.content_ids as string[]) lastUsed.set(id, h.puzzle_date);
-    const order = pool.map((p, i) => ({ id: p.id as string, i }));
+    const order = pool.map((p, i) => ({ id: p.id as string, i, data: "data" in p ? (p.data as object) : undefined }));
     // Never-used first (in sort order), then least-recently-used.
     order.sort((a, b) => {
       const la = lastUsed.get(a.id) ?? "";
       const lb = lastUsed.get(b.id) ?? "";
       return la === lb ? a.i - b.i : la < lb ? -1 : 1;
     });
-    const chosen = order.slice(0, game.itemsPerDay).map((o) => o.id);
+    const chosen = game.takeDaily
+      ? game.takeDaily(order.map((o) => ({ ...(o.data as object), id: o.id }) as ContentData), game.itemsPerDay).map((item) => item.id)
+      : order.slice(0, game.itemsPerDay).map((o) => o.id);
     // Unique (game, puzzle_date): if two requests race, the first one wins.
     await db.from("daily_puzzles").upsert({ game: slug, puzzle_date: date, content_ids: chosen }, { onConflict: "game,puzzle_date", ignoreDuplicates: true });
     const again = await db.from("daily_puzzles").select("content_ids").eq("game", slug).eq("puzzle_date", date).single();

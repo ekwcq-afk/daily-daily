@@ -75,6 +75,11 @@ export interface GameServer<G = unknown, V = unknown, C extends ContentData = Co
   slug: string;
   /** How many content items one day's puzzle uses (Who Said It = 5). */
   itemsPerDay: number;
+  /**
+   * Optional picker. `ordered` is unused items first, then least-recently used.
+   * Return `count` items. Items you skip stay unused for a later day.
+   */
+  takeDaily?: (ordered: C[], count: number) => C[];
   /** Seed data (from /data/*.json). Used for local dev & the admin "Import seed" button. */
   seed: C[];
   /** Field definitions that drive the admin form. */

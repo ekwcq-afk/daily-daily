@@ -19,7 +19,9 @@ export const halfwayServer: GameServer<number, HalfwayView, HalfwayItem> = {
     return raw as number[];
   },
 
-  evaluate([p], guesses) {
+  evaluate([raw], guesses) {
+    // Older event on the left, newer on the right, whatever order the seed used.
+    const p = raw.a.year <= raw.b.year ? raw : { ...raw, a: raw.b, b: raw.a };
     const lo = Math.floor((p.a.year + p.b.year) / 2), hi = Math.ceil((p.a.year + p.b.year) / 2);
     const rows: HalfwayView["rows"] = [];
     for (const g of guesses) {
