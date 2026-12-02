@@ -81,7 +81,7 @@ export default function Unicorn() {
       </div>
 
       {view.answer && (
-        <div className="chunky bg-gradient-to-br from-violet-500 to-cyan-400 p-5 text-center text-white animate-pop">
+        <div className="chunky p-5 text-center animate-pop">
           {view.answer.logoUrl ? <img src={view.answer.logoUrl} alt="" className="mx-auto mb-2 h-12 w-12 rounded-lg bg-white object-contain p-1" /> : <div className="text-4xl">🦄</div>}
           <div className="font-display text-3xl font-bold">{view.answer.name}</div>
           <div className="mt-1 text-sm font-semibold opacity-90">{view.answer.oneLiner}</div>
@@ -105,7 +105,7 @@ export default function Unicorn() {
             aria-expanded={open && matches.length > 0}
             aria-controls="unicorn-options"
             autoComplete="off"
-            className="chunky-sm w-full bg-card px-4 py-3 font-display text-lg font-bold outline-none focus:ring-4 focus:ring-violet-300"
+            className="chunky-sm w-full bg-card px-4 py-3 font-display text-lg font-semibold outline-none focus:ring-2 focus:ring-ink/20"
           />
           {open && matches.length > 0 && (
             <ul id="unicorn-options" role="listbox" className="chunky absolute inset-x-0 top-full z-20 mt-2 max-h-72 overflow-auto p-1">
@@ -114,7 +114,7 @@ export default function Unicorn() {
                   <button
                     onMouseDown={(e) => e.preventDefault()}
                     onClick={() => pick(m.id)}
-                    className={`w-full rounded-lg px-3 py-2 text-left font-semibold ${i === hi ? "bg-violet-500 text-white" : ""}`}
+                    className={`w-full rounded-lg px-3 py-2 text-left font-semibold ${i === hi ? "bg-ink text-paper" : ""}`}
                   >
                     {m.name}
                   </button>

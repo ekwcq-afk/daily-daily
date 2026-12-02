@@ -1,0 +1,34 @@
+import { ImageResponse } from "next/og";
+import { siteConfig } from "@config";
+
+export const ogSize = { width: 1200, height: 630 };
+
+/** Brand colors per game for share cards (Tailwind classes can't be used in OG images). */
+const COLORS: Record<string, [string, string]> = {
+  "who-said-it": ["#d946ef", "#fb923c"],
+  ranked: ["#34d399", "#3b82f6"],
+  ten: ["#fbbf24", "#f43f5e"],
+  shade: ["#8b5cf6", "#22d3ee"],
+  unicorn: ["#8b5cf6", "#22d3ee"],
+};
+
+/** A clean share card: game name, one line, and the site name. */
+export function ogCard({ title, line, slug }: { title: string; line: string; slug?: string }) {
+  const [a, b] = (slug && COLORS[slug]) || ["#111318", "#3b3f4a"];
+  return new ImageResponse(
+    (
+      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 72, background: "#f6f6f3", color: "#111318", fontFamily: "sans-serif" }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
+          <div style={{ width: 64, height: 64, borderRadius: 18, background: `linear-gradient(135deg, ${a}, ${b})` }} />
+          <div style={{ fontSize: 34, fontWeight: 600, color: "#6b6f7a" }}>{siteConfig.name}</div>
+        </div>
+        <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
+          <div style={{ fontSize: 112, fontWeight: 700, letterSpacing: -4, lineHeight: 1 }}>{title}</div>
+          <div style={{ fontSize: 40, color: "#4b4f5a", maxWidth: 950 }}>{line}</div>
+        </div>
+        <div style={{ display: "flex", height: 14, borderRadius: 7, background: `linear-gradient(90deg, ${a}, ${b})` }} />
+      </div>
+    ),
+    ogSize,
+  );
+}

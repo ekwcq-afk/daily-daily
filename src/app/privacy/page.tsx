@@ -9,9 +9,9 @@ export default function PrivacyPage() {
   const n = siteConfig.name;
   return (
     <Page>
-      <article className="chunky space-y-4 p-6 leading-relaxed [&_h2]:mt-6 [&_h2]:font-display [&_h2]:text-xl [&_h2]:font-bold">
+      <article className="chunky space-y-4 p-6 leading-relaxed [&_h2]:mt-6 [&_h2]:font-display [&_h2]:text-xl [&_h2]:font-semibold">
         <h1 className="font-display text-3xl font-bold">Privacy policy</h1>
-        <p className="text-sm text-muted">Last updated: December 1, 2026</p>
+        <p className="text-sm text-muted">Last updated: December 2, 2026</p>
         <p>{n} is a set of free daily games. This page explains what data we collect and why.</p>
 
         <h2>Playing without an account</h2>
@@ -43,12 +43,17 @@ export default function PrivacyPage() {
         </p>
         <p>Signing in sets cookies that keep you logged in.</p>
 
+        <h2>Analytics</h2>
+        <p>
+          We use Vercel Web Analytics to count page views and see which games people play. It doesn&apos;t use cookies and doesn&apos;t track you
+          across other websites.
+        </p>
+
         <h2>Content</h2>
         <p>
-          Home listings, quotes and company details are for entertainment. Home prices come from official open sale records (HM Land Registry Price
-          Paid Data for England and Wales; HDB resale prices from data.gov.sg for Singapore). We show only the town or district and a 100k price
-          range, never a street, unit number or exact price. Photos are our own, licensed, or Creative Commons images credited on the page. Quotes marked as AI-generated
-          are invented and not attributed to any real person.
+          Our games are for entertainment. Real quotes come from Wikiquote, where each is listed with its source; quotes marked as AI-generated are
+          invented and not attributed to any real person. Facts in Ranked come from Wikidata. Company details in Unicorn are summaries of public
+          information and may contain mistakes; tell us and we&apos;ll fix them.
         </p>
 
         <h2>Deleting your data</h2>

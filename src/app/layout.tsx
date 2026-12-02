@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
+import { Analytics } from "@vercel/analytics/next";
 import { Inter, Inter_Tight } from "next/font/google";
 import { siteConfig } from "@config";
 import { AuthProvider } from "@/components/AuthProvider";
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
   title: { default: `${siteConfig.name} — daily games`, template: `%s · ${siteConfig.name}` },
   description: siteConfig.tagline,
   openGraph: { title: siteConfig.name, description: siteConfig.tagline, url: siteConfig.url, siteName: siteConfig.name, type: "website" },
-  twitter: { card: "summary", title: siteConfig.name, description: siteConfig.tagline },
+  twitter: { card: "summary_large_image", title: siteConfig.name, description: siteConfig.tagline },
 };
 
 export const viewport: Viewport = {
@@ -36,6 +37,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body className="min-h-dvh font-sans antialiased">
         <AuthProvider>{children}</AuthProvider>
+        <Analytics />
         {siteConfig.adsense.clientId && (
           <Script
             id="adsense"

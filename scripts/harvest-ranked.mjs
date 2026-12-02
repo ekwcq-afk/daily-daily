@@ -17,18 +17,17 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 // prompt: what players sort by. unit formats the reveal. minLinks: fame threshold.
 const POOLS = [
   { id: "country-pop", prompt: "Sort these countries by population, biggest first", unit: "people", where: "?x wdt:P31 wd:Q6256; wdt:P1082 ?v.", minLinks: 150 },
-  { id: "country-area", prompt: "Sort these countries by area, biggest first", unit: "km²", where: "?x wdt:P31 wd:Q6256; wdt:P2046 ?v.", minLinks: 150 },
+  { id: "country-area", prompt: "Sort these countries by area, biggest first", unit: "km²", where: "?x wdt:P31 wd:Q6256. ?x p:P2046 ?st. ?st psn:P2046/wikibase:quantityAmount ?v.", scale: 1e-6, minLinks: 150 },
   { id: "city-pop", prompt: "Sort these cities by population, biggest first", unit: "people", where: "?x wdt:P31/wdt:P279* wd:Q1637706; wdt:P1082 ?v.", minLinks: 140 },
-  { id: "mountain", prompt: "Sort these mountains by height, tallest first", unit: "m", where: "?x wdt:P31 wd:Q8502; wdt:P2044 ?v.", minLinks: 50 },
-  { id: "building", prompt: "Sort these buildings by height, tallest first", unit: "m", where: "?x wdt:P31/wdt:P279* wd:Q11303; wdt:P2048 ?v.", minLinks: 30 },
-  { id: "landmark-year", prompt: "Sort these landmarks by year built, oldest first", unit: "year", asc: true, where: "?x wdt:P31/wdt:P279* wd:Q570116; wdt:P571 ?d. BIND(YEAR(?d) AS ?v)", minLinks: 80 },
-  { id: "river", prompt: "Sort these rivers by length, longest first", unit: "km", where: "?x wdt:P31 wd:Q4022; wdt:P2043 ?v.", minLinks: 60 },
-  { id: "lake", prompt: "Sort these lakes by area, biggest first", unit: "km²", where: "?x wdt:P31 wd:Q23397; wdt:P2046 ?v.", minLinks: 50 },
+  { id: "mountain", prompt: "Sort these mountains by height, tallest first", unit: "m", where: "?x wdt:P31 wd:Q8502. ?x p:P2044 ?st. ?st psn:P2044/wikibase:quantityAmount ?v.", minLinks: 50 },
+  { id: "building", prompt: "Sort these buildings by height, tallest first", unit: "m", where: "?x wdt:P31/wdt:P279* wd:Q11303. ?x p:P2048 ?st. ?st psn:P2048/wikibase:quantityAmount ?v.", minLinks: 30 },
+  { id: "river", prompt: "Sort these rivers by length, longest first", unit: "km", where: "?x wdt:P31 wd:Q4022. ?x p:P2043 ?st. ?st psn:P2043/wikibase:quantityAmount ?v.", scale: 1e-3, minLinks: 60 },
+  { id: "lake", prompt: "Sort these lakes by area, biggest first", unit: "km²", where: "?x wdt:P31 wd:Q23397. ?x p:P2046 ?st. ?st psn:P2046/wikibase:quantityAmount ?v.", scale: 1e-6, minLinks: 50 },
   { id: "film-year", prompt: "Sort these films by release year, oldest first", unit: "year", asc: true, where: "?x wdt:P31 wd:Q11424; wdt:P577 ?d. BIND(YEAR(?d) AS ?v)", minLinks: 90 },
   { id: "company-year", prompt: "Sort these companies by year founded, oldest first", unit: "year", asc: true, where: "?x wdt:P31/wdt:P279* wd:Q4830453; wdt:P571 ?d. BIND(YEAR(?d) AS ?v)", minLinks: 70 },
-  { id: "person-born", prompt: "Sort these actors by age, oldest first", unit: "year", asc: true, where: "?x wdt:P31 wd:Q5; wdt:P106 wd:Q33999; wdt:P569 ?d. BIND(YEAR(?d) AS ?v)", minLinks: 110 },
-  { id: "musician-born", prompt: "Sort these musicians by age, oldest first", unit: "year", asc: true, where: "?x wdt:P31 wd:Q5; wdt:P106 wd:Q177220; wdt:P569 ?d. BIND(YEAR(?d) AS ?v)", minLinks: 110 },
-  { id: "island", prompt: "Sort these islands by area, biggest first", unit: "km²", where: "?x wdt:P31 wd:Q23442; wdt:P2046 ?v.", minLinks: 70 },
+  { id: "person-born", prompt: "Sort these actors by age, oldest first", unit: "year", asc: true, where: "?x wdt:P31 wd:Q5; wdt:P106 wd:Q33999; wdt:P569 ?d. BIND(YEAR(?d) AS ?v) FILTER(?v >= 1920)", minLinks: 110 },
+  { id: "musician-born", prompt: "Sort these musicians by age, oldest first", unit: "year", asc: true, where: "?x wdt:P31 wd:Q5; wdt:P106 wd:Q177220; wdt:P569 ?d. BIND(YEAR(?d) AS ?v) FILTER(?v >= 1920)", minLinks: 110 },
+  { id: "island", prompt: "Sort these islands by area, biggest first", unit: "km²", where: "?x wdt:P31 wd:Q23442. ?x p:P2046 ?st. ?st psn:P2046/wikibase:quantityAmount ?v.", scale: 1e-6, minLinks: 70 },
   { id: "us-state-pop", prompt: "Sort these US states by population, biggest first", unit: "people", where: "?x wdt:P31 wd:Q35657; wdt:P1082 ?v.", minLinks: 0 },
 ];
 
@@ -43,7 +42,7 @@ async function pool(p) {
     if (res.ok) {
       const rows = (await res.json()).results.bindings;
       return rows
-        .map((b) => ({ name: b.xLabel.value, value: Number(b.val.value), links: Number(b.l.value), qid: b.x.value.split("/").pop() }))
+        .map((b) => ({ name: b.xLabel.value, value: Math.round(Number(b.val.value) * (p.scale ?? 1) * 10) / 10, links: Number(b.l.value), qid: b.x.value.split("/").pop() }))
         .filter((r) => Number.isFinite(r.value) && r.value > 0 && !/^Q\d+$/.test(r.name));
     }
     console.error(`  ${p.id}: HTTP ${res.status}, retrying`);

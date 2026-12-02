@@ -3,14 +3,16 @@ import { siteConfig } from "@config";
 
 export function Footer() {
   return (
-    <footer className="mx-auto max-w-xl px-4 pb-10 pt-6 text-center text-sm text-muted">
-      <nav className="mb-2 flex flex-wrap justify-center gap-x-4 gap-y-1 font-semibold">
-        <Link href="/">Games</Link>
-        <Link href="/leaderboard">Leaderboards</Link>
-        <Link href="/leagues">Leagues</Link>
-        <Link href="/privacy">Privacy</Link>
+    <footer className="mx-auto max-w-xl px-4 pb-10 pt-8 text-center text-sm text-muted">
+      <nav className="mb-3 flex flex-wrap justify-center gap-x-5 gap-y-1.5 font-medium">
+        <Link href="/" className="hover:text-ink">Games</Link>
+        <Link href="/leaderboard" className="hover:text-ink">Leaderboards</Link>
+        <Link href="/leagues" className="hover:text-ink">Leagues</Link>
+        <Link href="/about" className="hover:text-ink">About</Link>
+        <Link href="/privacy" className="hover:text-ink">Privacy</Link>
+        <Link href="/terms" className="hover:text-ink">Terms</Link>
       </nav>
-      © {new Date().getFullYear()} {siteConfig.name}. Just for fun — not financial or real-estate advice.
+      © {new Date().getFullYear()} {siteConfig.name}. Free daily games, just for fun.
     </footer>
   );
 }
