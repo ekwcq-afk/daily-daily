@@ -1,482 +1,3996 @@
 [
   {
-    "id": "l001",
-    "city": "Austin",
-    "state": "TX",
-    "beds": 3,
-    "baths": 2,
-    "sqft": 1850,
-    "yearBuilt": 2004,
-    "price": 720000,
-    "photos": [
-      "/placeholders/exterior-1.svg",
-      "/placeholders/living-2.svg",
-      "/placeholders/kitchen-1.svg",
-      "/placeholders/backyard-2.svg"
-    ]
+    "id": "fr-20251281550",
+    "location": "Paris 18e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 220000,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 27 m² (291 sq ft)",
+      "Rooms: 2",
+      "Sold: Jun 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "25 Rue Lambert, 75018 Paris 18e Arrondissement · 48.888999,2.344928"
   },
   {
-    "id": "l002",
-    "city": "Boise",
-    "state": "ID",
-    "beds": 4,
-    "baths": 2.5,
-    "sqft": 2400,
-    "yearBuilt": 2016,
-    "price": 605000,
-    "photos": [
-      "/placeholders/exterior-2.svg",
-      "/placeholders/living-3.svg",
-      "/placeholders/kitchen-2.svg",
-      "/placeholders/backyard-3.svg"
-    ]
+    "id": "sg-cea033a4ad",
+    "location": "Bedok, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 692000,
+    "details": [
+      "Home: HDB 5-room flat",
+      "Floor area: 117 m² (1,259 sq ft)",
+      "Storey: 04 to 06",
+      "Lease began: 1976",
+      "Sold: Nov 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 20 Bedok Sth Rd · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%2020%20Bedok%20Sth%20Rd%20Singapore&title=Special:MediaSearch&type=image"
   },
   {
-    "id": "l003",
-    "city": "Cleveland",
-    "state": "OH",
-    "beds": 3,
-    "baths": 1.5,
-    "sqft": 1550,
-    "yearBuilt": 1928,
-    "price": 185000,
-    "photos": [
-      "/placeholders/exterior-3.svg",
-      "/placeholders/living-1.svg",
-      "/placeholders/kitchen-3.svg",
-      "/placeholders/backyard-1.svg"
-    ]
+    "id": "ny-4-10168-16-20260814-705000",
+    "location": "South Jamaica, Queens, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 705000,
+    "details": [
+      "Home: One-family house",
+      "Size: 1,185 sq ft (110 m²)",
+      "Built: 1920",
+      "Sold: Aug 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "107-24 165 Street, Queens, NY 11433"
   },
   {
-    "id": "l004",
-    "city": "Seattle",
-    "state": "WA",
-    "beds": 3,
-    "baths": 2,
-    "sqft": 1720,
-    "yearBuilt": 1952,
+    "id": "gb-5f5a685f2c39",
+    "location": "Harlow (CM20), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 257000,
+    "details": [
+      "Home: Flat / maisonette",
+      "Tenure: Leasehold",
+      "New build: No",
+      "Area: Harlow",
+      "Sold: Apr 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "39, Broomfield, CM20 2JZ · photo search: https://www.geograph.org.uk/search.php?q=CM20%202JZ"
+  },
+  {
+    "id": "tw-rpoomlplohkgfca87da",
+    "location": "Zhongshan, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 15800000,
+    "details": [
+      "Home: Walk-up apartment (no elevator)",
+      "Floor area: 78 m² (24 ping, includes shared space)",
+      "Layout: 3 bed · 2 living · 2 bath",
+      "Sold: Jun 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市中山區雙城街４９巷９之１號二樓"
+  },
+  {
+    "id": "ie-019df75268",
+    "location": "County Cork, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 297000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Cork",
+      "Sold: Apr 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "16 Cul Na Greine, Drimoleague, Cork P47PN23"
+  },
+  {
+    "id": "fr-202547604",
+    "location": "Nice, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 152190,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 35 m² (377 sq ft)",
+      "Rooms: 1",
+      "Sold: May 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "14 Av Pauliani, 06000 Nice · 43.705109,7.279237"
+  },
+  {
+    "id": "sg-a7856a956d",
+    "location": "Choa Chu Kang, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 500000,
+    "details": [
+      "Home: HDB 3-room flat",
+      "Floor area: 67 m² (721 sq ft)",
+      "Storey: 07 to 09",
+      "Lease began: 2018",
+      "Sold: Sep 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 801C Keat Hong Cl · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20801C%20Keat%20Hong%20Cl%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-3-8538-52-20261015-820000",
+    "location": "Marine Park, Brooklyn, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 820000,
+    "details": [
+      "Home: One-family house",
+      "Size: 956 sq ft (89 m²)",
+      "Built: 1925",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "2134 Ryder St, Brooklyn, NY 11234"
+  },
+  {
+    "id": "gb-5f5a685f5615",
+    "location": "Appleby-In-Westmorland (CA16), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 165000,
+    "details": [
+      "Home: Terraced house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Westmorland and Furness",
+      "Sold: Feb 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "43, Boroughgate, CA16 6XG · photo search: https://www.geograph.org.uk/search.php?q=CA16%206XG"
+  },
+  {
+    "id": "tw-rpwnmlslphkgfea56da",
+    "location": "Shilin, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 16300000,
+    "details": [
+      "Home: Walk-up apartment (no elevator)",
+      "Floor area: 62 m² (19 ping, includes shared space)",
+      "Layout: 5 bed · 2 living · 2 bath",
+      "Built: 1968",
+      "Sold: May 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市士林區美崙街８２巷１６號二樓"
+  },
+  {
+    "id": "ie-f9166bb5af",
+    "location": "Dublin 8, County Dublin, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 245000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Dublin",
+      "Sold: Feb 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "4 Lombard Court, Vincent Street, Dublin 8 D08YD54"
+  },
+  {
+    "id": "fr-2025134797",
+    "location": "Marseille 9e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 300000,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 67 m² (721 sq ft)",
+      "Rooms: 3",
+      "Sold: Sep 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "5219 Av Campagne Berger, 13009 Marseille 9e Arrondissement · 43.259199,5.422067"
+  },
+  {
+    "id": "sg-59c8b6fcb7",
+    "location": "Yishun, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 453000,
+    "details": [
+      "Home: HDB 3-room flat",
+      "Floor area: 67 m² (721 sq ft)",
+      "Storey: 04 to 06",
+      "Lease began: 2015",
+      "Sold: Nov 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 335A Yishun St 31 · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20335A%20Yishun%20St%2031%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-3-5280-47-20260529-625000",
+    "location": "Windsor Terrace, Brooklyn, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 625000,
+    "details": [
+      "Home: Co-op apartment (elevator building)",
+      "Built: 1940",
+      "Sold: May 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "140 East 2nd Street, Brooklyn, NY 11218"
+  },
+  {
+    "id": "gb-5f5a686008f4",
+    "location": "Walton-On-Thames (KT12), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 335000,
+    "details": [
+      "Home: Terraced house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Elmbridge",
+      "Sold: Sep 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "4, Telford Drive, KT12 2YH · photo search: https://www.geograph.org.uk/search.php?q=KT12%202YH"
+  },
+  {
+    "id": "tw-rpvnmltjohkgfda78da",
+    "location": "Songshan, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 11080000,
+    "details": [
+      "Home: High-rise apartment (11+ floors)",
+      "Floor area: 30 m² (9 ping, includes shared space)",
+      "Layout: 1 bed · 1 living · 1 bath",
+      "Built: 1989",
+      "Sold: Jun 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市松山區復興南路一段６３號八樓"
+  },
+  {
+    "id": "ie-0920e35049",
+    "location": "Clarecastle, County Clare, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 405000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Clare",
+      "Sold: May 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "45 Meadow View, Creggaun Na Hilla, Clarecastle V95R97A"
+  },
+  {
+    "id": "fr-20251310715",
+    "location": "Paris 13e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 430000,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 44 m² (474 sq ft)",
+      "Rooms: 3",
+      "Sold: Oct 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "16 Rue Des Wallons, 75013 Paris 13e Arrondissement · 48.83886,2.359742"
+  },
+  {
+    "id": "sg-081a89ea71",
+    "location": "Punggol, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 750000,
+    "details": [
+      "Home: HDB 4-room flat",
+      "Floor area: 92 m² (990 sq ft)",
+      "Storey: 13 to 15",
+      "Lease began: 2016",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 308A Punggol Walk · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20308A%20Punggol%20Walk%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-4-8143-26-20261016-960000",
+    "location": "Little Neck, Queens, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 960000,
+    "details": [
+      "Home: One-family house",
+      "Size: 1,720 sq ft (160 m²)",
+      "Built: 1925",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "41-12 Glenwood Street, Queens, NY 11363"
+  },
+  {
+    "id": "gb-5f5a685fa768",
+    "location": "Margate (CT9), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 445000,
+    "details": [
+      "Home: Semi-detached house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Thanet",
+      "Sold: Jun 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "17, Wentworth Avenue, CT9 5HW · photo search: https://www.geograph.org.uk/search.php?q=CT9%205HW"
+  },
+  {
+    "id": "tw-rpqomlnlohkgfaa67da",
+    "location": "Wenshan, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 20180000,
+    "details": [
+      "Home: Walk-up apartment (no elevator)",
+      "Floor area: 96 m² (29 ping, includes shared space)",
+      "Layout: 3 bed · 2 living · 2 bath",
+      "Built: 1969",
+      "Sold: Apr 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市文山區育英街２巷１６號"
+  },
+  {
+    "id": "ie-d67429834e",
+    "location": "County Kerry, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 130000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Kerry",
+      "Sold: Apr 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "Curraghbeg, Glencarr, Co Kerry V93C6R0"
+  },
+  {
+    "id": "fr-20251308231",
+    "location": "Paris 12e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 472940,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 44 m² (474 sq ft)",
+      "Rooms: 2",
+      "Sold: Sep 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "36 Rue De Picpus, 75012 Paris 12e Arrondissement · 48.844782,2.394436"
+  },
+  {
+    "id": "sg-33b2ad0763",
+    "location": "Sengkang, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 878000,
+    "details": [
+      "Home: HDB executive flat",
+      "Floor area: 125 m² (1,345 sq ft)",
+      "Storey: 07 to 09",
+      "Lease began: 2003",
+      "Sold: Nov 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 315B Anchorvale Rd · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20315B%20Anchorvale%20Rd%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-3-6123-49-20260305-300000",
+    "location": "Bay Ridge, Brooklyn, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 300000,
+    "details": [
+      "Home: Co-op apartment (elevator building)",
+      "Built: 1928",
+      "Sold: Mar 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "9524 Fort Hamilton Parkway, Brooklyn, NY 11209"
+  },
+  {
+    "id": "gb-5f5a685f3120",
+    "location": "London (W13), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 517500,
+    "details": [
+      "Home: Flat / maisonette",
+      "Tenure: Leasehold",
+      "New build: No",
+      "Area: Ealing",
+      "Sold: Dec 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "ELTHAM COURT, Berwick Close, W13 8BL · photo search: https://www.geograph.org.uk/search.php?q=W13%208BL"
+  },
+  {
+    "id": "tw-rpqnmlnjohkgfda67da",
+    "location": "Xinyi, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 24000000,
+    "details": [
+      "Home: High-rise apartment (11+ floors)",
+      "Floor area: 150 m² (45 ping, includes shared space)",
+      "Layout: 4 bed · 1 living · 3 bath",
+      "Built: 1992",
+      "Sold: Nov 2024"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市信義區吳興街６００巷１１４號五樓"
+  },
+  {
+    "id": "ie-a60112fb29",
+    "location": "Dublin 4, County Dublin, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 495000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Dublin",
+      "Sold: Mar 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "36 Penrose St, Ringsend, Dublin 4 D04YY57"
+  },
+  {
+    "id": "fr-20251274514",
+    "location": "Paris 20e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 604800,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 68 m² (732 sq ft)",
+      "Rooms: 4",
+      "Sold: Feb 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "148 Rue De Belleville, 75020 Paris 20e Arrondissement · 48.875296,2.390623"
+  },
+  {
+    "id": "sg-0c32a7cb00",
+    "location": "Geylang, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 302500,
+    "details": [
+      "Home: HDB 3-room flat",
+      "Floor area: 63.1 m² (679 sq ft)",
+      "Storey: 07 to 09",
+      "Lease began: 1971",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 36 Circuit Rd · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%2036%20Circuit%20Rd%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-5-6164-28-20260423-585000",
+    "location": "Rossville, Staten Island, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 585000,
+    "details": [
+      "Home: Two-family house",
+      "Size: 2,970 sq ft (276 m²)",
+      "Built: 2024",
+      "Units in building: 2",
+      "Sold: Apr 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "54 Knesel Street, Staten Island, NY 10309"
+  },
+  {
+    "id": "gb-5f5a6860356f",
+    "location": "Worthing (BN11), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 625000,
+    "details": [
+      "Home: Detached house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Worthing",
+      "Sold: Sep 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "10, Wallace Avenue, BN11 5RA · photo search: https://www.geograph.org.uk/search.php?q=BN11%205RA"
+  },
+  {
+    "id": "tw-rprnmlqlohkgfba08da",
+    "location": "Wanhua, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 7100000,
+    "details": [
+      "Home: Walk-up apartment (no elevator)",
+      "Floor area: 37 m² (11 ping, includes shared space)",
+      "Layout: 1 bed · 1 living · 1 bath",
+      "Built: 1975",
+      "Sold: May 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市萬華區萬大路１８７巷１弄１５號三樓"
+  },
+  {
+    "id": "ie-ef52ce8ef8",
+    "location": "Clonsilla Dublin 15, County Dublin, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 598000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Dublin",
+      "Sold: Mar 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "1 Allendale Green, Phibblestown, Clonsilla Dublin 15 D15A9C5"
+  },
+  {
+    "id": "fr-2025136994",
+    "location": "Marseille 13e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 60000,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 60 m² (646 sq ft)",
+      "Rooms: 3",
+      "Sold: Oct 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "67 Av De La Rose, 13013 Marseille 13e Arrondissement · 43.326294,5.419014"
+  },
+  {
+    "id": "sg-f1da300eeb",
+    "location": "Queenstown, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 908000,
+    "details": [
+      "Home: HDB 4-room flat",
+      "Floor area: 95 m² (1,023 sq ft)",
+      "Storey: 07 to 09",
+      "Lease began: 2012",
+      "Sold: Nov 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 28C Dover Cres · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%2028C%20Dover%20Cres%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-1-877-74-20260611-460000",
+    "location": "Gramercy, Manhattan, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 460000,
+    "details": [
+      "Home: Co-op apartment (elevator building)",
+      "Built: 1931",
+      "Sold: Jun 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "4 Lexington Avenue, Manhattan, NY 10010"
+  },
+  {
+    "id": "gb-5f5a685f5622",
+    "location": "Whitehaven (CA28), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 56000,
+    "details": [
+      "Home: Flat / maisonette",
+      "Tenure: Leasehold",
+      "New build: No",
+      "Area: Cumberland",
+      "Sold: Jul 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "12, Michael Street, CA28 7PW · photo search: https://www.geograph.org.uk/search.php?q=CA28%207PW"
+  },
+  {
+    "id": "tw-rprnmlpkphkgffa38da",
+    "location": "Da'an, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 28580000,
+    "details": [
+      "Home: High-rise apartment (11+ floors)",
+      "Floor area: 103 m² (31 ping, includes shared space)",
+      "Layout: 2 bed · 2 living · 1 bath",
+      "Built: 1985",
+      "Sold: Dec 2024"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市大安區復興南路二段１５１巷３０弄１號十三樓"
+  },
+  {
+    "id": "ie-509666c3a0",
+    "location": "Dublin 13, County Dublin, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 670000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Dublin",
+      "Sold: Aug 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "49 Admiral Park, Baldoyle, Dublin 13 D13F2H5"
+  },
+  {
+    "id": "fr-20251294416",
+    "location": "Paris 11e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 665000,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 70 m² (753 sq ft)",
+      "Rooms: 3",
+      "Sold: Jan 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "9 Bd Jules Ferry, 75011 Paris 11e Arrondissement · 48.867159,2.367828"
+  },
+  {
+    "id": "sg-3ac01eaf67",
+    "location": "Tampines, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 1050000,
+    "details": [
+      "Home: HDB executive flat",
+      "Floor area: 150 m² (1,615 sq ft)",
+      "Storey: 01 to 03",
+      "Lease began: 1984",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 151 Tampines St 12 · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20151%20Tampines%20St%2012%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-4-3321-43-20260318-241000",
+    "location": "Kew Gardens, Queens, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 241000,
+    "details": [
+      "Home: Co-op apartment (elevator building)",
+      "Built: 1960",
+      "Sold: Mar 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "83-60 118th Street, Queens, NY 11415"
+  },
+  {
+    "id": "gb-5f5a68603a92",
+    "location": "Chippenham (SN14), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 700000,
+    "details": [
+      "Home: Terraced house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Wiltshire",
+      "Sold: Sep 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "10, High Street, SN14 8DD · photo search: https://www.geograph.org.uk/search.php?q=SN14%208DD"
+  },
+  {
+    "id": "tw-rppomltkqhkgfea68da",
+    "location": "Beitou, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 30500000,
+    "details": [
+      "Home: High-rise apartment (11+ floors)",
+      "Floor area: 150 m² (45 ping, includes shared space)",
+      "Layout: 3 bed · 2 living · 2 bath",
+      "Built: 2025",
+      "Sold: Apr 2021"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市北投區磺港路８６號四樓之１"
+  },
+  {
+    "id": "ie-8cb7e5d62b",
+    "location": "Dublin 3, County Dublin, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 751000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Dublin",
+      "Sold: Sep 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "99 Seapark Dr, Clontarf, Dublin 3 D03K2X6"
+  },
+  {
+    "id": "fr-20251283401",
+    "location": "Paris 9e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 752150,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 68 m² (732 sq ft)",
+      "Rooms: 4",
+      "Sold: Jul 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "6 Rue De L Agent Bailly, 75009 Paris 9e Arrondissement · 48.878566,2.341915"
+  },
+  {
+    "id": "sg-6cba57c90f",
+    "location": "Toa Payoh, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 1150000,
+    "details": [
+      "Home: HDB 4-room flat",
+      "Floor area: 93 m² (1,001 sq ft)",
+      "Storey: 10 to 12",
+      "Lease began: 2021",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 101A Bidadari Pk Dr · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20101A%20Bidadari%20Pk%20Dr%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-4-7738-1-20260930-195000",
+    "location": "Oakland Gardens, Queens, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 195000,
+    "details": [
+      "Home: Co-op apartment (elevator building)",
+      "Built: 1952",
+      "Sold: Sep 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "73-03 Bell Blvd, Queens, NY 11364"
+  },
+  {
+    "id": "gb-5f5a68601c62",
+    "location": "Sunderland (SR3), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 250000,
+    "details": [
+      "Home: Semi-detached house",
+      "Tenure: Leasehold",
+      "New build: No",
+      "Area: Sunderland",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "41, Silksworth Lane, SR3 1LW · photo search: https://www.geograph.org.uk/search.php?q=SR3%201LW"
+  },
+  {
+    "id": "tw-rpsnmlmkqhkgfca08ea",
+    "location": "Neihu, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 5700000,
+    "details": [
+      "Home: Walk-up apartment (no elevator)",
+      "Floor area: 34 m² (10 ping, includes shared space)",
+      "Layout: 1 bed · 1 living · 1 bath",
+      "Built: 1979",
+      "Sold: Jun 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市內湖區內湖路三段５９巷７弄１１號二樓"
+  },
+  {
+    "id": "ie-8341d514c4",
+    "location": "Dublin 16, County Dublin, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 875000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Dublin",
+      "Sold: Jan 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "88 Coolamber Park, Knocklyon, Dublin 16 D16K6W6"
+  },
+  {
+    "id": "fr-20251290073",
+    "location": "Paris 8e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 865320,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 80 m² (861 sq ft)",
+      "Rooms: 3",
+      "Sold: Nov 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "48 Rue Du Colisee, 75008 Paris 8e Arrondissement · 48.871803,2.311651"
+  },
+  {
+    "id": "sg-1e01dea0b8",
+    "location": "Hougang, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 1275888,
+    "details": [
+      "Home: HDB executive flat",
+      "Floor area: 148 m² (1,593 sq ft)",
+      "Storey: 07 to 09",
+      "Lease began: 1992",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 222 Hougang St 21 · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20222%20Hougang%20St%2021%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-5-3328-32-20260917-715000",
+    "location": "Dongan Hills, Staten Island, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 715000,
+    "details": [
+      "Home: One-family house",
+      "Size: 1,200 sq ft (111 m²)",
+      "Built: 1970",
+      "Sold: Sep 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "76 S. Railroad Avenue, Staten Island, NY 10305"
+  },
+  {
+    "id": "gb-5f5a685feac2",
+    "location": "London (E12), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 855000,
+    "details": [
+      "Home: Terraced house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Redbridge",
+      "Sold: Jan 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "50, Empress Avenue, E12 5EU · photo search: https://www.geograph.org.uk/search.php?q=E12%205EU"
+  },
+  {
+    "id": "tw-rpqnmlkmohkgfaa47ea",
+    "location": "Zhongzheng, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 33000000,
+    "details": [
+      "Home: Mid-rise apartment with elevator",
+      "Floor area: 154 m² (47 ping, includes shared space)",
+      "Layout: 4 bed · 2 living · 2 bath",
+      "Built: 1980",
+      "Sold: Mar 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市中正區中華路二段７５巷４４號之１六樓"
+  },
+  {
+    "id": "ie-9154c9a3a0",
+    "location": "County Sligo, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 80000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Sligo",
+      "Sold: Jun 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "Cuilmore, Gurteen, County Sligo"
+  },
+  {
+    "id": "fr-20251281889",
+    "location": "Paris 17e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 1002000,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 97 m² (1,044 sq ft)",
+      "Rooms: 5",
+      "Sold: Jun 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "38 Rue Vernier, 75017 Paris 17e Arrondissement · 48.884787,2.291166"
+  },
+  {
+    "id": "sg-01fac68900",
+    "location": "Clementi, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 610000,
+    "details": [
+      "Home: HDB 4-room flat",
+      "Floor area: 92 m² (990 sq ft)",
+      "Storey: 07 to 09",
+      "Lease began: 1980",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 310 Clementi Ave 4 · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20310%20Clementi%20Ave%204%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-1-1336-10-20260309-849000",
+    "location": "Midtown East, Manhattan, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 849000,
+    "details": [
+      "Home: Co-op apartment (elevator building)",
+      "Built: 1928",
+      "Sold: Mar 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "321 East 43rd Street, Manhattan, NY 10017"
+  },
+  {
+    "id": "gb-5f5a685f5743",
+    "location": "Wrexham (LL14), Wales",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 102500,
+    "details": [
+      "Home: Semi-detached house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Wrexham",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "26, Walden Crescent, LL14 5LH · photo search: https://www.geograph.org.uk/search.php?q=LL14%205LH"
+  },
+  {
+    "id": "tw-rpspmlqkmhkgfba08da",
+    "location": "Datong, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 38460000,
+    "details": [
+      "Home: High-rise apartment (11+ floors)",
+      "Floor area: 114 m² (35 ping, includes shared space)",
+      "Layout: 2 bed · 2 living · 1 bath",
+      "Built: 2025",
+      "Sold: May 2022"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市大同區承德路二段１０１號十一樓之２"
+  },
+  {
+    "id": "ie-9ce0a85b2e",
+    "location": "Drogheda, County Louth, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 360000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Louth",
+      "Sold: Apr 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "88 Beaulieu Village, Termonfeckin Road, Drogheda A92TRX8"
+  },
+  {
+    "id": "fr-2025886188",
+    "location": "Lyon 7e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 206735,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 41 m² (441 sq ft)",
+      "Rooms: 2",
+      "Sold: Sep 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "10 All Leopold Sedar Senghor, 69007 Lyon 7e Arrondissement · 45.735624,4.831951"
+  },
+  {
+    "id": "sg-2ef8cb2a32",
+    "location": "Ang Mo Kio, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 510000,
+    "details": [
+      "Home: HDB 4-room flat",
+      "Floor area: 93 m² (1,001 sq ft)",
+      "Storey: 04 to 06",
+      "Lease began: 1981",
+      "Sold: Sep 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 182 Ang Mo Kio Ave 5 · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20182%20Ang%20Mo%20Kio%20Ave%205%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-1-1836-36-20260220-675000",
+    "location": "Manhattan Valley, Manhattan, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 675000,
+    "details": [
+      "Home: Co-op apartment (elevator building)",
+      "Built: 1929",
+      "Sold: Feb 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "410 Central Park West, Manhattan, NY 10025"
+  },
+  {
+    "id": "gb-5f5a685f5eb3",
+    "location": "Exeter (EX6), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 300000,
+    "details": [
+      "Home: Terraced house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Teignbridge",
+      "Sold: Sep 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "1, Courtenay Terrace, EX6 8QQ · photo search: https://www.geograph.org.uk/search.php?q=EX6%208QQ"
+  },
+  {
+    "id": "tw-rpvnmlskphkgffa09da",
+    "location": "Da'an, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 41500000,
+    "details": [
+      "Home: Walk-up apartment (no elevator)",
+      "Floor area: 152 m² (46 ping, includes shared space)",
+      "Layout: 5 bed · 2 living · 2 bath",
+      "Built: 1970",
+      "Sold: May 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市大安區麗水街３１之１號"
+  },
+  {
+    "id": "ie-e877b7da6e",
+    "location": "County Mayo, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 197500,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Mayo",
+      "Sold: May 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "Claremount, Claremorris, Mayo F12ER22"
+  },
+  {
+    "id": "fr-2025127751",
+    "location": "Marseille 11e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 102416,
+    "details": [
+      "Home: House",
+      "Floor area: 40 m² (431 sq ft)",
+      "Rooms: 2",
+      "Plot: 267 m²",
+      "Sold: May 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "32 Tsse Des Loubets, 13011 Marseille 11e Arrondissement · 43.292664,5.469921"
+  },
+  {
+    "id": "sg-4d2a6e639c",
+    "location": "Bukit Panjang, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 425000,
+    "details": [
+      "Home: HDB 4-room flat",
+      "Floor area: 84 m² (904 sq ft)",
+      "Storey: 04 to 06",
+      "Lease began: 1987",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 218 Petir Rd · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20218%20Petir%20Rd%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-4-16169-32-20260618-980000",
+    "location": "Hammels, Queens, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 980000,
+    "details": [
+      "Home: Two-family house",
+      "Size: 2,893 sq ft (269 m²)",
+      "Built: 2004",
+      "Units in building: 2",
+      "Sold: Jun 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "182 Beach 97th Street, Queens, NY 11693"
+  },
+  {
+    "id": "gb-5f5a685fb907",
+    "location": "Loughborough (LE12), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 905000,
+    "details": [
+      "Home: Detached house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Charnwood",
+      "Sold: Sep 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "17, Wood Lane, LE12 8DA · photo search: https://www.geograph.org.uk/search.php?q=LE12%208DA"
+  },
+  {
+    "id": "tw-rptpmlkkmhkgfba57da",
+    "location": "Datong, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 43390000,
+    "details": [
+      "Home: High-rise apartment (11+ floors)",
+      "Floor area: 114 m² (35 ping, includes shared space)",
+      "Layout: 2 bed · 2 living · 1 bath",
+      "Built: 2025",
+      "Sold: Mar 2024"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市大同區承德路二段１０１號二十一樓之２"
+  },
+  {
+    "id": "ie-be2db1875c",
+    "location": "County Kildare, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 375000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Kildare",
+      "Sold: Oct 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "27 Melitta Park, Kildare, Kildare R51YD85"
+  },
+  {
+    "id": "fr-20251299238",
+    "location": "Paris 15e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 1077000,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 87 m² (936 sq ft)",
+      "Rooms: 3",
+      "Sold: Apr 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "15 Rue Cepre, 75015 Paris 15e Arrondissement · 48.846218,2.302823"
+  },
+  {
+    "id": "sg-e7825efcec",
+    "location": "Woodlands, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 733000,
+    "details": [
+      "Home: HDB 5-room flat",
+      "Floor area: 112 m² (1,206 sq ft)",
+      "Storey: 07 to 09",
+      "Lease began: 2013",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 572A Woodlands Ave 1 · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20572A%20Woodlands%20Ave%201%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-3-6568-33-20260427-327000",
+    "location": "Ocean Parkway-North, Brooklyn, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 327000,
+    "details": [
+      "Home: Co-op apartment (elevator building)",
+      "Built: 1964",
+      "Sold: Apr 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "1360 Ocean Parkway, Brooklyn, NY 11230"
+  },
+  {
+    "id": "gb-5f5a685f4958",
+    "location": "Middlesbrough (TS6), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 400000,
+    "details": [
+      "Home: Detached house",
+      "Tenure: Freehold",
+      "New build: Yes",
+      "Area: Redcar and Cleveland",
+      "Sold: Dec 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "169, Whinfell Drive, TS6 0DS · photo search: https://www.geograph.org.uk/search.php?q=TS6%200DS"
+  },
+  {
+    "id": "tw-rppnmlnlohkgfda87ea",
+    "location": "Songshan, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 14090000,
+    "details": [
+      "Home: High-rise apartment (11+ floors)",
+      "Floor area: 55 m² (17 ping, includes shared space)",
+      "Built: 1984",
+      "Sold: Apr 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市松山區民權東路三段１４２號十樓之５"
+  },
+  {
+    "id": "ie-bdd1d852f4",
+    "location": "Bray, County Wicklow, Ireland",
+    "country": "IE",
+    "currency": "EUR",
     "price": 975000,
-    "photos": [
-      "/placeholders/exterior-1.svg",
-      "/placeholders/living-2.svg",
-      "/placeholders/kitchen-1.svg",
-      "/placeholders/backyard-2.svg"
-    ]
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Wicklow",
+      "Sold: May 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "Ivanhoe, Putland Rd, Bray A98T1W7"
   },
   {
-    "id": "l005",
-    "city": "Phoenix",
-    "state": "AZ",
-    "beds": 4,
-    "baths": 2,
-    "sqft": 2100,
-    "yearBuilt": 1998,
-    "price": 470000,
-    "photos": [
-      "/placeholders/exterior-2.svg",
-      "/placeholders/living-3.svg",
-      "/placeholders/kitchen-2.svg",
-      "/placeholders/backyard-3.svg"
-    ]
-  },
-  {
-    "id": "l006",
-    "city": "Brooklyn",
-    "state": "NY",
-    "beds": 2,
-    "baths": 1,
-    "sqft": 950,
-    "yearBuilt": 1931,
-    "price": 970000,
-    "photos": [
-      "/placeholders/exterior-3.svg",
-      "/placeholders/living-1.svg",
-      "/placeholders/kitchen-3.svg",
-      "/placeholders/backyard-1.svg"
-    ]
-  },
-  {
-    "id": "l007",
-    "city": "Nashville",
-    "state": "TN",
-    "beds": 3,
-    "baths": 2.5,
-    "sqft": 2050,
-    "yearBuilt": 2012,
-    "price": 485000,
-    "photos": [
-      "/placeholders/exterior-1.svg",
-      "/placeholders/living-2.svg",
-      "/placeholders/kitchen-1.svg",
-      "/placeholders/backyard-2.svg"
-    ]
-  },
-  {
-    "id": "l008",
-    "city": "Miami",
-    "state": "FL",
-    "beds": 2,
-    "baths": 2,
-    "sqft": 1200,
-    "yearBuilt": 2008,
-    "price": 685000,
-    "photos": [
-      "/placeholders/exterior-2.svg",
-      "/placeholders/living-3.svg",
-      "/placeholders/kitchen-2.svg",
-      "/placeholders/backyard-3.svg"
-    ]
-  },
-  {
-    "id": "l009",
-    "city": "Denver",
-    "state": "CO",
-    "beds": 3,
-    "baths": 2,
-    "sqft": 1650,
-    "yearBuilt": 1962,
-    "price": 680000,
-    "photos": [
-      "/placeholders/exterior-3.svg",
-      "/placeholders/living-1.svg",
-      "/placeholders/kitchen-3.svg",
-      "/placeholders/backyard-1.svg"
-    ]
-  },
-  {
-    "id": "l010",
-    "city": "Detroit",
-    "state": "MI",
-    "beds": 3,
-    "baths": 1,
-    "sqft": 1300,
-    "yearBuilt": 1925,
-    "price": 115000,
-    "photos": [
-      "/placeholders/exterior-1.svg",
-      "/placeholders/living-2.svg",
-      "/placeholders/kitchen-1.svg",
-      "/placeholders/backyard-2.svg"
-    ]
-  },
-  {
-    "id": "l011",
-    "city": "San Jose",
-    "state": "CA",
-    "beds": 4,
-    "baths": 2,
-    "sqft": 1800,
-    "yearBuilt": 1965,
-    "price": 1550000,
-    "photos": [
-      "/placeholders/exterior-2.svg",
-      "/placeholders/living-3.svg",
-      "/placeholders/kitchen-2.svg",
-      "/placeholders/backyard-3.svg"
-    ]
-  },
-  {
-    "id": "l012",
-    "city": "Raleigh",
-    "state": "NC",
-    "beds": 4,
-    "baths": 3,
-    "sqft": 2600,
-    "yearBuilt": 2010,
-    "price": 485000,
-    "photos": [
-      "/placeholders/exterior-3.svg",
-      "/placeholders/living-1.svg",
-      "/placeholders/kitchen-3.svg",
-      "/placeholders/backyard-1.svg"
-    ]
-  },
-  {
-    "id": "l013",
-    "city": "Portland",
-    "state": "OR",
-    "beds": 3,
-    "baths": 2,
-    "sqft": 1700,
-    "yearBuilt": 1948,
-    "price": 540000,
-    "photos": [
-      "/placeholders/exterior-1.svg",
-      "/placeholders/living-2.svg",
-      "/placeholders/kitchen-1.svg",
-      "/placeholders/backyard-2.svg"
-    ]
-  },
-  {
-    "id": "l014",
-    "city": "Kansas City",
-    "state": "MO",
-    "beds": 3,
-    "baths": 2,
-    "sqft": 1600,
-    "yearBuilt": 1955,
-    "price": 225000,
-    "photos": [
-      "/placeholders/exterior-2.svg",
-      "/placeholders/living-3.svg",
-      "/placeholders/kitchen-2.svg",
-      "/placeholders/backyard-3.svg"
-    ]
-  },
-  {
-    "id": "l015",
-    "city": "Charleston",
-    "state": "SC",
-    "beds": 3,
-    "baths": 2.5,
-    "sqft": 1900,
-    "yearBuilt": 1890,
-    "price": 840000,
-    "photos": [
-      "/placeholders/exterior-3.svg",
-      "/placeholders/living-1.svg",
-      "/placeholders/kitchen-3.svg",
-      "/placeholders/backyard-1.svg"
-    ]
-  },
-  {
-    "id": "l016",
-    "city": "Salt Lake City",
-    "state": "UT",
-    "beds": 5,
-    "baths": 3,
-    "sqft": 3100,
-    "yearBuilt": 1978,
-    "price": 575000,
-    "photos": [
-      "/placeholders/exterior-1.svg",
-      "/placeholders/living-2.svg",
-      "/placeholders/kitchen-1.svg",
-      "/placeholders/backyard-2.svg"
-    ]
-  },
-  {
-    "id": "l017",
-    "city": "Chicago",
-    "state": "IL",
-    "beds": 3,
-    "baths": 2,
-    "sqft": 1500,
-    "yearBuilt": 1910,
-    "price": 395000,
-    "photos": [
-      "/placeholders/exterior-2.svg",
-      "/placeholders/living-3.svg",
-      "/placeholders/kitchen-2.svg",
-      "/placeholders/backyard-3.svg"
-    ]
-  },
-  {
-    "id": "l018",
-    "city": "Santa Fe",
-    "state": "NM",
-    "beds": 2,
-    "baths": 2,
-    "sqft": 1400,
-    "yearBuilt": 1985,
-    "price": 580000,
-    "photos": [
-      "/placeholders/exterior-3.svg",
-      "/placeholders/living-1.svg",
-      "/placeholders/kitchen-3.svg",
-      "/placeholders/backyard-1.svg"
-    ]
-  },
-  {
-    "id": "l019",
-    "city": "Pittsburgh",
-    "state": "PA",
-    "beds": 4,
-    "baths": 2,
-    "sqft": 2000,
-    "yearBuilt": 1920,
-    "price": 205000,
-    "photos": [
-      "/placeholders/exterior-1.svg",
-      "/placeholders/living-2.svg",
-      "/placeholders/kitchen-1.svg",
-      "/placeholders/backyard-2.svg"
-    ]
-  },
-  {
-    "id": "l020",
-    "city": "Honolulu",
-    "state": "HI",
-    "beds": 3,
-    "baths": 2,
-    "sqft": 1300,
-    "yearBuilt": 1972,
-    "price": 940000,
-    "photos": [
-      "/placeholders/exterior-2.svg",
-      "/placeholders/living-3.svg",
-      "/placeholders/kitchen-2.svg",
-      "/placeholders/backyard-3.svg"
-    ]
-  },
-  {
-    "id": "l021",
-    "city": "Atlanta",
-    "state": "GA",
-    "beds": 4,
-    "baths": 3.5,
-    "sqft": 2900,
-    "yearBuilt": 2006,
-    "price": 630000,
-    "photos": [
-      "/placeholders/exterior-3.svg",
-      "/placeholders/living-1.svg",
-      "/placeholders/kitchen-3.svg",
-      "/placeholders/backyard-1.svg"
-    ]
-  },
-  {
-    "id": "l022",
-    "city": "Boston",
-    "state": "MA",
-    "beds": 3,
-    "baths": 1.5,
-    "sqft": 1450,
-    "yearBuilt": 1900,
-    "price": 965000,
-    "photos": [
-      "/placeholders/exterior-1.svg",
-      "/placeholders/living-2.svg",
-      "/placeholders/kitchen-1.svg",
-      "/placeholders/backyard-2.svg"
-    ]
-  },
-  {
-    "id": "l023",
-    "city": "Tulsa",
-    "state": "OK",
-    "beds": 3,
-    "baths": 2,
-    "sqft": 1750,
-    "yearBuilt": 1974,
-    "price": 225000,
-    "photos": [
-      "/placeholders/exterior-2.svg",
-      "/placeholders/living-3.svg",
-      "/placeholders/kitchen-2.svg",
-      "/placeholders/backyard-3.svg"
-    ]
-  },
-  {
-    "id": "l024",
-    "city": "San Diego",
-    "state": "CA",
-    "beds": 3,
-    "baths": 2,
-    "sqft": 1500,
-    "yearBuilt": 1979,
-    "price": 1035000,
-    "photos": [
-      "/placeholders/exterior-3.svg",
-      "/placeholders/living-1.svg",
-      "/placeholders/kitchen-3.svg",
-      "/placeholders/backyard-1.svg"
-    ]
-  },
-  {
-    "id": "l025",
-    "city": "Burlington",
-    "state": "VT",
-    "beds": 3,
-    "baths": 1.5,
-    "sqft": 1600,
-    "yearBuilt": 1938,
-    "price": 485000,
-    "photos": [
-      "/placeholders/exterior-1.svg",
-      "/placeholders/living-2.svg",
-      "/placeholders/kitchen-1.svg",
-      "/placeholders/backyard-2.svg"
-    ]
-  },
-  {
-    "id": "l026",
-    "city": "Las Vegas",
-    "state": "NV",
-    "beds": 4,
-    "baths": 3,
-    "sqft": 2450,
-    "yearBuilt": 2002,
-    "price": 470000,
-    "photos": [
-      "/placeholders/exterior-2.svg",
-      "/placeholders/living-3.svg",
-      "/placeholders/kitchen-2.svg",
-      "/placeholders/backyard-3.svg"
-    ]
-  },
-  {
-    "id": "l027",
-    "city": "Minneapolis",
-    "state": "MN",
-    "beds": 3,
-    "baths": 2,
-    "sqft": 1800,
-    "yearBuilt": 1924,
-    "price": 295000,
-    "photos": [
-      "/placeholders/exterior-3.svg",
-      "/placeholders/living-1.svg",
-      "/placeholders/kitchen-3.svg",
-      "/placeholders/backyard-1.svg"
-    ]
-  },
-  {
-    "id": "l028",
-    "city": "New Orleans",
-    "state": "LA",
-    "beds": 3,
-    "baths": 2,
-    "sqft": 1700,
-    "yearBuilt": 1905,
+    "id": "fr-20251300637",
+    "location": "Paris 16e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
     "price": 355000,
-    "photos": [
-      "/placeholders/exterior-1.svg",
-      "/placeholders/living-2.svg",
-      "/placeholders/kitchen-1.svg",
-      "/placeholders/backyard-2.svg"
-    ]
+    "details": [
+      "Home: Apartment",
+      "Floor area: 41 m² (441 sq ft)",
+      "Rooms: 2",
+      "Sold: May 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "49 Rue Le Marois, 75016 Paris 16e Arrondissement · 48.837659,2.259278"
   },
   {
-    "id": "l029",
-    "city": "Bozeman",
-    "state": "MT",
-    "beds": 4,
-    "baths": 3,
-    "sqft": 2500,
-    "yearBuilt": 2018,
-    "price": 1030000,
-    "photos": [
-      "/placeholders/exterior-2.svg",
-      "/placeholders/living-3.svg",
-      "/placeholders/kitchen-2.svg",
-      "/placeholders/backyard-3.svg"
-    ]
+    "id": "sg-555ac2b017",
+    "location": "Bukit Merah, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 820000,
+    "details": [
+      "Home: HDB 3-room flat",
+      "Floor area: 69 m² (743 sq ft)",
+      "Storey: 34 to 36",
+      "Lease began: 2013",
+      "Sold: Sep 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 55 Havelock Rd · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%2055%20Havelock%20Rd%20Singapore&title=Special:MediaSearch&type=image"
   },
   {
-    "id": "l030",
-    "city": "Jackson",
-    "state": "MS",
-    "beds": 3,
-    "baths": 2,
-    "sqft": 1900,
-    "yearBuilt": 1981,
+    "id": "ny-1-1143-37-20260716-565000",
+    "location": "Upper West Side (59-79), Manhattan, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 565000,
+    "details": [
+      "Home: Co-op apartment (elevator building)",
+      "Built: 1918",
+      "Sold: Jul 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "116 West 72nd Street, Manhattan, NY 10023"
+  },
+  {
+    "id": "gb-5f5a685f2d2a",
+    "location": "Hockley (SS5), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 1050000,
+    "details": [
+      "Home: Detached house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Rochford",
+      "Sold: Feb 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "PENCLAWDD, Clements Hall Lane, SS5 4DT · photo search: https://www.geograph.org.uk/search.php?q=SS5%204DT"
+  },
+  {
+    "id": "tw-rpxomlqjohkgfda78da",
+    "location": "Nangang, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 18500000,
+    "details": [
+      "Home: Walk-up apartment (no elevator)",
+      "Floor area: 129 m² (39 ping, includes shared space)",
+      "Layout: 5 bed · 1 living · 2 bath",
+      "Built: 1984",
+      "Sold: Apr 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市南港區研究院路二段２巷６號五樓"
+  },
+  {
+    "id": "ie-1f871f5d44",
+    "location": "County Carlow, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 141000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Carlow",
+      "Sold: Apr 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "164 The Laurels, Tullow Rd, Carlow R93DK03"
+  },
+  {
+    "id": "fr-20251301421",
+    "location": "Paris 6e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 1138220,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 94 m² (1,012 sq ft)",
+      "Rooms: 5",
+      "Sold: Jun 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "12 Rue Git-Le-Coeur, 75006 Paris 6e Arrondissement · 48.853574,2.342098"
+  },
+  {
+    "id": "sg-4f1b819e5b",
+    "location": "Central Area, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 1362000,
+    "details": [
+      "Home: HDB 4-room flat",
+      "Floor area: 94 m² (1,012 sq ft)",
+      "Storey: 25 to 27",
+      "Lease began: 2011",
+      "Sold: Nov 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 1A Cantonment Rd · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%201A%20Cantonment%20Rd%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-4-6798-1107-20260303-430000",
+    "location": "Flushing-South, Queens, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 430000,
+    "details": [
+      "Home: Condo (elevator building)",
+      "Built: 2011",
+      "Sold: Mar 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "71-77 159 Street, Queens, NY 11365"
+  },
+  {
+    "id": "gb-5f5a685f9383",
+    "location": "Southampton (SO30), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 265000,
+    "details": [
+      "Home: Semi-detached house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Eastleigh",
+      "Sold: Sep 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "68, Crusader Road, SO30 0PE · photo search: https://www.geograph.org.uk/search.php?q=SO30%200PE"
+  },
+  {
+    "id": "tw-rpunmlkmohkgfba87da",
+    "location": "Wanhua, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 12000000,
+    "details": [
+      "Home: Mid-rise apartment with elevator",
+      "Floor area: 118 m² (36 ping, includes shared space)",
+      "Layout: 4 bed · 2 living · 2 bath",
+      "Built: 1983",
+      "Sold: Apr 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市萬華區長泰街２９７巷１０號五樓"
+  },
+  {
+    "id": "ie-35c2f0e4c8",
+    "location": "Dublin 12, County Dublin, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 475000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Dublin",
+      "Sold: Jul 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "368 Clogher Rd, Crumlin, Dublin 12 D12XH33"
+  },
+  {
+    "id": "fr-20251280778",
+    "location": "Paris 10e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 1209000,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 110 m² (1,184 sq ft)",
+      "Rooms: 4",
+      "Sold: May 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "17 Rue La Grange Aux Belles, 75010 Paris 10e Arrondissement · 48.8744,2.365484"
+  },
+  {
+    "id": "sg-aef4d47245",
+    "location": "Kallang/Whampoa, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 390000,
+    "details": [
+      "Home: HDB 3-room flat",
+      "Floor area: 65 m² (700 sq ft)",
+      "Storey: 04 to 06",
+      "Lease began: 1975",
+      "Sold: Nov 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 16 Upp Boon Keng Rd · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%2016%20Upp%20Boon%20Keng%20Rd%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-4-5184-27-20260129-200000",
+    "location": "Flushing-North, Queens, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 200000,
+    "details": [
+      "Home: Three-family house",
+      "Size: 2,208 sq ft (205 m²)",
+      "Built: 1970",
+      "Units in building: 3",
+      "Sold: Jan 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "143-66 Franklin Avenue, Queens, NY 11355"
+  },
+  {
+    "id": "gb-5f5a685fcf0e",
+    "location": "Northwood (HA6), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 1186000,
+    "details": [
+      "Home: Detached house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Hillingdon",
+      "Sold: Jul 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "46, Kewferry Road, HA6 2PG · photo search: https://www.geograph.org.uk/search.php?q=HA6%202PG"
+  },
+  {
+    "id": "tw-rpunmlojphkgfea38da",
+    "location": "Shilin, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 19680000,
+    "details": [
+      "Home: Walk-up apartment (no elevator)",
+      "Floor area: 113 m² (34 ping, includes shared space)",
+      "Layout: 3 bed · 2 living · 2 bath",
+      "Built: 1984",
+      "Sold: Jun 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市士林區芝玉路一段２０３號四樓"
+  },
+  {
+    "id": "ie-debc369e50",
+    "location": "Rathfarnham Castle Dublin 14, County Dublin, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 1100000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Dublin",
+      "Sold: Mar 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "9 The Greenlands, Castleside Dr, Rathfarnham Castle Dublin 14 D14X5C3"
+  },
+  {
+    "id": "fr-2025129238",
+    "location": "Marseille 16e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 455000,
+    "details": [
+      "Home: House",
+      "Floor area: 109 m² (1,173 sq ft)",
+      "Rooms: 4",
+      "Plot: 1,001 m²",
+      "Sold: Jun 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "3 Imp Du Bon Coin, 13016 Marseille 16e Arrondissement · 43.363155,5.31831"
+  },
+  {
+    "id": "sg-243598ceaa",
+    "location": "Bishan, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 985000,
+    "details": [
+      "Home: HDB 5-room flat",
+      "Floor area: 121 m² (1,302 sq ft)",
+      "Storey: 04 to 06",
+      "Lease began: 1987",
+      "Sold: Nov 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 182 Bishan St 13 · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20182%20Bishan%20St%2013%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-3-4893-49-20260826-740000",
+    "location": "Flatbush-East, Brooklyn, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 740000,
+    "details": [
+      "Home: One-family house",
+      "Size: 1,326 sq ft (123 m²)",
+      "Built: 1920",
+      "Sold: Aug 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "287 East 39th Street, Brooklyn, NY 11203"
+  },
+  {
+    "id": "gb-5f5a6860228b",
+    "location": "Buckley (CH7), Wales",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 146500,
+    "details": [
+      "Home: Semi-detached house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Flintshire",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "7, Bryn Mawr, CH7 2DY · photo search: https://www.geograph.org.uk/search.php?q=CH7%202DY"
+  },
+  {
+    "id": "tw-rpunmlqlohkgfca48da",
+    "location": "Zhongshan, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 46284456,
+    "details": [
+      "Home: Mid-rise apartment with elevator",
+      "Floor area: 216 m² (65 ping, includes shared space)",
+      "Layout: 3 bed · 2 living · 2 bath",
+      "Built: 1984",
+      "Sold: Mar 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市中山區大直街３３巷１號二樓"
+  },
+  {
+    "id": "ie-246aa36e31",
+    "location": "Dublin 6, County Dublin, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 1150000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Dublin",
+      "Sold: May 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "2 Woodstock Gardens, Ranelagh, Dublin 6 D06RR97"
+  },
+  {
+    "id": "fr-20251283267",
+    "location": "Paris 3e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 1350000,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 79 m² (850 sq ft)",
+      "Rooms: 3",
+      "Sold: Jul 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "2 Rue Caffarelli, 75003 Paris 3e Arrondissement · 48.863456,2.361818"
+  },
+  {
+    "id": "sg-024190dd94",
+    "location": "Sembawang, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 605000,
+    "details": [
+      "Home: HDB 4-room flat",
+      "Floor area: 93 m² (1,001 sq ft)",
+      "Storey: 01 to 03",
+      "Lease began: 2020",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 101A Canberra St · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20101A%20Canberra%20St%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-3-1432-53-20260514-815100",
+    "location": "Ocean Hill, Brooklyn, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 815100,
+    "details": [
+      "Home: Three-family house",
+      "Size: 2,700 sq ft (251 m²)",
+      "Built: 1901",
+      "Units in building: 3",
+      "Sold: May 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "2089 Pacific Street, Brooklyn, NY 11233"
+  },
+  {
+    "id": "gb-559c5ad4f43a",
+    "location": "Dorchester (DT2), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 300000,
+    "details": [
+      "Home: Terraced house",
+      "Tenure: Leasehold",
+      "New build: No",
+      "Area: Dorset",
+      "Sold: Jun 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "14, The Courtyard, DT2 8TH · photo search: https://www.geograph.org.uk/search.php?q=DT2%208TH"
+  },
+  {
+    "id": "tw-rppnmllkphkgfaa27da",
+    "location": "Zhongzheng, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 23680000,
+    "details": [
+      "Home: Mid-rise apartment with elevator",
+      "Floor area: 99 m² (30 ping, includes shared space)",
+      "Layout: 4 bed · 2 living · 2 bath",
+      "Built: 1980",
+      "Sold: Jan 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市中正區汀州路二段１３３巷２號四樓"
+  },
+  {
+    "id": "ie-5aef17f8f2",
+    "location": "Rathfarnham Dublin 16, County Dublin, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 360000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Dublin",
+      "Sold: Jan 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "308a The Oak, Grange Hall, Rathfarnham Dublin 16 D16RY83"
+  },
+  {
+    "id": "fr-20251308630",
+    "location": "Paris 7e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 1463150,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 73 m² (786 sq ft)",
+      "Rooms: 4",
+      "Sold: Oct 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "44 Rue De Varenne, 75007 Paris 7e Arrondissement · 48.85437,2.322915"
+  },
+  {
+    "id": "sg-1553fefddb",
+    "location": "Jurong East, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 538000,
+    "details": [
+      "Home: HDB 4-room flat",
+      "Floor area: 104 m² (1,119 sq ft)",
+      "Storey: 10 to 12",
+      "Lease began: 1984",
+      "Sold: Nov 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 312 Jurong East St 32 · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20312%20Jurong%20East%20St%2032%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-5-2867-446-20260521-630000",
+    "location": "Stapleton-Clifton, Staten Island, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 630000,
+    "details": [
+      "Home: One-family house",
+      "Size: 988 sq ft (92 m²)",
+      "Built: 1950",
+      "Sold: May 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "99 Park Hill Circle, Staten Island, NY 10304"
+  },
+  {
+    "id": "gb-5f5a686047eb",
+    "location": "Leeds (LS18), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 540000,
+    "details": [
+      "Home: Detached house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Leeds",
+      "Sold: Sep 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "9, St Margarets Close, LS18 5BE · photo search: https://www.geograph.org.uk/search.php?q=LS18%205BE"
+  },
+  {
+    "id": "tw-rpqnmlrkohkgffa38da",
+    "location": "Da'an, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 48570000,
+    "details": [
+      "Home: Mid-rise apartment with elevator",
+      "Floor area: 146 m² (44 ping, includes shared space)",
+      "Layout: 7 bed · 0 living · 7 bath",
+      "Built: 1977",
+      "Sold: Mar 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市大安區四維路５２巷２６號六樓"
+  },
+  {
+    "id": "ie-0e4498959f",
+    "location": "Castleplunkett, County Roscommon, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 210000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Roscommon",
+      "Sold: Apr 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "Fortview House, Ravigue, Castleplunkett F45DE22"
+  },
+  {
+    "id": "fr-20251274815",
+    "location": "Paris 19e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 1558500,
+    "details": [
+      "Home: House",
+      "Floor area: 80 m² (861 sq ft)",
+      "Rooms: 3",
+      "Plot: 64 m²",
+      "Sold: Feb 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "27 Rue Philippe Hecht, 75019 Paris 19e Arrondissement · 48.877606,2.376181"
+  },
+  {
+    "id": "sg-95cd55535d",
+    "location": "Jurong West, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 295000,
+    "details": [
+      "Home: HDB 3-room flat",
+      "Floor area: 67 m² (721 sq ft)",
+      "Storey: 01 to 03",
+      "Lease began: 1972",
+      "Sold: Nov 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 120 Ho Ching Rd · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20120%20Ho%20Ching%20Rd%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-5-8041-69-20260521-950000",
+    "location": "Tottenville, Staten Island, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 950000,
+    "details": [
+      "Home: One-family house",
+      "Size: 3,290 sq ft (306 m²)",
+      "Built: 1955",
+      "Sold: May 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "140 Craig Avenue, Staten Island, NY 10307"
+  },
+  {
+    "id": "gb-5f5a685fe8dd",
+    "location": "Abingdon (OX13), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 1225000,
+    "details": [
+      "Home: Detached house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Vale Of White Horse",
+      "Sold: May 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "COTE HOUSE, Tucks Lane, OX13 5ET · photo search: https://www.geograph.org.uk/search.php?q=OX13%205ET"
+  },
+  {
+    "id": "tw-rppnmlsjqhkgfea38da",
+    "location": "Beitou, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 6500000,
+    "details": [
+      "Home: High-rise apartment (11+ floors)",
+      "Floor area: 49 m² (15 ping, includes shared space)",
+      "Layout: 1 bed · 1 living · 1 bath",
+      "Built: 2009",
+      "Sold: Aug 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市北投區幽雅路７號四樓之１６"
+  },
+  {
+    "id": "ie-f86b98edf6",
+    "location": "County Dublin, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 1255000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Dublin",
+      "Sold: Feb 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "66 South Ave, Mount Merrion, Dublin A94Y4C9"
+  },
+  {
+    "id": "fr-2025136811",
+    "location": "Marseille 5e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 239300,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 69 m² (743 sq ft)",
+      "Rooms: 3",
+      "Sold: Oct 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "12 Rue Abbe Faria, 13005 Marseille 5e Arrondissement · 43.298291,5.395198"
+  },
+  {
+    "id": "sg-d16708fac4",
+    "location": "Bukit Timah, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 1420000,
+    "details": [
+      "Home: HDB executive flat",
+      "Floor area: 146 m² (1,572 sq ft)",
+      "Storey: 07 to 09",
+      "Lease began: 1988",
+      "Sold: Sep 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 2 Toh Yi Dr · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%202%20Toh%20Yi%20Dr%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-3-6759-34-20260505-375000",
+    "location": "Midwood, Brooklyn, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 375000,
+    "details": [
+      "Home: Co-op apartment (elevator building)",
+      "Built: 1961",
+      "Sold: May 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "1580 East 13th Street, Brooklyn, NY 11230"
+  },
+  {
+    "id": "gb-5f5a685fb80e",
+    "location": "London (SE1), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 1300000,
+    "details": [
+      "Home: Terraced house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Southwark",
+      "Sold: Sep 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "4, Colnbrook Street, SE1 6EZ · photo search: https://www.geograph.org.uk/search.php?q=SE1%206EZ"
+  },
+  {
+    "id": "tw-rpsnmltknhkgfda48da",
+    "location": "Nangang, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 28280000,
+    "details": [
+      "Home: High-rise apartment (11+ floors)",
+      "Floor area: 89 m² (27 ping, includes shared space)",
+      "Layout: 2 bed · 2 living · 2 bath",
+      "Built: 2012",
+      "Sold: Feb 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市南港區東新街１１８巷５７號七樓"
+  },
+  {
+    "id": "ie-ee97543cd4",
+    "location": "Dublin 6w, County Dublin, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 582000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Dublin",
+      "Sold: May 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "14 Orwell Park Heights, Templeogue, Dublin 6w D6WE443"
+  },
+  {
+    "id": "fr-2025861069",
+    "location": "Lyon 1er arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
     "price": 135000,
-    "photos": [
-      "/placeholders/exterior-3.svg",
-      "/placeholders/living-1.svg",
-      "/placeholders/kitchen-3.svg",
-      "/placeholders/backyard-1.svg"
-    ]
+    "details": [
+      "Home: Apartment",
+      "Floor area: 35 m² (377 sq ft)",
+      "Rooms: 1",
+      "Sold: Feb 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "23 Rue Des Chartreux, 69001 Lyon 1er Arrondissement · 45.772358,4.823761"
+  },
+  {
+    "id": "sg-e89d886639",
+    "location": "Bukit Batok, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 490000,
+    "details": [
+      "Home: HDB 3-room flat",
+      "Floor area: 68 m² (732 sq ft)",
+      "Storey: 04 to 06",
+      "Lease began: 2021",
+      "Sold: Nov 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 468B Bt Batok West Ave 9 · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20468B%20Bt%20Batok%20West%20Ave%209%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-1-1978-1-20260622-539000",
+    "location": "Morningside Heights, Manhattan, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 539000,
+    "details": [
+      "Home: Co-op apartment (elevator building)",
+      "Built: 1956",
+      "Sold: Jun 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "80 Lasalle Street, Manhattan, NY 10027"
+  },
+  {
+    "id": "gb-5f5a68602a29",
+    "location": "Bedworth (CV12), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 238000,
+    "details": [
+      "Home: Semi-detached house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Nuneaton and Bedworth",
+      "Sold: Sep 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "167, Smorrall Lane, CV12 0JP · photo search: https://www.geograph.org.uk/search.php?q=CV12%200JP"
+  },
+  {
+    "id": "tw-rpsnmlsjphkgfea58da",
+    "location": "Shilin, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 58680000,
+    "details": [
+      "Home: Townhouse (whole building)",
+      "Floor area: 88 m² (26 ping, includes shared space)",
+      "Layout: 5 bed · 4 living · 5 bath",
+      "Built: 1969",
+      "Sold: Apr 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市士林區劍南路１９９巷１號"
+  },
+  {
+    "id": "ie-f73f425e91",
+    "location": "Tralee, County Kerry, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 450000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Kerry",
+      "Sold: Mar 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "3 Ard Carraig, Caherslee, Tralee V92P959"
+  },
+  {
+    "id": "fr-2025132265",
+    "location": "Marseille 6e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 518600,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 97 m² (1,044 sq ft)",
+      "Rooms: 4",
+      "Sold: Jul 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "215 Rue Breteuil, 13006 Marseille 6e Arrondissement · 43.281329,5.378984"
+  },
+  {
+    "id": "sg-0550b3ef37",
+    "location": "Pasir Ris, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 725000,
+    "details": [
+      "Home: HDB 5-room flat",
+      "Floor area: 126 m² (1,356 sq ft)",
+      "Storey: 04 to 06",
+      "Lease began: 1995",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 143 Pasir Ris St 11 · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20143%20Pasir%20Ris%20St%2011%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-5-4792-39-20260219-422163",
+    "location": "Oakwood-Beach, Staten Island, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 422163,
+    "details": [
+      "Home: One-family house",
+      "Size: 800 sq ft (74 m²)",
+      "Built: 1930",
+      "Sold: Feb 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "138 Fox Beach Avenue, Staten Island, NY 10306"
+  },
+  {
+    "id": "gb-5f5a685f2e0d",
+    "location": "London (N7), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 490000,
+    "details": [
+      "Home: Flat / maisonette",
+      "Tenure: Leasehold",
+      "New build: No",
+      "Area: Islington",
+      "Sold: Jun 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "39B, Axminster Road, N7 6BP · photo search: https://www.geograph.org.uk/search.php?q=N7%206BP"
+  },
+  {
+    "id": "tw-rppnmlkkphkgfda47da",
+    "location": "Xinyi, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 66800000,
+    "details": [
+      "Home: High-rise apartment (11+ floors)",
+      "Floor area: 156 m² (47 ping, includes shared space)",
+      "Layout: 3 bed · 2 living · 2 bath",
+      "Built: 2021",
+      "Sold: May 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市信義區忠孝東路五段４７３號十四樓"
+  },
+  {
+    "id": "ie-39906ebdb1",
+    "location": "Mount Merrion, County Dublin, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 1325000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Dublin",
+      "Sold: Sep 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "Innisfallen, 26 Mather Rd South, Mount Merrion A94F7K2"
+  },
+  {
+    "id": "fr-2025884489",
+    "location": "Lyon 3e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 283400,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 76 m² (818 sq ft)",
+      "Rooms: 3",
+      "Sold: Jul 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "13 Rue Paul Bourde, 69003 Lyon 3e Arrondissement · 45.743483,4.893813"
+  },
+  {
+    "id": "sg-4921da1921",
+    "location": "Toa Payoh, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 1588000,
+    "details": [
+      "Home: HDB 5-room flat",
+      "Floor area: 117 m² (1,259 sq ft)",
+      "Storey: 31 to 33",
+      "Lease began: 2012",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 138A Lor 1a Toa Payoh · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20138A%20Lor%201a%20Toa%20Payoh%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-5-3-1-20260429-245000",
+    "location": "New Brighton, Staten Island, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 245000,
+    "details": [
+      "Home: Co-op apartment (elevator building)",
+      "Built: 1960",
+      "Sold: Apr 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "350 Richmond Terrace, Staten Island, NY 10301"
+  },
+  {
+    "id": "gb-5f5a685f505e",
+    "location": "Macclesfield (SK10), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 603000,
+    "details": [
+      "Home: Detached house",
+      "Tenure: Freehold",
+      "New build: Yes",
+      "Area: Cheshire East",
+      "Sold: Dec 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "80, Kelly Smith Way, SK10 1GQ · photo search: https://www.geograph.org.uk/search.php?q=SK10%201GQ"
+  },
+  {
+    "id": "tw-rptomlnlohkgfca18da",
+    "location": "Neihu, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 13990000,
+    "details": [
+      "Home: Walk-up apartment (no elevator)",
+      "Floor area: 92 m² (28 ping, includes shared space)",
+      "Layout: 4 bed · 0 living · 4 bath",
+      "Built: 1981",
+      "Sold: May 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市內湖區東湖路１６０巷１０弄２０號二樓"
+  },
+  {
+    "id": "ie-d2b69e0d9c",
+    "location": "Griffith Avenue, County Dublin, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 1450000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Dublin",
+      "Sold: Jan 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "Ashleaf, Carberry Road, Griffith Avenue D09TR82"
+  },
+  {
+    "id": "fr-20251304964",
+    "location": "Paris 5e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 1642512,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 125 m² (1,345 sq ft)",
+      "Rooms: 5",
+      "Sold: Jul 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "223 Rue Saint Jacques, 75005 Paris 5e Arrondissement · 48.843698,2.342009"
+  },
+  {
+    "id": "sg-f73fcf76a1",
+    "location": "Marine Parade, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 800000,
+    "details": [
+      "Home: HDB 5-room flat",
+      "Floor area: 120 m² (1,292 sq ft)",
+      "Storey: 01 to 03",
+      "Lease began: 1975",
+      "Sold: Nov 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 3 Marine Ter · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%203%20Marine%20Ter%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-3-3210-40-20260423-750000",
+    "location": "Wyckoff Heights, Brooklyn, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 750000,
+    "details": [
+      "Home: Three-family house",
+      "Size: 2,850 sq ft (265 m²)",
+      "Built: 1901",
+      "Units in building: 3",
+      "Sold: Apr 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "387 Suydam Street, Brooklyn, NY 11237"
+  },
+  {
+    "id": "gb-5f5a685fd794",
+    "location": "Norwich (NR5), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 192000,
+    "details": [
+      "Home: Semi-detached house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Norwich",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "11, Thurston Close, NR5 9LS · photo search: https://www.geograph.org.uk/search.php?q=NR5%209LS"
+  },
+  {
+    "id": "tw-rpqnmlmkohkgfaa37da",
+    "location": "Wenshan, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 17600000,
+    "details": [
+      "Home: Walk-up apartment (no elevator)",
+      "Floor area: 115 m² (35 ping, includes shared space)",
+      "Layout: 1 bed · 1 living · 2 bath",
+      "Built: 1978",
+      "Sold: May 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市文山區保儀路１６５號"
+  },
+  {
+    "id": "ie-aceaa8d000",
+    "location": "County Limerick, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 132500,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Limerick",
+      "Sold: Apr 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "52 Alandale Orchard, Courtbrack Ave, Limerick V94XP96"
+  },
+  {
+    "id": "fr-2025389645",
+    "location": "Bordeaux, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 560000,
+    "details": [
+      "Home: House",
+      "Floor area: 110 m² (1,184 sq ft)",
+      "Rooms: 5",
+      "Plot: 264 m²",
+      "Sold: Apr 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "54 Rue De Landiras, 33000 Bordeaux · 44.828314,-0.585163"
+  },
+  {
+    "id": "sg-7fbe42973b",
+    "location": "Yishun, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 620000,
+    "details": [
+      "Home: HDB 5-room flat",
+      "Floor area: 122 m² (1,313 sq ft)",
+      "Storey: 01 to 03",
+      "Lease began: 1986",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 755 Yishun St 72 · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20755%20Yishun%20St%2072%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-3-7098-23-20260210-860000",
+    "location": "Gravesend, Brooklyn, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 860000,
+    "details": [
+      "Home: Two-family house",
+      "Size: 1,088 sq ft (101 m²)",
+      "Built: 1925",
+      "Units in building: 2",
+      "Sold: Feb 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "2040 West 7th Street, Brooklyn, NY 11223"
+  },
+  {
+    "id": "gb-5f5a685f3652",
+    "location": "Sandy (SG19), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 357000,
+    "details": [
+      "Home: Semi-detached house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Central Bedfordshire",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "26, Downside Gardens, SG19 2RE · photo search: https://www.geograph.org.uk/search.php?q=SG19%202RE"
+  },
+  {
+    "id": "tw-rpxnmlllphkgfaa18da",
+    "location": "Wenshan, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 30000000,
+    "details": [
+      "Home: Mid-rise apartment with elevator",
+      "Floor area: 154 m² (47 ping, includes shared space)",
+      "Layout: 4 bed · 2 living · 2 bath",
+      "Built: 1983",
+      "Sold: Jul 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市文山區景華街１３巷４號六樓之１"
+  },
+  {
+    "id": "ie-ece2e2712f",
+    "location": "Newbridge, County Kildare, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 650000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Kildare",
+      "Sold: Apr 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "Rosebud Cottage, 694 Ol Connell, Newbridge W12K820"
+  },
+  {
+    "id": "fr-20251280283",
+    "location": "Paris 1er arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 1715000,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 80 m² (861 sq ft)",
+      "Rooms: 4",
+      "Sold: May 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "14 Quai De La Megisserie, 75001 Paris 1er Arrondissement · 48.858271,2.344264"
+  },
+  {
+    "id": "sg-39b602c478",
+    "location": "Queenstown, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 1025000,
+    "details": [
+      "Home: HDB 4-room flat",
+      "Floor area: 83 m² (893 sq ft)",
+      "Storey: 07 to 09",
+      "Lease began: 2021",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 96 Dawson Rd · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%2096%20Dawson%20Rd%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-4-1459-1-20261015-615000",
+    "location": "Jackson Heights, Queens, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 615000,
+    "details": [
+      "Home: Co-op apartment (elevator building)",
+      "Built: 1953",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "35-31 85th Street, Queens, NY 11372"
+  },
+  {
+    "id": "gb-5aebc1daf380",
+    "location": "London (SW8), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 58000,
+    "details": [
+      "Home: Flat / maisonette",
+      "Tenure: Leasehold",
+      "New build: No",
+      "Area: Lambeth",
+      "Sold: Jul 1999"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "567, Wandsworth Road, SW8 3JD · photo search: https://www.geograph.org.uk/search.php?q=SW8%203JD"
+  },
+  {
+    "id": "tw-rpopmlljohkgfba27da",
+    "location": "Datong, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 69160000,
+    "details": [
+      "Home: High-rise apartment (11+ floors)",
+      "Floor area: 208 m² (63 ping, includes shared space)",
+      "Layout: 4 bed · 2 living · 2 bath",
+      "Built: 2025",
+      "Sold: Nov 2021"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市大同區承德路二段１０１號七樓之３"
+  },
+  {
+    "id": "ie-db084dcfc1",
+    "location": "Dublin 11, County Dublin, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 315500,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Dublin",
+      "Sold: Apr 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "176 Cappagh Road, Finglas West, Dublin 11 D11R2EP"
+  },
+  {
+    "id": "fr-2025126054",
+    "location": "Marseille 8e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 1760000,
+    "details": [
+      "Home: House",
+      "Floor area: 180 m² (1,938 sq ft)",
+      "Rooms: 6",
+      "Plot: 308 m²",
+      "Sold: Apr 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "15 Bd Rivet, 13008 Marseille 8e Arrondissement · 43.273619,5.382887"
+  },
+  {
+    "id": "sg-d8aa90fa51",
+    "location": "Serangoon, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 595000,
+    "details": [
+      "Home: HDB 4-room flat",
+      "Floor area: 91 m² (980 sq ft)",
+      "Storey: 01 to 03",
+      "Lease began: 1985",
+      "Sold: Nov 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 307 Serangoon Ave 2 · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20307%20Serangoon%20Ave%202%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-4-2645-23-20260227-916000",
+    "location": "Maspeth, Queens, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 916000,
+    "details": [
+      "Home: Two-family house",
+      "Size: 1,120 sq ft (104 m²)",
+      "Built: 1930",
+      "Units in building: 2",
+      "Sold: Feb 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "61-43 55th Street, Queens, NY 11378"
+  },
+  {
+    "id": "gb-5f5a685fa342",
+    "location": "Bromley (BR1), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 1425000,
+    "details": [
+      "Home: Detached house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Bromley",
+      "Sold: Feb 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "PENDOWER, Pines Road, BR1 2AA · photo search: https://www.geograph.org.uk/search.php?q=BR1%202AA"
+  },
+  {
+    "id": "tw-rpqnmlnjrhkgfba77da",
+    "location": "Wanhua, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 12500000,
+    "details": [
+      "Home: High-rise apartment (11+ floors)",
+      "Floor area: 54 m² (16 ping, includes shared space)",
+      "Layout: 2 bed · 1 living · 1 bath",
+      "Built: 1982",
+      "Sold: Jun 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市萬華區國興路１巷４號"
+  },
+  {
+    "id": "ie-003fd2effb",
+    "location": "Kinsealy, County Dublin, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 520000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Dublin",
+      "Sold: Jun 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "31 Abbywell, Chapel Rd, Kinsealy K36NX54"
+  },
+  {
+    "id": "fr-2025131173",
+    "location": "Marseille 1er arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 91000,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 23 m² (248 sq ft)",
+      "Rooms: 1",
+      "Sold: Jun 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "7 Rue Puvis De Chavanne, 13001 Marseille 1er Arrondissement · 43.299624,5.374728"
+  },
+  {
+    "id": "sg-cc07e75946",
+    "location": "Bedok, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 388000,
+    "details": [
+      "Home: HDB 3-room flat",
+      "Floor area: 65 m² (700 sq ft)",
+      "Storey: 07 to 09",
+      "Lease began: 1976",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 4 Bedok Sth Ave 1 · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%204%20Bedok%20Sth%20Ave%201%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-2-3794-13-20260730-174000",
+    "location": "Castle Hill/Unionport, Bronx, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 174000,
+    "details": [
+      "Home: Co-op apartment (elevator building)",
+      "Built: 1967",
+      "Sold: Jul 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "1966 Newbold, Bronx, NY 10472"
+  },
+  {
+    "id": "gb-5f5a685ffb22",
+    "location": "Woodbridge (IP12), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 220000,
+    "details": [
+      "Home: Flat / maisonette",
+      "Tenure: Leasehold",
+      "New build: No",
+      "Area: East Suffolk",
+      "Sold: Sep 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "17, Tanyard Court, IP12 4JE · photo search: https://www.geograph.org.uk/search.php?q=IP12%204JE"
+  },
+  {
+    "id": "tw-rpurmlqjqhkgfca88da",
+    "location": "Zhongshan, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 53000000,
+    "details": [
+      "Home: High-rise apartment (11+ floors)",
+      "Floor area: 239 m² (72 ping, includes shared space)",
+      "Built: 1989",
+      "Sold: Jul 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市中山區建國北路二段６５號十樓"
+  },
+  {
+    "id": "ie-6f271e4ffc",
+    "location": "Fairview Dublin 3, County Dublin, Ireland",
+    "country": "IE",
+    "currency": "EUR",
+    "price": 255000,
+    "details": [
+      "Home: Second-hand house or apartment",
+      "County: Dublin",
+      "Sold: Nov 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Residential Property Price Register, Property Services Regulatory Authority (propertypriceregister.ie).",
+    "internalRef": "Apt 104 The Distillery, Distillery Rd, Fairview Dublin 3 D03N925"
+  },
+  {
+    "id": "fr-2025873410",
+    "location": "Lyon 5e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 215610,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 69 m² (743 sq ft)",
+      "Rooms: 4",
+      "Sold: Oct 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "10 Av De Menival, 69005 Lyon 5e Arrondissement · 45.757444,4.786061"
+  },
+  {
+    "id": "sg-a9016b376c",
+    "location": "Kallang/Whampoa, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 900000,
+    "details": [
+      "Home: HDB 5-room flat",
+      "Floor area: 107 m² (1,152 sq ft)",
+      "Storey: 01 to 03",
+      "Lease began: 2011",
+      "Sold: Nov 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 9 Boon Keng Rd · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%209%20Boon%20Keng%20Rd%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-4-10351-52-20260806-383820",
+    "location": "Hollis, Queens, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 383820,
+    "details": [
+      "Home: One-family house",
+      "Size: 1,200 sq ft (111 m²)",
+      "Built: 1945",
+      "Sold: Aug 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "187-09 Brinkerhoff Ave, Queens, NY 11412"
+  },
+  {
+    "id": "gb-5f5a685fe734",
+    "location": "Witney (OX29), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 710000,
+    "details": [
+      "Home: Detached house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: West Oxfordshire",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "3, Harolds Close, OX29 9PU · photo search: https://www.geograph.org.uk/search.php?q=OX29%209PU"
+  },
+  {
+    "id": "tw-rpuomlkmnhkgfea18da",
+    "location": "Beitou, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 20000000,
+    "details": [
+      "Home: High-rise apartment (11+ floors)",
+      "Floor area: 77 m² (23 ping, includes shared space)",
+      "Layout: 2 bed · 2 living · 1 bath",
+      "Built: 2025",
+      "Sold: Oct 2021"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市北投區石牌路二段３１７號三樓"
+  },
+  {
+    "id": "fr-2025134976",
+    "location": "Marseille 2e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 100000,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 60 m² (646 sq ft)",
+      "Rooms: 3",
+      "Sold: Sep 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "19 Rue Pierre Albrand, 13002 Marseille 2e Arrondissement · 43.306568,5.371222"
+  },
+  {
+    "id": "sg-836a28f27b",
+    "location": "Bishan, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 1150000,
+    "details": [
+      "Home: HDB executive flat",
+      "Floor area: 146 m² (1,572 sq ft)",
+      "Storey: 01 to 03",
+      "Lease began: 1992",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 222 Bishan St 23 · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20222%20Bishan%20St%2023%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-3-4121-58-20260204-525000",
+    "location": "Cypress Hills, Brooklyn, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 525000,
+    "details": [
+      "Home: One-family house",
+      "Size: 2,800 sq ft (260 m²)",
+      "Built: 1899",
+      "Sold: Feb 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "176 Nichols Avenue, Brooklyn, NY 11208"
+  },
+  {
+    "id": "gb-5f5a6860027e",
+    "location": "Langport (TA10), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 515000,
+    "details": [
+      "Home: Detached house",
+      "Tenure: Freehold",
+      "New build: Yes",
+      "Area: Somerset",
+      "Sold: Dec 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "36, Badger Close, TA10 9FJ · photo search: https://www.geograph.org.uk/search.php?q=TA10%209FJ"
+  },
+  {
+    "id": "tw-rpwnmllmphkgfba28da",
+    "location": "Zhongzheng, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 55500000,
+    "details": [
+      "Home: Walk-up apartment (no elevator)",
+      "Floor area: 159 m² (48 ping, includes shared space)",
+      "Layout: 3 bed · 2 living · 2 bath",
+      "Built: 1972",
+      "Sold: Jul 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市中正區杭州南路一段７７巷７號三樓"
+  },
+  {
+    "id": "fr-2025890914",
+    "location": "Lyon 8e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 450000,
+    "details": [
+      "Home: House",
+      "Floor area: 90 m² (969 sq ft)",
+      "Rooms: 3",
+      "Plot: 420 m²",
+      "Sold: Dec 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "30 Rue Thomas Blanchet, 69008 Lyon 8e Arrondissement · 45.736883,4.883436"
+  },
+  {
+    "id": "sg-994f1dd38e",
+    "location": "Choa Chu Kang, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 480000,
+    "details": [
+      "Home: HDB 4-room flat",
+      "Floor area: 99 m² (1,066 sq ft)",
+      "Storey: 07 to 09",
+      "Lease began: 1979",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 26 Teck Whye Lane · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%2026%20Teck%20Whye%20Lane%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-4-8449-1-20260327-460000",
+    "location": "Glen Oaks, Queens, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 460000,
+    "details": [
+      "Home: Co-op apartment (walk-up)",
+      "Built: 1949",
+      "Sold: Mar 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "264-15 Langston Avenue, Queens, NY 11004"
+  },
+  {
+    "id": "gb-5f5a685ff724",
+    "location": "London (SW19), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 472500,
+    "details": [
+      "Home: Flat / maisonette",
+      "Tenure: Leasehold",
+      "New build: No",
+      "Area: Merton",
+      "Sold: Sep 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "7, College Road, SW19 2BP · photo search: https://www.geograph.org.uk/search.php?q=SW19%202BP"
+  },
+  {
+    "id": "tw-rppnmlmkqhkgfda87ea",
+    "location": "Nangang, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 5000000,
+    "details": [
+      "Home: Walk-up apartment (no elevator)",
+      "Floor area: 26 m² (8 ping, includes shared space)",
+      "Layout: 3 bed · 2 living · 2 bath",
+      "Built: 1984",
+      "Sold: Jul 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市南港區研究院路二段８０號四樓"
+  },
+  {
+    "id": "fr-2025132556",
+    "location": "Marseille 7e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 648400,
+    "details": [
+      "Home: House",
+      "Floor area: 90 m² (969 sq ft)",
+      "Rooms: 4",
+      "Plot: 77 m²",
+      "Sold: Aug 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "10 Rue Arnaud, 13007 Marseille 7e Arrondissement · 43.281733,5.350106"
+  },
+  {
+    "id": "sg-8d2adbcc1a",
+    "location": "Woodlands, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 710000,
+    "details": [
+      "Home: HDB 4-room flat",
+      "Floor area: 93 m² (1,001 sq ft)",
+      "Storey: 13 to 15",
+      "Lease began: 2018",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 574B Woodlands Dr 16 · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20574B%20Woodlands%20Dr%2016%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-4-3191-1-20260922-220000",
+    "location": "Forest Hills, Queens, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 220000,
+    "details": [
+      "Home: Co-op apartment (elevator building)",
+      "Built: 1954",
+      "Sold: Sep 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "71-11 Yellowstone Blvd, Queens, NY 11375"
+  },
+  {
+    "id": "gb-5f5a685fb5d0",
+    "location": "Market Rasen (LN8), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 145000,
+    "details": [
+      "Home: Semi-detached house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: West Lindsey",
+      "Sold: Sep 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "39, Lime Walk, LN8 3SP · photo search: https://www.geograph.org.uk/search.php?q=LN8%203SP"
+  },
+  {
+    "id": "tw-rpppmlqjohkgfca97da",
+    "location": "Neihu, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 34000000,
+    "details": [
+      "Home: High-rise apartment (11+ floors)",
+      "Floor area: 111 m² (34 ping, includes shared space)",
+      "Layout: 3 bed · 2 living · 2 bath",
+      "Built: 2005",
+      "Sold: Apr 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市內湖區金湖路６５巷７號七樓之２"
+  },
+  {
+    "id": "fr-20251283886",
+    "location": "Paris 20e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 1921450,
+    "details": [
+      "Home: House",
+      "Floor area: 258 m² (2,777 sq ft)",
+      "Rooms: 7",
+      "Sold: Jul 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "24 Rue De Bagnolet, 75020 Paris 20e Arrondissement · 48.856494,2.396993"
+  },
+  {
+    "id": "sg-e72b9d4fb0",
+    "location": "Tampines, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 620000,
+    "details": [
+      "Home: HDB 4-room flat",
+      "Floor area: 104 m² (1,119 sq ft)",
+      "Storey: 04 to 06",
+      "Lease began: 1984",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 234 Tampines St 21 · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20234%20Tampines%20St%2021%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-5-3397-49-20260715-720000",
+    "location": "South Beach, Staten Island, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 720000,
+    "details": [
+      "Home: One-family house",
+      "Size: 1,192 sq ft (111 m²)",
+      "Built: 1920",
+      "Sold: Jul 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "25 Winfield Street, Staten Island, NY 10305"
+  },
+  {
+    "id": "gb-5f5a685ffe80",
+    "location": "Telford (TF4), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 395000,
+    "details": [
+      "Home: Detached house",
+      "Tenure: Freehold",
+      "New build: Yes",
+      "Area: Wrekin",
+      "Sold: Dec 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "7, Beryl Onions Avenue, TF4 3XJ · photo search: https://www.geograph.org.uk/search.php?q=TF4%203XJ"
+  },
+  {
+    "id": "tw-rpupmlqkphkgfda78da",
+    "location": "Songshan, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 23200000,
+    "details": [
+      "Home: High-rise apartment (11+ floors)",
+      "Floor area: 87 m² (26 ping, includes shared space)",
+      "Layout: 2 bed · 2 living · 2 bath",
+      "Built: 1978",
+      "Sold: Mar 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市松山區復興北路１５號十一樓之５"
+  },
+  {
+    "id": "fr-2025127501",
+    "location": "Marseille 12e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 330000,
+    "details": [
+      "Home: House",
+      "Floor area: 85 m² (915 sq ft)",
+      "Rooms: 4",
+      "Plot: 558 m²",
+      "Sold: Apr 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "50 Rue Pierre Guys, 13012 Marseille 12e Arrondissement · 43.310088,5.438232"
+  },
+  {
+    "id": "sg-03044f3d14",
+    "location": "Sengkang, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 554000,
+    "details": [
+      "Home: HDB 4-room flat",
+      "Floor area: 100 m² (1,076 sq ft)",
+      "Storey: 04 to 06",
+      "Lease began: 1999",
+      "Sold: Dec 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 127 Rivervale St · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20127%20Rivervale%20St%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-4-9051-31-20260828-855000",
+    "location": "Ozone Park, Queens, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 855000,
+    "details": [
+      "Home: Two-family house",
+      "Size: 1,556 sq ft (145 m²)",
+      "Built: 1925",
+      "Units in building: 2",
+      "Sold: Aug 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "97-44 81st Street, Queens, NY 11416"
+  },
+  {
+    "id": "gb-5f5a685f771b",
+    "location": "Lewes (BN7), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 1550000,
+    "details": [
+      "Home: Detached house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Lewes",
+      "Sold: Jun 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "14, Gundreda Road, BN7 1PX · photo search: https://www.geograph.org.uk/search.php?q=BN7%201PX"
+  },
+  {
+    "id": "tw-rpsnmlrlnhkgfda48ea",
+    "location": "Xinyi, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 14800000,
+    "details": [
+      "Home: High-rise apartment (11+ floors)",
+      "Floor area: 45 m² (14 ping, includes shared space)",
+      "Built: 2008",
+      "Sold: Jun 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市信義區和平東路三段１６９號十樓之５"
+  },
+  {
+    "id": "fr-20251289257",
+    "location": "Paris 2e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 810000,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 54 m² (581 sq ft)",
+      "Rooms: 3",
+      "Sold: Nov 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "8 Rue De Mulhouse, 75002 Paris 2e Arrondissement · 48.868845,2.346953"
+  },
+  {
+    "id": "sg-3e6e23c8d0",
+    "location": "Jurong East, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 898000,
+    "details": [
+      "Home: HDB executive flat",
+      "Floor area: 148 m² (1,593 sq ft)",
+      "Storey: 04 to 06",
+      "Lease began: 1985",
+      "Sold: Nov 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 216 Jurong East St 21 · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20216%20Jurong%20East%20St%2021%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-4-11268-83-20260515-684000",
+    "location": "Queens Village, Queens, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 684000,
+    "details": [
+      "Home: One-family house",
+      "Size: 672 sq ft (62 m²)",
+      "Built: 1950",
+      "Sold: May 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "224-06 114th Road, Queens, NY 11411"
+  },
+  {
+    "id": "gb-5f5a685f3614",
+    "location": "Luton (LU2), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 297500,
+    "details": [
+      "Home: Terraced house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Luton",
+      "Sold: Dec 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "97, Pomfret Avenue, LU2 0JJ · photo search: https://www.geograph.org.uk/search.php?q=LU2%200JJ"
+  },
+  {
+    "id": "tw-rpoomlnlnhkgfea77da",
+    "location": "Beitou, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 17750000,
+    "details": [
+      "Home: High-rise apartment (11+ floors)",
+      "Floor area: 63 m² (19 ping, includes shared space)",
+      "Layout: 2 bed · 1 living · 1 bath",
+      "Built: 2025",
+      "Sold: May 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市北投區石牌路二段３６３號四樓之３"
+  },
+  {
+    "id": "fr-20251295521",
+    "location": "Paris 14e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 1975000,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 135 m² (1,453 sq ft)",
+      "Rooms: 4",
+      "Sold: Feb 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "132 Bd Du Montparnasse, 75014 Paris 14e Arrondissement · 48.840758,2.331908"
+  },
+  {
+    "id": "sg-c3bcf29802",
+    "location": "Bukit Merah, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 1680000,
+    "details": [
+      "Home: HDB 5-room flat",
+      "Floor area: 113 m² (1,216 sq ft)",
+      "Storey: 25 to 27",
+      "Lease began: 2019",
+      "Sold: Nov 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 96A Henderson Rd · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%2096A%20Henderson%20Rd%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-4-2993-71-20260109-950000",
+    "location": "Middle Village, Queens, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 950000,
+    "details": [
+      "Home: One-family house",
+      "Size: 1,224 sq ft (114 m²)",
+      "Built: 1930",
+      "Sold: Jan 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "63-29 Dry Harbor Road, Queens, NY 11379"
+  },
+  {
+    "id": "gb-5f5a685f8ec6",
+    "location": "Stevenage (SG1), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 800000,
+    "details": [
+      "Home: Detached house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Stevenage",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "2, Wilsons Close, SG1 4TD · photo search: https://www.geograph.org.uk/search.php?q=SG1%204TD"
+  },
+  {
+    "id": "tw-rptnmlmkqhkgffa38da",
+    "location": "Da'an, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 37600000,
+    "details": [
+      "Home: Walk-up apartment (no elevator)",
+      "Floor area: 96 m² (29 ping, includes shared space)",
+      "Layout: 4 bed · 2 living · 2 bath",
+      "Built: 1977",
+      "Sold: May 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市大安區敦化南路二段８１巷４５弄１５號"
+  },
+  {
+    "id": "fr-2025867443",
+    "location": "Lyon 4e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 532940,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 93 m² (1,001 sq ft)",
+      "Rooms: 4",
+      "Sold: Jul 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "45 Bd Des Canuts, 69004 Lyon 4e Arrondissement · 45.778631,4.827384"
+  },
+  {
+    "id": "sg-c6939febfc",
+    "location": "Central Area, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 1710000,
+    "details": [
+      "Home: HDB 5-room flat",
+      "Floor area: 105 m² (1,130 sq ft)",
+      "Storey: 46 to 48",
+      "Lease began: 2011",
+      "Sold: Oct 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 1A Cantonment Rd · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%201A%20Cantonment%20Rd%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-3-3384-6-20260916-379000",
+    "location": "Bushwick, Brooklyn, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 379000,
+    "details": [
+      "Home: Co-op apartment (walk-up)",
+      "Built: 1928",
+      "Sold: Sep 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "246 Cornelia Street, Brooklyn, NY 11221"
+  },
+  {
+    "id": "gb-5f5a685ff331",
+    "location": "Kingston Upon Thames (KT2), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 1660000,
+    "details": [
+      "Home: Semi-detached house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Kingston Upon Thames",
+      "Sold: Sep 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "194, Richmond Road, KT2 5HE · photo search: https://www.geograph.org.uk/search.php?q=KT2%205HE"
+  },
+  {
+    "id": "tw-rpoomlkmmhkgfaa07da",
+    "location": "Wenshan, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 9200000,
+    "details": [
+      "Home: Mid-rise apartment with elevator",
+      "Floor area: 43 m² (13 ping, includes shared space)",
+      "Layout: 2 bed · 1 living · 1 bath",
+      "Built: 1996",
+      "Sold: Apr 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市文山區興隆路四段１０５巷４８號四樓"
+  },
+  {
+    "id": "fr-2025131575",
+    "location": "Marseille 4e arrondissement, France",
+    "country": "FR",
+    "currency": "EUR",
+    "price": 210100,
+    "details": [
+      "Home: Apartment",
+      "Floor area: 72 m² (775 sq ft)",
+      "Rooms: 4",
+      "Sold: Jul 2025"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: DVF (Demandes de valeurs foncières), DGFiP, via data.gouv.fr, Licence Ouverte / Etalab 2.0.",
+    "internalRef": "2 Rue Marechal Fayolle, 13004 Marseille 4e Arrondissement · 43.302533,5.39799"
+  },
+  {
+    "id": "sg-12bd3f6aea",
+    "location": "Punggol, Singapore",
+    "country": "SG",
+    "currency": "SGD",
+    "price": 355888,
+    "details": [
+      "Home: HDB 2-room flat",
+      "Floor area: 38 m² (409 sq ft)",
+      "Storey: 16 to 18",
+      "Lease began: 2018",
+      "Sold: Sep 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains information from the Resale Flat Prices dataset accessed from data.gov.sg, made available under the Singapore Open Data Licence v1.0.",
+    "internalRef": "Blk 232C Sumang Lane · photo search: https://commons.wikimedia.org/w/index.php?search=HDB%20Blk%20232C%20Sumang%20Lane%20Singapore&title=Special:MediaSearch&type=image"
+  },
+  {
+    "id": "ny-5-5655-43-20260612-580000",
+    "location": "Eltingville, Staten Island, New York",
+    "country": "US",
+    "currency": "USD",
+    "price": 580000,
+    "details": [
+      "Home: One-family house",
+      "Size: 1,120 sq ft (104 m²)",
+      "Built: 1994",
+      "Sold: Jun 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: NYC Department of Finance, Rolling Sales, via NYC Open Data.",
+    "internalRef": "75 Token Street, Staten Island, NY 10312"
+  },
+  {
+    "id": "gb-5f5a6860064d",
+    "location": "Woking (GU22), England",
+    "country": "GB",
+    "currency": "GBP",
+    "price": 1700000,
+    "details": [
+      "Home: Detached house",
+      "Tenure: Freehold",
+      "New build: No",
+      "Area: Woking",
+      "Sold: Jun 2026"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "internalRef": "CHENAR HOUSE, Mile Path, GU22 0JL · photo search: https://www.geograph.org.uk/search.php?q=GU22%200JL"
+  },
+  {
+    "id": "tw-rpunmlokqhkgfba28da",
+    "location": "Wanhua, Taipei, Taiwan",
+    "country": "TW",
+    "currency": "TWD",
+    "price": 28000000,
+    "details": [
+      "Home: High-rise apartment (11+ floors)",
+      "Floor area: 135 m² (41 ping, includes shared space)",
+      "Layout: 3 bed · 2 living · 2 bath",
+      "Built: 2025",
+      "Sold: May 2021"
+    ],
+    "photos": [],
+    "photoCredit": "",
+    "dataCredit": "Source: Ministry of the Interior, Real Estate Actual Price Registration (plvr.land.moi.gov.tw), Open Government Data License v1.0.",
+    "internalRef": "臺北市萬華區西藏路４２８巷７號七樓之２"
   }
 ]

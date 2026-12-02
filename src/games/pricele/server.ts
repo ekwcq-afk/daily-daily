@@ -32,8 +32,6 @@ export const priceleServer: GameServer<number, PriceleView, Listing> = {
   itemsPerDay: 1,
   seed: seed as Listing[],
   titleOf: (l) => `${locationOf(l)} — ${currencyOf(l)} ${Number(l.price).toLocaleString("en-US")} (≈ $${Math.round(usdOf(l) / 1000)}k)${l.photos?.length ? "" : " · ⚠️ no photo"}`,
-  // A listing without a photo is imported switched off; add a photo in the editor, then switch it on.
-  isPlayable: (l) => Array.isArray(l.photos) && l.photos.length > 0,
   fields: [
     { name: "location", label: "Location (shown)", type: "text", required: true, help: "Area only, e.g. \"Tampines, Singapore\" or \"Leeds (LS6), England\". Never a street or unit number." },
     { name: "country", label: "Country code", type: "text", help: "SG, GB, US…" },
@@ -79,6 +77,7 @@ export const priceleServer: GameServer<number, PriceleView, Listing> = {
     const view: PriceleView = {
       maxGuesses: MAX,
       location: locationOf(listing),
+      country: typeof listing.country === "string" ? listing.country.toUpperCase() : null,
       photos: photos.slice(0, shownPhotos),
       totalPhotos: photos.length,
       photoCredit: listing.photoCredit || null,

@@ -5,6 +5,10 @@ import { useGame } from "../context";
 import type { PriceleView } from "./types";
 import { TIER_COUNT, tierLabel } from "./tiers";
 
+/** "FR" → 🇫🇷 */
+const flag = (cc: string | null) =>
+  cc && /^[A-Z]{2}$/.test(cc) ? String.fromCodePoint(...[...cc].map((c) => 0x1f1a5 + c.charCodeAt(0))) : "🏠";
+
 const toneCls = { good: "bg-good text-onbright", close: "bg-close text-onbright", bad: "bg-bad text-white" };
 const directionText = { exact: "🎯 Right tier!", near: "So close: one tier away", higher: "⬆️ Higher", lower: "⬇️ Lower" };
 
@@ -50,7 +54,12 @@ export default function Pricele() {
           {view.photos.length ? (
             <img key={view.photos[current]} src={view.photos[current]} alt={`Photo ${current + 1} of the home`} className="h-full w-full object-cover animate-pop" />
           ) : (
-            <div className="grid h-full w-full place-items-center bg-gradient-to-br from-emerald-300 via-teal-300 to-sky-300 text-7xl">🏙️</div>
+            <div className="grid h-full w-full place-items-center bg-gradient-to-br from-slate-100 to-slate-200 dark:from-slate-800 dark:to-slate-900">
+              <div className="text-center">
+                <div className="text-7xl">{flag(view.country)}</div>
+                <div className="mt-3 px-6 font-display text-2xl font-semibold">{view.location}</div>
+              </div>
+            </div>
           )}
           <span className="absolute left-3 top-3 rounded-full bg-black/70 px-3 py-1 text-sm font-bold text-white">📍 {view.location}</span>
           {view.totalPhotos > 0 && (

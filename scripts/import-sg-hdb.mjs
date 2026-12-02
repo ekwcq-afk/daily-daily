@@ -12,6 +12,7 @@
 import { readCsv } from "./lib/csv.mjs";
 import { args, mergeIntoSeed, monthLabel, pickSpread, titleCase } from "./lib/listings.mjs";
 import { createHash } from "node:crypto";
+import fs from "node:fs";
 
 const opt = args({ count: "60", months: "6" });
 const file = opt._[0];
@@ -25,7 +26,17 @@ const CREDIT = "Contains information from the Resale Flat Prices dataset accesse
 
 let header = null;
 const rows = [];
-for await (const r of readCsv(file)) {
+// Also accepts the JSON from data.gov.sg's API:
+//   curl "https://data.gov.sg/api/action/datastore_search?resource_id=d_8b84c4ee58e3cfc0ece0d773c8ca6abc&limit=6000&sort=month%20desc" -o resale.json
+async function* source() {
+  if (file.endsWith(".json")) {
+    const recs = JSON.parse(fs.readFileSync(file, "utf8")).result?.records ?? [];
+    const cols = ["month", "town", "flat_type", "block", "street_name", "storey_range", "floor_area_sqm", "lease_commence_date", "resale_price"];
+    yield cols;
+    for (const rec of recs) yield cols.map((c) => String(rec[c] ?? ""));
+  } else yield* readCsv(file);
+}
+for await (const r of source()) {
   if (!header) {
     header = r.map((h) => h.trim().toLowerCase());
     for (const need of ["month", "town", "flat_type", "block", "street_name", "storey_range", "floor_area_sqm", "lease_commence_date", "resale_price"]) {

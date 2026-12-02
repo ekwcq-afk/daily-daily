@@ -32,7 +32,7 @@ check("listings.json", { id: "string", price: "number", photos: "array" }, (l, f
   if (!l.photos.length) noPhoto++;
   if (l.photos.length && /wikimedia|geograph/.test(l.photos.join(" ")) && !l.photoCredit) fail(f, l, "Creative Commons photos need a photoCredit");
 });
-if (noPhoto) console.log(`  ${noPhoto} listing(s) have no photo yet: they import switched off until you add one in /admin`);
+if (noPhoto) console.log(`  ${noPhoto} listing(s) have no photo yet (they show a country card instead)`);
 const quotes = check("quotes.json", { id: "string", text: "string", isReal: "boolean", attribution: "string", sourceUrl: "string" }, (q, f) => {
   if (q.isReal && !q.sourceUrl) fail(f, q, "real quotes need a sourceUrl");
 });

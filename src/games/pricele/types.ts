@@ -40,6 +40,8 @@ export type Tone = "good" | "close" | "bad";
 export interface PriceleView {
   maxGuesses: number;
   location: string;
+  /** ISO country code, for the flag on the no-photo card. */
+  country: string | null;
   photos: string[];
   totalPhotos: number;
   photoCredit: string | null;

@@ -38,13 +38,21 @@ export function pickSpread(rows, count, { tierOf, areaOf }) {
     if (!byTier.has(t)) byTier.set(t, []);
     byTier.get(t).push(r);
   }
+  // Each price tier gets picks in proportion to the square root of how many sales it has:
+  // typical prices dominate, but cheap and luxury homes still show up now and then.
   const tiers = [...byTier.keys()].sort((a, b) => a - b);
+  const weight = new Map(tiers.map((t) => [t, Math.sqrt(byTier.get(t).length)]));
+  const credit = new Map(tiers.map((t) => [t, 0]));
   const usedAreas = new Map();
   const picked = [];
   while (picked.length < count && tiers.some((t) => byTier.get(t).length)) {
-    for (const t of tiers) {
+    const live = tiers.filter((t) => byTier.get(t).length);
+    const total = live.reduce((s, t) => s + weight.get(t), 0);
+    for (const t of live) credit.set(t, credit.get(t) + weight.get(t) / total);
+    const t = live.reduce((a, b) => (credit.get(b) > credit.get(a) ? b : a));
+    credit.set(t, credit.get(t) - 1);
+    {
       const bucket = byTier.get(t);
-      if (!bucket.length || picked.length >= count) continue;
       // Prefer an area we've used least.
       let best = 0;
       for (let i = 1; i < Math.min(bucket.length, 50); i++) {

@@ -180,13 +180,19 @@ Prices come from official open data, so they are real and free to reuse with a c
 
 | Country | Download | Command |
 |---|---|---|
-| 🇸🇬 Singapore | [data.gov.sg](https://data.gov.sg): search "HDB resale flat prices", download the "from Jan-2017 onwards" CSV | `node scripts/import-sg-hdb.mjs <file.csv> --count 60` |
-| 🇬🇧 England & Wales | [Price Paid Data downloads](https://www.gov.uk/government/statistical-data-sets/price-paid-data-downloads): the current-month or one-year CSV | `node scripts/import-uk-ppd.mjs <file.csv> --count 60` (`--types F` for flats only) |
+| 🇫🇷 France | `curl -L -o 75.csv.gz https://files.data.gouv.fr/geo-dvf/latest/csv/2025/departements/75.csv.gz` (75 Paris, 69 Lyon, 13 Marseille, 06 Nice, 33 Bordeaux) | `node scripts/import-fr-dvf.mjs 75.csv.gz 69.csv.gz --count 40` |
+| 🇸🇬 Singapore | `curl "https://data.gov.sg/api/action/datastore_search?resource_id=d_8b84c4ee58e3cfc0ece0d773c8ca6abc&limit=6000&sort=month%20desc" -o resale.json` | `node scripts/import-sg-hdb.mjs resale.json --count 40` |
+| 🇺🇸 New York City | see the `curl` at the top of `scripts/import-nyc-sales.mjs` (NYC Open Data) | `node scripts/import-nyc-sales.mjs nyc-sales.json --count 40` |
+| 🇬🇧 England & Wales | `curl -o pp.csv http://prod1.publicdata.landregistry.gov.uk.s3-website-eu-west-1.amazonaws.com/pp-monthly-update-new-version.csv` | `node scripts/import-uk-ppd.mjs pp.csv --count 40` (`--types F` for flats only) |
+| 🇹🇼 Taipei | `curl -o lvr.zip 'https://plvr.land.moi.gov.tw/DownloadSeason?season=114S3&type=zip&fileName=lvr_landcsv.zip'`, unzip `a_lvr_land_a.csv` | `node scripts/import-tw-lvr.mjs a_lvr_land_a.csv --count 40` |
+| 🇮🇪 Ireland | `curl -o PPR-2025.csv 'https://www.propertypriceregister.ie/website/npsra/ppr/npsra-ppr.nsf/Downloads/PPR-2025.csv/$FILE/PPR-2025.csv'` | `node scripts/import-ie-ppr.mjs PPR-2025.csv --count 30` |
+
+Players guess in **US dollars** for every country (rates in `src/games/pricele/fx.ts`); the answer also shows the range in local money. The shipped `data/listings.json` has 230 real sales from these six sources, interleaved by country.
 
 Each importer picks homes spread across price tiers and areas, adds them to `data/listings.json` (re-running never duplicates), and you then deploy and click **Import** on `/admin`.
 
 - **Privacy:** players see only the town/postcode district, a 100k price range and general clues. Street, house/flat number and exact price never reach the browser. The building's address is kept in the admin-only `internalRef` field to help you find a photo.
-- **Photos:** imported listings arrive **switched off** (they have no photo yet). Open each one in `/admin`, use the photo-search link in "Building (admin only)" (Geograph for the UK, Wikimedia Commons for Singapore), paste the image URL(s) with the **front of the building first**, fill in **Photo credit** (CC licences require it), and switch it on. Each wrong guess reveals the next photo and clue.
+- **Photos:** listings without a photo show a clean country card. To add one, open it in `/admin`, use the photo-search link in "Building (admin only)" (Geograph for the UK, Wikimedia Commons for Singapore), paste the image URL(s) with the **front of the building first**, and fill in **Photo credit** (CC licences require it). Each wrong guess reveals the next photo and clue.
 - Photos of a specific house plus its area and price range point to one household. Flats and apartment blocks (`--types F`, and all HDB data) are the safest, because nobody can tell which flat sold.
 
 The seed content is enough for 30 days of Pricele, 12 days of Who Said It and 40 days of Unicorn.
