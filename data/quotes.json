@@ -418,5 +418,537 @@
     "isReal": false,
     "attribution": "AI-generated — not a real quote",
     "sourceUrl": ""
+  },
+  {
+    "id": "q061",
+    "text": "The unexamined life is not worth living.",
+    "isReal": true,
+    "attribution": "Socrates, at his trial (Plato's Apology, 399 BC)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Socrates"
+  },
+  {
+    "id": "q062",
+    "text": "A crown is only a circle of gold until the people agree to bow beneath it.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q063",
+    "text": "I came, I saw, I conquered.",
+    "isReal": true,
+    "attribution": "Julius Caesar, after the Battle of Zela (47 BC)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Julius_Caesar"
+  },
+  {
+    "id": "q064",
+    "text": "The river does not ask the stone for permission, and in time the stone becomes sand.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q065",
+    "text": "All warfare is based on deception.",
+    "isReal": true,
+    "attribution": "Sun Tzu, The Art of War",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Sun_Tzu"
+  },
+  {
+    "id": "q066",
+    "text": "I have conquered many lands, but never once my own impatience.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q067",
+    "text": "I know I have the body of a weak and feeble woman; but I have the heart and stomach of a king, and of a king of England too.",
+    "isReal": true,
+    "attribution": "Elizabeth I, speech to the troops at Tilbury (1588)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Elizabeth_I_of_England"
+  },
+  {
+    "id": "q068",
+    "text": "Wisdom is the art of knowing which questions deserve a lifetime.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q069",
+    "text": "No longer talk at all about the kind of man that a good man ought to be, but be such.",
+    "isReal": true,
+    "attribution": "Marcus Aurelius, Meditations (tr. George Long)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Marcus_Aurelius"
+  },
+  {
+    "id": "q070",
+    "text": "Write as though the candle will go out before you finish the line.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q071",
+    "text": "We are more often frightened than hurt; and we suffer more from imagination than from reality.",
+    "isReal": true,
+    "attribution": "Seneca, Letters to Lucilius (tr. Richard Gummere)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Seneca_the_Younger"
+  },
+  {
+    "id": "q072",
+    "text": "An empire built in a hurry will be ruled by regret.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q073",
+    "text": "When you know a thing, to hold that you know it; and when you do not know a thing, to allow that you do not know it; this is knowledge.",
+    "isReal": true,
+    "attribution": "Confucius, The Analects (tr. James Legge)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Confucius"
+  },
+  {
+    "id": "q074",
+    "text": "The poet steals from the night what the day is too proud to admit.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q075",
+    "text": "A journey of a thousand li starts beneath one's feet.",
+    "isReal": true,
+    "attribution": "Laozi, Tao Te Ching, ch. 64",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Laozi"
+  },
+  {
+    "id": "q076",
+    "text": "Fear the man who has read one book and conquered one city.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q077",
+    "text": "Man is born free, and everywhere he is in chains.",
+    "isReal": true,
+    "attribution": "Jean-Jacques Rousseau, The Social Contract (1762)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Jean-Jacques_Rousseau"
+  },
+  {
+    "id": "q078",
+    "text": "Every philosopher is a child who refused to stop asking why.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q079",
+    "text": "It is much safer to be feared than loved, when, of the two, either must be dispensed with.",
+    "isReal": true,
+    "attribution": "Niccolò Machiavelli, The Prince (1532)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Niccolò_Machiavelli"
+  },
+  {
+    "id": "q080",
+    "text": "A general who loves his maps more than his soldiers will lose both.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q081",
+    "text": "If God did not exist, it would be necessary to invent him.",
+    "isReal": true,
+    "attribution": "Voltaire, Épître à l'auteur du livre des Trois imposteurs (1770)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Voltaire"
+  },
+  {
+    "id": "q082",
+    "text": "The heart keeps a calendar the stars cannot read.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q083",
+    "text": "Two things fill the mind with ever new and increasing admiration and awe: the starry heavens above me and the moral law within me.",
+    "isReal": true,
+    "attribution": "Immanuel Kant, Critique of Practical Reason (1788)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Immanuel_Kant"
+  },
+  {
+    "id": "q084",
+    "text": "Let them build their walls; I shall build the roads that go around them.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q085",
+    "text": "Man is by nature a political animal.",
+    "isReal": true,
+    "attribution": "Aristotle, Politics",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Aristotle"
+  },
+  {
+    "id": "q086",
+    "text": "Doubt is the lantern by which the honest mind walks.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q087",
+    "text": "I think, therefore I am.",
+    "isReal": true,
+    "attribution": "René Descartes, Discourse on the Method (1637)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/René_Descartes"
+  },
+  {
+    "id": "q088",
+    "text": "I did not come to be loved by history; I came to be remembered by it.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q089",
+    "text": "God is dead.",
+    "isReal": true,
+    "attribution": "Friedrich Nietzsche, The Gay Science (1882)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Friedrich_Nietzsche"
+  },
+  {
+    "id": "q090",
+    "text": "The sea forgives no captain twice.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q091",
+    "text": "Hell is other people.",
+    "isReal": true,
+    "attribution": "Jean-Paul Sartre, No Exit (1944)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Jean-Paul_Sartre"
+  },
+  {
+    "id": "q092",
+    "text": "Grief is love that has forgotten where to go.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q093",
+    "text": "The mass of men lead lives of quiet desperation.",
+    "isReal": true,
+    "attribution": "Henry David Thoreau, Walden (1854)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Henry_David_Thoreau"
+  },
+  {
+    "id": "q094",
+    "text": "Victory is a guest who never stays the night.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q095",
+    "text": "I am large, I contain multitudes.",
+    "isReal": true,
+    "attribution": "Walt Whitman, Song of Myself",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Walt_Whitman"
+  },
+  {
+    "id": "q096",
+    "text": "The tyrant's greatest fear is a peasant who has learned to read.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q097",
+    "text": "Because I could not stop for Death, he kindly stopped for me.",
+    "isReal": true,
+    "attribution": "Emily Dickinson, poem (c. 1863)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Emily_Dickinson"
+  },
+  {
+    "id": "q098",
+    "text": "A single honest sentence outlives a thousand monuments.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q099",
+    "text": "Tyger Tyger, burning bright, in the forests of the night.",
+    "isReal": true,
+    "attribution": "William Blake, The Tyger (1794)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/William_Blake"
+  },
+  {
+    "id": "q100",
+    "text": "Patience is the sword that never needs sharpening.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q101",
+    "text": "No man is an island, entire of itself.",
+    "isReal": true,
+    "attribution": "John Donne, Devotions upon Emergent Occasions (1624)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/John_Donne"
+  },
+  {
+    "id": "q102",
+    "text": "We are each a quarrel between what we were and what we promised.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q103",
+    "text": "To err is human, to forgive divine.",
+    "isReal": true,
+    "attribution": "Alexander Pope, An Essay on Criticism (1711)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Alexander_Pope"
+  },
+  {
+    "id": "q104",
+    "text": "The bravest thing a king can say is I was wrong.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q105",
+    "text": "Two roads diverged in a wood, and I, I took the one less traveled by.",
+    "isReal": true,
+    "attribution": "Robert Frost, The Road Not Taken (1916)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Robert_Frost"
+  },
+  {
+    "id": "q106",
+    "text": "Silence is the only argument that has never lost a war.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q107",
+    "text": "The fault, dear Brutus, is not in our stars, but in ourselves.",
+    "isReal": true,
+    "attribution": "William Shakespeare, Julius Caesar",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Julius_Caesar_(play)"
+  },
+  {
+    "id": "q108",
+    "text": "Even the gods envy the man who sleeps without debts.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q109",
+    "text": "Cowards die many times before their deaths; the valiant never taste of death but once.",
+    "isReal": true,
+    "attribution": "William Shakespeare, Julius Caesar",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Julius_Caesar_(play)"
+  },
+  {
+    "id": "q110",
+    "text": "Plant your truth like an olive tree; your grandchildren will sit in its shade.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q111",
+    "text": "I can resist everything except temptation.",
+    "isReal": true,
+    "attribution": "Oscar Wilde, Lady Windermere's Fan (1892)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Oscar_Wilde"
+  },
+  {
+    "id": "q112",
+    "text": "The mind is a garden, and idleness its most ambitious weed.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q113",
+    "text": "The report of my death was an exaggeration.",
+    "isReal": true,
+    "attribution": "Mark Twain, to the New York Journal (1897)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Mark_Twain"
+  },
+  {
+    "id": "q114",
+    "text": "Glory is a coin that buys nothing in the grave.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q115",
+    "text": "In this world nothing can be said to be certain, except death and taxes.",
+    "isReal": true,
+    "attribution": "Benjamin Franklin, letter to Jean-Baptiste Le Roy (1789)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Benjamin_Franklin"
+  },
+  {
+    "id": "q116",
+    "text": "A city is only as wise as its poorest citizen is free.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q117",
+    "text": "A house divided against itself cannot stand.",
+    "isReal": true,
+    "attribution": "Abraham Lincoln, speech in Springfield, Illinois (1858)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Abraham_Lincoln"
+  },
+  {
+    "id": "q118",
+    "text": "To rule others, first learn to be ruled by reason.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q119",
+    "text": "If I have seen further it is by standing on the shoulders of Giants.",
+    "isReal": true,
+    "attribution": "Isaac Newton, letter to Robert Hooke (1675)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Isaac_Newton"
+  },
+  {
+    "id": "q120",
+    "text": "The moon writes her letters on the water, and only the restless read them.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q121",
+    "text": "I have nothing to offer but blood, toil, tears and sweat.",
+    "isReal": true,
+    "attribution": "Winston Churchill, to the House of Commons (1940)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Winston_Churchill"
+  },
+  {
+    "id": "q122",
+    "text": "Ambition is a horse that knows the way to the cliff.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q123",
+    "text": "The only thing we have to fear is fear itself.",
+    "isReal": true,
+    "attribution": "Franklin D. Roosevelt, first inaugural address (1933)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Franklin_D._Roosevelt"
+  },
+  {
+    "id": "q124",
+    "text": "Every age believes it is the last to discover the truth.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q125",
+    "text": "If there is no struggle, there is no progress.",
+    "isReal": true,
+    "attribution": "Frederick Douglass, speech in Canandaigua, New York (1857)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Frederick_Douglass"
+  },
+  {
+    "id": "q126",
+    "text": "Love is the only conquest that enlarges both kingdoms.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q127",
+    "text": "Speak softly and carry a big stick; you will go far.",
+    "isReal": true,
+    "attribution": "Theodore Roosevelt, letter quoting a West African proverb (1900)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Theodore_Roosevelt"
+  },
+  {
+    "id": "q128",
+    "text": "He who counts his enemies has already begun to fear them.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q129",
+    "text": "I, at any rate, am convinced that He does not throw dice.",
+    "isReal": true,
+    "attribution": "Albert Einstein, letter to Max Born (1926)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Albert_Einstein"
+  },
+  {
+    "id": "q130",
+    "text": "The ink of the scholar is heavier than the blood of the soldier.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q131",
+    "text": "For heroes have the whole earth for their tomb.",
+    "isReal": true,
+    "attribution": "Pericles, funeral oration (Thucydides, tr. Richard Crawley)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Pericles"
+  },
+  {
+    "id": "q132",
+    "text": "Time is a thief who leaves us the receipts.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q133",
+    "text": "Come and take them.",
+    "isReal": true,
+    "attribution": "King Leonidas of Sparta, at Thermopylae, as reported by Plutarch (480 BC)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Leonidas_I"
+  },
+  {
+    "id": "q134",
+    "text": "An unread book is a door that waits more patiently than any friend.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
+  },
+  {
+    "id": "q135",
+    "text": "The die is cast.",
+    "isReal": true,
+    "attribution": "Julius Caesar, crossing the Rubicon, as reported by Suetonius (49 BC)",
+    "sourceUrl": "https://en.wikiquote.org/wiki/Julius_Caesar"
+  },
+  {
+    "id": "q136",
+    "text": "Courage is simply fear that has finished its prayers.",
+    "isReal": false,
+    "attribution": "AI-generated — not a real quote",
+    "sourceUrl": ""
   }
 ]
