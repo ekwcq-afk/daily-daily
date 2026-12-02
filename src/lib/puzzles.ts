@@ -82,7 +82,9 @@ async function fromDatabase(game: GameServer<unknown, unknown, ContentData>, dat
 
   // Who Said It: rewrite sort_order to the seed file before choosing a new day.
   // Pinned daily_puzzles rows are left alone.
-  if (slug === "who-said-it") await syncSeedSortOrder(db, game);
+  // Only the production deployment may write. Preview uses the same database,
+  // and a preview request must not reshuffle live rows.
+  if (slug === "who-said-it" && process.env.VERCEL_ENV === "production") await syncSeedSortOrder(db, game);
 
   const pinned = await db.from("daily_puzzles").select("content_ids").eq("game", slug).eq("puzzle_date", date).maybeSingle();
   if (pinned.error) throw pinned.error;
