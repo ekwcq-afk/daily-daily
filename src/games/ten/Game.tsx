@@ -3,11 +3,12 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { useGame } from "../context";
 import type { TenView } from "./types";
 import { secs, signedOff } from "./format";
+import { readJSON, writeJSON } from "@/lib/storage";
 
 const tone = (off: number) => (Math.abs(off) < 50 ? "bg-good text-onbright" : Math.abs(off) < 250 ? "bg-close text-onbright" : "bg-bad text-white");
 
 export default function Ten() {
-  const { view, submit, busy, result, error } = useGame<number, TenView>();
+  const { view, submit, busy, result, error, date } = useGame<number, TenView>();
   const [running, setRunning] = useState(false);
   const [shown, setShown] = useState(0); // ms on the display while visible
   const [hidden, setHidden] = useState(false);
@@ -26,6 +27,16 @@ export default function Ten() {
   }, [view.visibleFor]);
 
   const canPlay = !result && view.tries.length < view.maxTries && !busy;
+  // Set while the timer is running. A refresh spends the try, same as the other timing games.
+  const startedKey = `ten:started:${date}:${view.tries.length}`;
+
+  useEffect(() => {
+    if (canPlay && readJSON(startedKey, false)) {
+      writeJSON(startedKey, false);
+      submit(120_000);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const press = useCallback(() => {
     if (!running) {
@@ -34,6 +45,7 @@ export default function Ten() {
       setHidden(false);
       setShown(0);
       start.current = performance.now();
+      writeJSON(startedKey, true);
       setRunning(true);
       raf.current = requestAnimationFrame(tick);
     } else {
@@ -41,9 +53,10 @@ export default function Ten() {
       cancelAnimationFrame(raf.current);
       setRunning(false);
       setLast(ms);
+      writeJSON(startedKey, false);
       submit(Math.round(ms));
     }
-  }, [running, canPlay, tick, submit]);
+  }, [running, canPlay, tick, submit, startedKey]);
 
   // Space / Enter also start and stop.
   useEffect(() => {
