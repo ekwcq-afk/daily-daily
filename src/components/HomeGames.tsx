@@ -10,6 +10,7 @@ import { StatsModal } from "./StatsModal";
 import { GameIcon } from "./GameIcon";
 import { Summary } from "./Summary";
 import { ArrowIcon, CheckIcon, FlameIcon } from "./icons";
+import { ShareTotal } from "./ShareTotal";
 
 const SECTIONS = [
   { key: "skill", title: "Skill", blurb: "Quick tests of eye and timing" },
@@ -54,6 +55,7 @@ export function HomeGames() {
           <div className="h-full rounded-full bg-ink transition-all duration-500" style={{ width: `${pct}%` }} />
         </div>
       </button>
+      {finished > 0 && <ShareTotal className="mb-6" />}
 
       {SECTIONS.map((sec, si) => {
         const list = games.filter((g) => (g.group ?? "skill") === sec.key);

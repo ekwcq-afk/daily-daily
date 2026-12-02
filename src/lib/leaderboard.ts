@@ -3,6 +3,9 @@ import { unstable_cache } from "next/cache";
 import { getAdminSupabase } from "./supabase/admin";
 import { addDays, todayKey } from "./date";
 
+/** Leaderboard chip that sums every game, rather than one game's slug. */
+export const ALL_GAMES = "all";
+
 export type Board = "today" | "week" | "streak" | "winpct";
 export const BOARDS: { id: Board; label: string }[] = [
   { id: "today", label: "Today" },
@@ -32,11 +35,36 @@ async function profilesById(ids: string[]): Promise<Map<string, PublicProfile>> 
   return new Map((data ?? []).map((p) => [p.id as string, p as PublicProfile]));
 }
 
-/** Leaderboard rows. Pass `members` to restrict to a league. */
+/** Days in a row, ending today or yesterday, present in a set of YYYY-MM-DD keys. */
+function currentRun(dates: Set<string>, today: string) {
+  let d = dates.has(today) ? today : addDays(today, -1);
+  let n = 0;
+  while (dates.has(d)) {
+    n++;
+    d = addDays(d, -1);
+  }
+  return n;
+}
+
+function bestRun(dates: Set<string>) {
+  const sorted = [...dates].sort();
+  let best = 0;
+  let run = 0;
+  let prev = "";
+  for (const date of sorted) {
+    run = prev && addDays(prev, 1) === date ? run + 1 : 1;
+    best = Math.max(best, run);
+    prev = date;
+  }
+  return best;
+}
+
+/** Leaderboard rows. Pass `members` to restrict to a league. `game` may be ALL_GAMES. */
 export async function getBoard(game: string, board: Board, members?: string[]): Promise<BoardRow[]> {
   const db = getAdminSupabase();
   if (!db) return [];
   if (members && !members.length) return [];
+  const all = game === ALL_GAMES;
   const today = todayKey();
 
   if (board === "today" || board === "week") {
@@ -44,17 +72,17 @@ export async function getBoard(game: string, board: Board, members?: string[]): 
     let q = db
       .from("plays")
       .select("user_id, score, solved, guess_count, created_at, puzzle_date")
-      .eq("game", game)
       .gte("puzzle_date", from)
       .lte("puzzle_date", today)
       .limit(5000);
+    if (!all) q = q.eq("game", game);
     if (members) q = q.in("user_id", members);
     const { data, error } = await q;
     if (error) throw error;
     const agg = new Map<string, { score: number; wins: number; played: number; first: string }>();
     for (const p of data ?? []) {
       const a = agg.get(p.user_id) ?? { score: 0, wins: 0, played: 0, first: p.created_at };
-      a.score += p.score;
+      a.score += Number(p.score) || 0;
       a.wins += p.solved ? 1 : 0;
       a.played += 1;
       if (p.created_at < a.first) a.first = p.created_at;
@@ -68,7 +96,59 @@ export async function getBoard(game: string, board: Board, members?: string[]): 
       .map(([id, a]) => ({
         user: profiles.get(id)!,
         primary: `${a.score} pts`,
-        secondary: board === "today" ? (a.wins ? "Solved" : "Missed") : `${a.wins}/${a.played} solved`,
+        secondary: all || board === "week" ? `${a.wins}/${a.played} solved` : a.wins ? "Solved" : "Missed",
+      }));
+  }
+
+  if (all && board === "streak") {
+    let q = db.from("plays").select("user_id, puzzle_date").limit(20000);
+    if (members) q = q.in("user_id", members);
+    const { data, error } = await q;
+    if (error) throw error;
+    const byUser = new Map<string, Set<string>>();
+    for (const p of data ?? []) {
+      const dates = byUser.get(p.user_id) ?? new Set<string>();
+      dates.add(p.puzzle_date as string);
+      byUser.set(p.user_id, dates);
+    }
+    const ranked = [...byUser.entries()]
+      .map(([id, dates]) => ({ id, current: currentRun(dates, today), best: bestRun(dates) }))
+      .filter((r) => r.current > 0)
+      .sort((a, b) => b.current - a.current || b.best - a.best)
+      .slice(0, LIMIT);
+    const profiles = await profilesById(ranked.map((r) => r.id));
+    return ranked
+      .filter((r) => profiles.has(r.id))
+      .map((r) => ({
+        user: profiles.get(r.id)!,
+        primary: `🔥 ${r.current}`,
+        secondary: `best ${Math.max(r.best, r.current)}`,
+      }));
+  }
+
+  if (all && board === "winpct") {
+    let q = db.from("user_game_stats").select("user_id, played, wins").limit(10000);
+    if (members) q = q.in("user_id", members);
+    const { data, error } = await q;
+    if (error) throw error;
+    const agg = new Map<string, { played: number; wins: number }>();
+    for (const r of data ?? []) {
+      const a = agg.get(r.user_id) ?? { played: 0, wins: 0 };
+      a.played += Number(r.played) || 0;
+      a.wins += Number(r.wins) || 0;
+      agg.set(r.user_id, a);
+    }
+    const ranked = [...agg.entries()]
+      .filter(([, a]) => a.played >= MIN_PLAYS_FOR_WINPCT)
+      .sort((x, y) => y[1].wins / y[1].played - x[1].wins / x[1].played || y[1].played - x[1].played)
+      .slice(0, LIMIT);
+    const profiles = await profilesById(ranked.map(([id]) => id));
+    return ranked
+      .filter(([id]) => profiles.has(id))
+      .map(([id, a]) => ({
+        user: profiles.get(id)!,
+        primary: `${Math.round((a.wins / a.played) * 100)}%`,
+        secondary: `${a.wins}/${a.played} won`,
       }));
   }
 
