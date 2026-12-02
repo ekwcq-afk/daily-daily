@@ -1,6 +1,7 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useGame } from "../context";
+import { fitCanvas, onCanvasResize } from "@/lib/canvas";
 import type { BalancePart, BalanceView } from "./types";
 
 const W = 440, H = 330, PLINTH = 262, BEAM_Y = 150, TIP = BEAM_Y + 6;
@@ -47,10 +48,7 @@ export default function Balance() {
   const draw = useCallback(() => {
     const cv = canvas.current;
     if (!cv) return;
-    const ctx = cv.getContext("2d")!;
-    const dpr = Math.min(3, window.devicePixelRatio || 1);
-    if (cv.width !== W * dpr) { cv.width = W * dpr; cv.height = H * dpr; }
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const ctx = fitCanvas(cv, W, H);
     const c = palette(document.documentElement.classList.contains("dark"));
     const { sculpture: sc } = view;
     const { pivot, ghost, angle } = st.current;
@@ -114,6 +112,7 @@ export default function Balance() {
     }
     ctx.restore();
   }, [view]);
+  useEffect(() => (canvas.current ? onCanvasResize(canvas.current, () => draw()) : undefined), [draw]);
 
   // React to a new try: wobble into the rest angle, then reset for the next try.
   useEffect(() => {

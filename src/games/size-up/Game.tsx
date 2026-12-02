@@ -1,6 +1,7 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useGame } from "../context";
+import { fitCanvas, onCanvasResize } from "@/lib/canvas";
 import type { ShapeKind, SizeUpShape, SizeUpView } from "./types";
 import { readJSON, writeJSON } from "@/lib/storage";
 
@@ -51,10 +52,7 @@ export default function SizeUp() {
   const draw = useCallback(() => {
     const cv = canvas.current;
     if (!cv || !shape) return;
-    const ctx = cv.getContext("2d")!;
-    const dpr = Math.min(3, window.devicePixelRatio || 1);
-    if (cv.width !== S * dpr) { cv.width = S * dpr; cv.height = S * dpr; }
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const ctx = fitCanvas(cv, S, S);
     ctx.clearRect(0, 0, S, S);
     const dark = document.documentElement.classList.contains("dark");
     if (phase === "flash") {
@@ -69,6 +67,7 @@ export default function SizeUp() {
       shapePath(ctx, shape.kind, S / 2, S / 2, shape.size); ctx.stroke(); ctx.setLineDash([]);
     }
   }, [phase, shape, guess, round, view.results]);
+  useEffect(() => (canvas.current ? onCanvasResize(canvas.current, () => draw()) : undefined), [draw]);
   useEffect(() => { draw(); }, [draw]);
 
   function startFlash() {

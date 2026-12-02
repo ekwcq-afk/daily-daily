@@ -1,6 +1,7 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useGame } from "../context";
+import { fitCanvas, onCanvasResize } from "@/lib/canvas";
 import type { SweetSpotGuess, SweetSpotView } from "./types";
 import { posAt, START_SPEED, SPEEDUP } from "./sim";
 import { readJSON, writeJSON } from "@/lib/storage";
@@ -21,10 +22,7 @@ export default function SweetSpot() {
   const draw = useCallback(() => {
     const cv = canvas.current;
     if (!cv) return;
-    const ctx = cv.getContext("2d")!;
-    const dpr = Math.min(3, window.devicePixelRatio || 1);
-    if (cv.width !== W * dpr) { cv.width = W * dpr; cv.height = H * dpr; }
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const ctx = fitCanvas(cv, W, H);
     const dark = document.documentElement.classList.contains("dark");
     const ink = dark ? "#f2f3f5" : "#111318", soft = dark ? "rgba(255,255,255,0.07)" : "rgba(17,19,24,0.06)", line = dark ? "rgba(255,255,255,0.12)" : "rgba(17,19,24,0.12)";
     const r = run.current, len = X1 - X0;
@@ -39,6 +37,7 @@ export default function SweetSpot() {
     ctx.beginPath(); ctx.moveTo(x - 8, BY - 24); ctx.lineTo(x + 8, BY - 24); ctx.lineTo(x, BY - 14); ctx.closePath(); ctx.fill();
     if (r.flash === "hit") { ctx.strokeStyle = "#22c55e"; ctx.lineWidth = 3; ctx.beginPath(); ctx.roundRect(X0 - 4, BY - 4, len + 8, BH + 8, BH / 2 + 4); ctx.stroke(); }
   }, [view.zones]);
+  useEffect(() => (canvas.current ? onCanvasResize(canvas.current, () => draw()) : undefined), [draw]);
 
   useEffect(() => { draw(); }, [draw, view.results.length]);
   useEffect(() => () => cancelAnimationFrame(run.current.raf), []);

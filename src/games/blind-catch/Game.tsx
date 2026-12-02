@@ -1,6 +1,7 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useGame } from "../context";
+import { fitCanvas, onCanvasResize } from "@/lib/canvas";
 import type { BlindCatchView } from "./types";
 import { readJSON, writeJSON } from "@/lib/storage";
 
@@ -23,10 +24,7 @@ export default function BlindCatch() {
   const draw = useCallback((x: number | null, reveal: boolean) => {
     const cv = canvas.current;
     if (!cv || !roll) return;
-    const ctx = cv.getContext("2d")!;
-    const dpr = Math.min(3, window.devicePixelRatio || 1);
-    if (cv.width !== W * dpr) { cv.width = W * dpr; cv.height = H * dpr; }
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const ctx = fitCanvas(cv, W, H);
     const dark = document.documentElement.classList.contains("dark");
     const ink = dark ? "#f2f3f5" : "#111318", soft = dark ? "rgba(255,255,255,0.07)" : "rgba(17,19,24,0.06)";
     const card = dark ? "#15171c" : "#ffffff", muted = dark ? "#8d929e" : "#6b6f7a", accent = dark ? "#7c9cff" : "#3a6df0";
@@ -53,6 +51,7 @@ export default function BlindCatch() {
     }
     ctx.fillStyle = muted; ctx.font = "500 12px Inter, sans-serif"; ctx.fillText(`Roll ${round + 1} of ${view.rolls}`, 18, 22);
   }, [roll, round, view.rolls]);
+  useEffect(() => (canvas.current ? onCanvasResize(canvas.current, () => { if (!st.current.rolling) draw(phase === "shown" ? st.current.x : view.start, phase === "shown"); }) : undefined), [draw, phase, view.start]);
 
   useEffect(() => { if (phase !== "rolling") draw(phase === "shown" ? st.current.x : view.start, phase === "shown"); }, [draw, phase, view.start]);
   useEffect(() => () => cancelAnimationFrame(st.current.raf), []);

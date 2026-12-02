@@ -16,11 +16,11 @@ type Pt = [number, number];
 function outline(kind: string, rnd: () => number): Pt[] {
   const cx = S / 2, cy = S / 2;
   if (kind === "L") {
-    const w = 170 + rnd() * 50, h = 190 + rnd() * 40, t = 50 + rnd() * 25, x = cx - w / 2, y = cy - h / 2;
+    const w = 170 + rnd() * 50, h = 190 + rnd() * 40, t = 75 + rnd() * 25, x = cx - w / 2, y = cy - h / 2;
     return [[x, y], [x + t, y], [x + t, y + h - t], [x + w, y + h - t], [x + w, y + h], [x, y + h]];
   }
   if (kind === "T") {
-    const w = 210 + rnd() * 40, t = 50 + rnd() * 20, h = 200 + rnd() * 30, x = cx - w / 2, y = cy - h / 2, sx = cx - t / 2 + (rnd() - 0.5) * 70;
+    const w = 210 + rnd() * 40, t = 60 + rnd() * 20, h = 200 + rnd() * 30, x = cx - w / 2, y = cy - h / 2, sx = cx - t / 2 + (rnd() - 0.5) * 70;
     return [[x, y], [x + w, y], [x + w, y + t], [sx + t, y + t], [sx + t, y + h], [sx, y + h], [sx, y + t], [x, y + t]];
   }
   if (kind === "U") {
@@ -38,6 +38,27 @@ function outline(kind: string, rnd: () => number): Pt[] {
       inner.push([ox + Math.cos(a) * (R - th), oy + Math.sin(a) * (R - th)]);
     }
     return [...outer, ...inner.reverse()];
+  }
+  if (kind === "tri") {
+    // Lopsided triangle
+    return [[cx - 120 + rnd() * 40, cy + 90 + rnd() * 30], [cx + 110 + rnd() * 40, cy + 70 + rnd() * 50], [cx - 60 + rnd() * 160, cy - 140 + rnd() * 30]];
+  }
+  if (kind === "pent") {
+    // Irregular convex pentagon
+    return Array.from({ length: 5 }, (_, i) => {
+      const a = -Math.PI / 2 + (i * Math.PI * 2) / 5 + (rnd() - 0.5) * 0.5, r = 90 + rnd() * 70;
+      return [cx + Math.cos(a) * r, cy + Math.sin(a) * r] as Pt;
+    });
+  }
+  if (kind === "drop") {
+    // Teardrop: a round body with a long point
+    const R = 80 + rnd() * 25, tip = 120 + rnd() * 50, pts: Pt[] = [];
+    for (let i = 0; i <= 40; i++) {
+      const a = Math.PI * 0.25 + (i / 40) * Math.PI * 1.5;
+      pts.push([cx + Math.cos(a) * R, cy + Math.sin(a) * R]);
+    }
+    pts.push([cx + R + tip, cy]);
+    return pts;
   }
   // blob: smooth star-ish outline sampled into a polygon
   const k = 7 + Math.floor(rnd() * 3), radii = Array.from({ length: k }, () => 75 + rnd() * 75), pts: Pt[] = [];
@@ -60,12 +81,40 @@ function centroid(p: Pt[]): DcGuess {
   return { x: x / (3 * a), y: y / (3 * a) };
 }
 
-/** Today's three shapes with their true centers, the same for everyone. */
+/** Ray-casting point-in-polygon test. */
+function inside([x, y]: Pt, p: Pt[]) {
+  let hit = false;
+  for (let i = 0, j = p.length - 1; i < p.length; j = i++) {
+    const [xi, yi] = p[i], [xj, yj] = p[j];
+    if (yi > y !== yj > y && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) hit = !hit;
+  }
+  return hit;
+}
+/** Shortest distance from a point to the polygon's outline. */
+function edgeDistance([x, y]: Pt, p: Pt[]) {
+  let best = Infinity;
+  for (let i = 0; i < p.length; i++) {
+    const [ax, ay] = p[i], [bx, by] = p[(i + 1) % p.length];
+    const dx = bx - ax, dy = by - ay, t = Math.max(0, Math.min(1, ((x - ax) * dx + (y - ay) * dy) / (dx * dx + dy * dy || 1)));
+    best = Math.min(best, Math.hypot(x - (ax + t * dx), y - (ay + t * dy)));
+  }
+  return best;
+}
+
+/**
+ * Today's three shapes with their true centers, the same for everyone.
+ * The center always lies on the shape itself, at least 14 px from its edge,
+ * so there's never a "center in thin air" (shapes failing that are regenerated).
+ */
 export function shapesFor(date: string) {
   const rnd = seeded(`dead-center:${date}`);
-  const kinds = ["L", "T", "U", "arc", "blob"].sort(() => rnd() - 0.5).slice(0, ROUNDS);
+  const kinds = ["L", "T", "tri", "pent", "drop", "blob"].sort(() => rnd() - 0.5).slice(0, ROUNDS);
   return kinds.map((kind) => {
     let pts = outline(kind, rnd);
+    const ok = (q: Pt[]) => { const c = centroid(q); return inside([c.x, c.y], q) && edgeDistance([c.x, c.y], q) >= 14; };
+    for (let tries = 0; tries < 12 && !ok(pts); tries++) pts = outline(kind, rnd);
+    // Still no good? Fall back to a lopsided pentagon, whose center is always inside.
+    while (!ok(pts)) pts = outline("pent", rnd);
     // Rotate, then move so the true center isn't simply the middle of the canvas.
     const rot = rnd() * Math.PI * 2, c = Math.cos(rot), s = Math.sin(rot);
     pts = pts.map(([x, y]) => [S / 2 + (x - S / 2) * c - (y - S / 2) * s, S / 2 + (x - S / 2) * s + (y - S / 2) * c]);

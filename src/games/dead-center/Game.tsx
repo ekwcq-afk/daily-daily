@@ -1,6 +1,7 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useGame } from "../context";
+import { fitCanvas, onCanvasResize } from "@/lib/canvas";
 import type { DcGuess, DeadCenterView } from "./types";
 
 const S = 360;
@@ -20,10 +21,7 @@ export default function DeadCenter() {
   const draw = useCallback(() => {
     const cv = canvas.current;
     if (!cv || !shape) return;
-    const ctx = cv.getContext("2d")!;
-    const dpr = Math.min(3, window.devicePixelRatio || 1);
-    if (cv.width !== S * dpr) { cv.width = S * dpr; cv.height = S * dpr; }
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const ctx = fitCanvas(cv, S, S);
     const dark = document.documentElement.classList.contains("dark");
     const ink = dark ? "#f2f3f5" : "#111318", card = dark ? "#15171c" : "#ffffff";
     ctx.clearRect(0, 0, S, S);
@@ -42,6 +40,7 @@ export default function DeadCenter() {
       ctx.beginPath(); ctx.arc(t.x, t.y, 8, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
     }
   }, [shape, res]);
+  useEffect(() => (canvas.current ? onCanvasResize(canvas.current, () => draw()) : undefined), [draw]);
 
   useEffect(() => { draw(); }, [draw]);
   useEffect(() => {
