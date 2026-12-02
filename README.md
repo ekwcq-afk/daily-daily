@@ -98,7 +98,7 @@ src/
 ```html
 <p>Your Daily Deal sign-in code:</p>
 <p style="font-size:28px;font-weight:600;letter-spacing:6px">{{ .Token }}</p>
-<p>Type it on the sign-in page, or <a href="{{ .RedirectTo }}&token_hash={{ .TokenHash }}&type=email">tap here to sign in</a>.</p>
+<p>Type it on the sign-in page, or <a href="{{ .SiteURL }}/auth/callback?token_hash={{ .TokenHash }}&type=email">tap here to sign in</a>.</p>
 ```
 
 The code signs the player in in the same browser they started from. That matters on phones, where a
