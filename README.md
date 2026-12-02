@@ -5,11 +5,14 @@ Wordle-style daily games under one brand, with accounts, leaderboards and friend
 | Game | Path | What you do |
 |---|---|---|
 | 🎤 **Who Said It** | `/who-said-it` | 5 quotes a day: real CEO or AI made it up? |
-| 🦄 **Unicorn** | `/unicorn` | Name the startup from its clues in 6 tries |
 | ⏱️ **On the Dot** | `/ten` | Stop a hidden timer on a daily target of 4–10 whole seconds, 3 tries, shares as "+0.07s" |
 | 🎨 **Shade** | `/shade` | A color flashes for 2 seconds; rebuild it with sliders, scored by % match |
 | ⚖️ **Balance** | `/balance` | Tap where a hanging sculpture balances; it tips toward the heavy side, 3 tries (sculpture generated from the date) |
 | 📏 **Size Up** | `/size-up` | Three shapes flash for 2 seconds each; redraw them at the same size, scored by average % match |
+| 🎯 **Blind Catch** | `/blind-catch` | A ball rolls behind a wall; tap when it reaches the flag; 3 rolls, scored in ms |
+| ✛ **Dead Center** | `/dead-center` | Tap the exact center (centroid) of 3 odd shapes |
+| 🟢 **Sweet Spot** | `/sweet-spot` | Stop a needle in a shrinking zone; best of 3 runs (server replays tap times) |
+| 🎂 **How Old?** | `/how-old` | Guess a famous person's age from a recent openly licensed photo; 133 reviewed people in `data/howold.json` |
 | 🫙 **How Many?** | `/how-many` | Guess how many candies/gumballs/balloons/coins/stars are in a server-drawn picture (exact count by construction), 3 tries |
 
 **Stack:** Next.js 15 (App Router) + TypeScript + Tailwind v4 + Supabase (Auth + Postgres), deployed on Vercel.

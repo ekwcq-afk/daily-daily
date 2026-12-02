@@ -9,6 +9,7 @@ const toneCls = { good: "bg-good text-onbright", close: "bg-close text-onbright"
 export default function HowOld() {
   const { view, submit, busy, result, error } = useGame<number, HowOldView>();
   const [input, setInput] = useState("");
+  const [photoFailed, setPhotoFailed] = useState(false);
   const canGuess = !result && view.rows.length < view.maxTries;
 
   async function onSubmit(e: React.FormEvent) {
@@ -23,7 +24,13 @@ export default function HowOld() {
     <div className="space-y-4">
       <figure className="chunky overflow-hidden">
         <div className="relative aspect-[4/5] w-full bg-ink/5">
-          <img src={view.photo} alt={`Photo of ${view.name}`} className="h-full w-full object-cover" />
+          {photoFailed ? (
+            <div className="grid h-full w-full place-items-center bg-gradient-to-br from-rose-200 to-fuchsia-200 dark:from-rose-900/60 dark:to-fuchsia-900/60">
+              <span className="font-display text-6xl font-semibold text-ink/70">{view.name.split(" ").map((w) => w[0]).slice(0, 2).join("")}</span>
+            </div>
+          ) : (
+            <img src={view.photo} alt={`Photo of ${view.name}`} className="h-full w-full object-cover" onError={() => setPhotoFailed(true)} referrerPolicy="no-referrer" />
+          )}
           {view.photoYear && <span className="absolute right-3 top-3 rounded-full bg-black/65 px-2.5 py-1 text-xs font-semibold text-white">Photo from {view.photoYear}</span>}
         </div>
         <figcaption className="space-y-1 p-4">

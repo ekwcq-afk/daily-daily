@@ -58,6 +58,11 @@ check("ranked.json", { id: "string", prompt: "string", unit: "string", items: "a
   if (new Set(vals).size !== 5) fail(f, r, "values must all differ");
 });
 
+check("howold.json", { id: "string", name: "string", born: "string", photo: "string" }, (h, f) => {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(h.born)) fail(f, h, "born must be YYYY-MM-DD");
+  if (!/^https:\/\//.test(h.photo)) fail(f, h, "photo must be an https URL");
+});
+
 if (problems) {
   console.error(`\n${problems} problem(s)`);
   process.exit(1);
