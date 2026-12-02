@@ -61,6 +61,7 @@ check("ranked.json", { id: "string", prompt: "string", unit: "string", items: "a
 check("howold.json", { id: "string", name: "string", born: "string", photo: "string" }, (h, f) => {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(h.born)) fail(f, h, "born must be YYYY-MM-DD");
   if (!/^https:\/\//.test(h.photo)) fail(f, h, "photo must be an https URL");
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(h.photoDate ?? "") || h.photoDate <= h.born) fail(f, h, "photoDate must be YYYY-MM-DD, after the birth date");
 });
 
 if (problems) {
