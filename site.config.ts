@@ -27,12 +27,13 @@ export const siteConfig = {
   storagePrefix: "dailydeal",
 
   /**
-   * Google AdSense. Leave clientId empty to show placeholder boxes.
+   * Google AdSense. The publisher id is public (it appears in every ad request).
+   * Until slot ids are filled in, no ad spaces are shown (dev builds show placeholders).
    * Once approved: set clientId ("ca-pub-XXXXXXXXXXXXXXXX") and the slot ids
    * for each ad unit you create in AdSense, and update public/ads.txt.
    */
   adsense: {
-    clientId: process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID ?? "",
+    clientId: process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID || "ca-pub-2177659521743120",
     slots: {
       top: "",
       home: "",

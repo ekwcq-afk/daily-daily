@@ -34,19 +34,17 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${display.variable} ${body.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        {siteConfig.adsense.clientId && (
+          <>
+            <meta name="google-adsense-account" content={siteConfig.adsense.clientId} />
+            {/* eslint-disable-next-line @next/next/no-sync-scripts */}
+            <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${siteConfig.adsense.clientId}`} crossOrigin="anonymous" />
+          </>
+        )}
       </head>
       <body className="min-h-dvh font-sans antialiased">
         <AuthProvider>{children}</AuthProvider>
         <Analytics />
-        {siteConfig.adsense.clientId && (
-          <Script
-            id="adsense"
-            async
-            strategy="afterInteractive"
-            crossOrigin="anonymous"
-            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${siteConfig.adsense.clientId}`}
-          />
-        )}
       </body>
     </html>
   );

@@ -37,6 +37,8 @@ export function AdSlot({ placement, className = "" }: { placement: Placement; cl
   }, [clientId, slot]);
 
   if (!clientId || !slot) {
+    // No ad unit yet: show a placeholder while developing, nothing for visitors.
+    if (process.env.NODE_ENV === "production") return null;
     return (
       <div aria-hidden className={`grid place-items-center rounded-xl border border-dashed border-line text-xs font-bold uppercase tracking-widest text-muted/70 ${sizes[placement]} ${className}`}>
         Ad · {placement}
