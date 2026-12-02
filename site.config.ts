@@ -13,7 +13,7 @@ export const siteConfig = {
   /** Public URL (no trailing slash). Used in share text, sitemap, metadata. */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://daily-deal.app",
   /** Contact email shown on the privacy page. */
-  contactEmail: "hello@example.com",
+  contactEmail: "play@daily-deal.app",
 
   /** Puzzle #1 is this date (YYYY-MM-DD, in `timeZone`). */
   launchDate: "2026-12-01",
