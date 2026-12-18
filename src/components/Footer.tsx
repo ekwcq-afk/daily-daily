@@ -7,6 +7,7 @@ export function Footer() {
       <nav className="mb-3 flex flex-wrap justify-center gap-x-5 gap-y-1.5 font-medium">
         <Link href="/" className="hover:text-ink">Games</Link>
         <Link href="/leaderboard" className="hover:text-ink">Leaderboards</Link>
+        <Link href="/archive" className="hover:text-ink">Archive</Link>
         
         <Link href="/about" className="hover:text-ink">About</Link>
         <Link href="/privacy" className="hover:text-ink">Privacy</Link>

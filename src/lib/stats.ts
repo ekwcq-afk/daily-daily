@@ -135,3 +135,27 @@ export function combinedStreak(allSlugs: string[], todayPuzzle: number) {
   }
   return { current, max: Math.max(max, current) };
 }
+
+/* ───────── Archive (past days) ───────── */
+
+/**
+ * Archive plays live only on this device, separate from daily stats, so they
+ * never change streaks, stats or leaderboards. Keyed by game, then date.
+ */
+const ARCHIVE_KEY = "archive";
+type ArchiveStore = Record<string, Record<string, { guesses: unknown[]; result: GameResult | null }>>;
+
+export const getArchive = () => readJSON<ArchiveStore>(ARCHIVE_KEY, {});
+
+export function getArchiveDay(slug: string, date: string) {
+  return getArchive()[slug]?.[date] ?? null;
+}
+
+export function saveArchiveDay(slug: string, date: string, guesses: unknown[], result: GameResult | null) {
+  const all = getArchive();
+  all[slug] = { ...(all[slug] ?? {}), [date]: { guesses, result } };
+  writeJSON(ARCHIVE_KEY, all);
+}
+
+/** Guesses from the day itself, if this game was finished live on that date (read-only in the archive). */
+export const getLivePlay = (slug: string, date: string) => getLog().find((l) => l.game === slug && l.date === date) ?? null;

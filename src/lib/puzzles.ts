@@ -156,3 +156,56 @@ export function clearPuzzleCaches() {
   cache.clear();
   poolCache.clear();
 }
+
+/** Games whose daily puzzle comes from content rows (not generated from the date). Cached briefly. */
+let contentGamesCache: { at: number; slugs: Set<string> } | null = null;
+async function gamesWithContent(): Promise<Set<string>> {
+  if (contentGamesCache && Date.now() - contentGamesCache.at < TTL) return contentGamesCache.slugs;
+  const db = getAdminSupabase();
+  const slugs = new Set<string>();
+  if (db) {
+    const counts = await Promise.all(
+      Object.keys(gameServers).map(async (slug) => {
+        const { count, error } = await db.from("content_items").select("id", { count: "exact", head: true }).eq("game", slug);
+        if (error) throw error;
+        return [slug, count ?? 0] as const;
+      }),
+    );
+    for (const [slug, n] of counts) if (n > 0) slugs.add(slug);
+  }
+  contentGamesCache = { at: Date.now(), slugs };
+  return slugs;
+}
+
+/**
+ * A PAST day's puzzle for the archive. Never pins a new day: a content game
+ * only has an archive puzzle for days someone actually played it live, so the
+ * archive can't use up content meant for future days. Games generated from the
+ * date (no content rows) have every day.
+ */
+export async function getArchiveItems(slug: string, date: string): Promise<ContentData[] | null> {
+  const game = getGameServer(slug);
+  if (!game) return null;
+  if (!getAdminSupabase() || !(await gamesWithContent()).has(slug)) return getDailyItems(slug, date);
+  return getDailyItems(slug, date, { assign: false });
+}
+
+/**
+ * Which past days each game can be replayed on.
+ * "all" = generated from the date; otherwise the set of pinned dates.
+ */
+export async function getArchiveAvailability(): Promise<Record<string, "all" | Set<string>>> {
+  const db = getAdminSupabase();
+  const out: Record<string, "all" | Set<string>> = {};
+  const withContent = await gamesWithContent();
+  for (const slug of Object.keys(gameServers)) out[slug] = db && withContent.has(slug) ? new Set() : "all";
+  if (db) {
+    const { data, error } = await db.from("daily_puzzles").select("game, puzzle_date");
+    if (error) throw error;
+    for (const row of data ?? []) {
+      const s = out[row.game as string];
+      if (s && s !== "all") s.add(row.puzzle_date as string);
+    }
+  }
+  return out;
+}
