@@ -6,7 +6,7 @@ import { formatShare } from "@/lib/share";
 import { games, getGame } from "@/games/registry";
 import { GameContext } from "@/games/context";
 import type { GameContextValue, PuzzleResponse } from "@/games/types";
-import { getDay, getDayFor, recordResult, saveDay, type DayRecord } from "@/lib/stats";
+import { getArchiveDay, getDay, getDayFor, getLivePlay, recordResult, saveArchiveDay, saveDay, type DayRecord } from "@/lib/stats";
 import { resultHeadline } from "@/lib/result-label";
 import { fetchOwnPlay } from "@/lib/plays";
 import { todayKey } from "@/lib/date";
@@ -22,19 +22,26 @@ import { useAuth } from "./AuthProvider";
 import { GameIcon } from "./GameIcon";
 import { Summary } from "./Summary";
 import { ArrowIcon, CheckIcon } from "./icons";
+import { addDays, puzzleNumberForDate, shortDate } from "@/lib/date";
 
-async function fetchPuzzle(slug: string, date: string | undefined, guesses: unknown[]): Promise<PuzzleResponse> {
+async function fetchPuzzle(slug: string, date: string | undefined, guesses: unknown[], archive = false): Promise<PuzzleResponse> {
   const res = await fetch(`/api/puzzle/${slug}`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ date, guesses }),
+    body: JSON.stringify({ date, guesses, archive }),
   });
   const json = await res.json().catch(() => ({}));
   if (!res.ok) throw new Error(json.error ?? "Something went wrong");
   return json as PuzzleResponse;
 }
 
-export function GameShell({ slug, children }: { slug: string; children?: ReactNode }) {
+/**
+ * `archiveDate` (YYYY-MM-DD, a past day) turns on archive mode: that day's
+ * puzzle, saved only on this device, never counted in streaks/stats/leaderboards.
+ * `children` is the server-rendered guide, rendered under the play area.
+ */
+export function GameShell({ slug, archiveDate, children }: { slug: string; archiveDate?: string; children?: ReactNode }) {
+  const archive = Boolean(archiveDate);
   const game = getGame(slug)!;
   const Comp = useMemo(() => lazy(game.load), [game]);
   const dayIndex = useDayIndex(); // changes at midnight PT → reload
@@ -46,22 +53,27 @@ export function GameShell({ slug, children }: { slug: string; children?: ReactNo
   const [error, setError] = useState<string | null>(null);
   const [helpOpen, setHelpOpen] = useState(false);
   const [statsOpen, setStatsOpen] = useState(false);
+  const [playedLive, setPlayedLive] = useState(false);
   const prevDay = useRef<number | null>(null);
 
   const persist = useCallback(
     (res: PuzzleResponse, g: unknown[], synced = false) => {
+      if (archiveDate) {
+        saveArchiveDay(slug, res.date, g, res.result);
+        return;
+      }
       const rec: DayRecord = { date: res.date, puzzle: res.puzzle, guesses: g, result: res.result };
       saveDay(slug, rec);
       if (res.result) recordResult(slug, rec, { synced });
     },
-    [slug],
+    [slug, archiveDate],
   );
 
   const userId = user?.id ?? null;
 
   // A tab left open past midnight should not keep yesterday's puzzle on screen.
   useEffect(() => {
-    if (dayIndex === null) return;
+    if (dayIndex === null || archiveDate) return;
     if (prevDay.current !== null && prevDay.current !== dayIndex) {
       setData(null);
       setGuesses([]);
@@ -69,7 +81,7 @@ export function GameShell({ slug, children }: { slug: string; children?: ReactNo
       setStatsOpen(false);
     }
     prevDay.current = dayIndex;
-  }, [dayIndex]);
+  }, [dayIndex, archiveDate]);
 
   // Load (or restore) today's puzzle. Signed-in players use the account's
   // finished guesses, so a private window or a second device can't replay.
@@ -78,6 +90,27 @@ export function GameShell({ slug, children }: { slug: string; children?: ReactNo
     if (dayIndex === null) return;
     if (enabled && loading) return;
     let cancelled = false;
+    if (archiveDate) {
+      // Archive: replay saved archive progress, or show how it went if this day was played live.
+      (async () => {
+        const live = getLivePlay(slug, archiveDate)?.guesses ?? (userId ? await fetchOwnPlay(slug, archiveDate).catch(() => null) : null);
+        const guesses = live ?? getArchiveDay(slug, archiveDate)?.guesses ?? [];
+        try {
+          const res = await fetchPuzzle(slug, archiveDate, guesses, true);
+          if (cancelled) return;
+          setGuesses(guesses);
+          setData(res);
+          setPlayedLive(Boolean(live));
+          setError(null);
+          if (!live) persist(res, guesses);
+        } catch (e) {
+          if (!cancelled) setError((e as Error).message);
+        }
+      })();
+      return () => {
+        cancelled = true;
+      };
+    }
     (async () => {
       const saved = getDay(slug);
       let date = saved?.date;
@@ -111,7 +144,7 @@ export function GameShell({ slug, children }: { slug: string; children?: ReactNo
     return () => {
       cancelled = true;
     };
-  }, [slug, dayIndex, persist, enabled, loading, userId]);
+  }, [slug, dayIndex, persist, enabled, loading, userId, archiveDate]);
 
   // First visit → show how to play.
   useEffect(() => {
@@ -128,7 +161,7 @@ export function GameShell({ slug, children }: { slug: string; children?: ReactNo
       setError(null);
       try {
         const next = [...guesses, guess];
-        const res = await fetchPuzzle(slug, data.date, next);
+        const res = await fetchPuzzle(slug, data.date, next, archive);
         if (res.date !== data.date) {
           // Midnight passed while playing.
           setGuesses([]);
@@ -146,14 +179,16 @@ export function GameShell({ slug, children }: { slug: string; children?: ReactNo
         setBusy(false);
       }
     },
-    [data, guesses, busy, slug, persist],
+    [data, guesses, busy, slug, persist, archive],
   );
 
   const ctx: GameContextValue | null = data
     ? { puzzle: data.puzzle, date: data.date, view: data.view, guesses, result: data.result, submit, busy, error }
     : null;
 
-  const share = data?.result ? formatShare([`${game.name} #${data.puzzle} ${data.result.summary}`], `${siteConfig.url}/${slug}`) : undefined;
+  const share = data?.result
+    ? formatShare([`${game.name} #${data.puzzle} ${data.result.summary}`], archive ? `${siteConfig.url}/${slug}/${data.puzzle}` : `${siteConfig.url}/${slug}`)
+    : undefined;
   const others = games.filter((g) => g.slug !== slug);
   // Next up: the games not finished yet today (up to 4), so the list stays short.
   const [upNext, setUpNext] = useState<string[] | null>(null);
@@ -165,9 +200,15 @@ export function GameShell({ slug, children }: { slug: string; children?: ReactNo
 
   return (
     <>
-      <Header title={game.name} subtitle={data ? `#${data.puzzle}` : undefined} onHelp={() => setHelpOpen(true)} onStats={() => setStatsOpen(true)} />
+      <Header
+        title={game.name}
+        subtitle={archiveDate ? `Archive · #${puzzleNumberForDate(archiveDate)}` : data ? `#${data.puzzle}` : undefined}
+        onHelp={() => setHelpOpen(true)}
+        onStats={archive ? undefined : () => setStatsOpen(true)}
+      />
       <main className="mx-auto max-w-xl px-4 pb-16 pt-4">
         <div className="space-y-5">
+        {archiveDate && <ArchiveBar slug={slug} date={archiveDate} playedLive={playedLive && !!data?.result} />}
         {!ctx ? (
           error ? (
             <div className="chunky p-6 text-center">
@@ -185,7 +226,28 @@ export function GameShell({ slug, children }: { slug: string; children?: ReactNo
           </GameContext.Provider>
         )}
 
-        {data?.result && share && (
+        {archive && data?.result && share && (
+          <section className="chunky space-y-4 p-5 text-center animate-rise">
+            <div className="text-sm font-medium text-muted">{resultHeadline(slug, data.result)}</div>
+            <Summary text={data.result.summary} className="justify-center font-display text-2xl font-semibold tabular-nums" />
+            <div className="flex flex-wrap items-center justify-center gap-3">
+              <ShareButton text={share} />
+              <Link href={`/archive#d${data.puzzle}`} className="press rounded-2xl border border-line px-4 py-2.5 text-sm font-semibold">More past puzzles</Link>
+            </div>
+            <p className="text-xs text-muted">Archive games are just for fun: they don&apos;t change your streaks, stats or the leaderboards.</p>
+            <div className="space-y-2 border-t border-line pt-4 text-left">
+              <div className="text-sm font-medium text-muted">Same day, other games</div>
+              {others.slice(0, 4).map((g) => (
+                <Link key={g.slug} href={`/${g.slug}/${data.puzzle}`} className="chunky-sm press flex items-center gap-3 bg-card px-3 py-2.5">
+                  <GameIcon game={g} size={32} />
+                  <span className="flex-1 font-display font-semibold">{g.name}</span>
+                  <ArrowIcon className="h-4 w-4 text-muted" />
+                </Link>
+              ))}
+            </div>
+          </section>
+        )}
+        {!archive && data?.result && share && (
           <section className="chunky space-y-4 p-5 text-center animate-rise">
             <div className="text-sm font-medium text-muted">{resultHeadline(slug, data.result)}</div>
             <Summary text={data.result.summary} className="justify-center font-display text-2xl font-semibold tabular-nums" />
@@ -215,10 +277,13 @@ export function GameShell({ slug, children }: { slug: string; children?: ReactNo
                 </>
               )}
             </div>
-            <Link href={`/leaderboard?game=${slug}`} className="inline-block text-sm font-medium text-muted underline-offset-4 hover:underline">See today&apos;s leaderboard</Link>
+            <div className="flex flex-wrap justify-center gap-x-5 gap-y-1 text-sm font-medium text-muted">
+              <Link href={`/leaderboard?game=${slug}`} className="underline-offset-4 hover:underline">See today&apos;s leaderboard</Link>
+              <Link href="/archive" className="underline-offset-4 hover:underline">Play past puzzles</Link>
+            </div>
           </section>
         )}
-        {data?.result && <AdSlot placement="result" className="pt-2" />}
+        {!archive && data?.result && <AdSlot placement="result" className="pt-2" />}
         </div>
         {children}
       </main>
@@ -248,6 +313,27 @@ function GameSkeleton() {
       <div className="h-64 animate-pulse rounded-2xl bg-ink/10" />
       <div className="h-12 animate-pulse rounded-xl bg-ink/10" />
       <div className="h-12 animate-pulse rounded-xl bg-ink/10" />
+    </div>
+  );
+}
+
+
+/** Archive mode: which day this is, plus previous / next day. */
+function ArchiveBar({ slug, date, playedLive }: { slug: string; date: string; playedLive: boolean }) {
+  const n = puzzleNumberForDate(date);
+  const prev = date > siteConfig.launchDate ? n - 1 : null;
+  const next = addDays(date, 1) < todayKey() ? n + 1 : null;
+  const step = "grid h-9 w-9 place-items-center rounded-full border border-line text-muted hover:border-ink/30 hover:text-ink";
+  return (
+    <div className="flex items-center gap-2">
+      {prev ? <Link href={`/${slug}/${prev}`} aria-label="Previous day" className={step}><ArrowIcon className="h-4 w-4 rotate-180" /></Link> : <span className="h-9 w-9" />}
+      <div className="min-w-0 flex-1 text-center">
+        <div className="font-display font-semibold">{shortDate(date)}</div>
+        <div className="text-xs text-muted">
+          {playedLive ? "You played this on the day" : "Doesn't count toward stats"} · <Link href="/archive" className="underline underline-offset-2">All days</Link>
+        </div>
+      </div>
+      {next ? <Link href={`/${slug}/${next}`} aria-label="Next day" className={step}><ArrowIcon className="h-4 w-4" /></Link> : <Link href={`/${slug}`} aria-label="Today's puzzle" className={step}><ArrowIcon className="h-4 w-4" /></Link>}
     </div>
   );
 }

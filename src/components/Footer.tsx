@@ -5,6 +5,7 @@ const links = [
   ["/", "Games"],
   ["/guide", "How to play"],
   ["/leaderboard", "Leaderboards"],
+  ["/archive", "Archive"],
   ["/about", "About"],
   ["/contact", "Contact"],
   ["/privacy", "Privacy"],
