@@ -1,10 +1,9 @@
 "use client";
 import Link from "next/link";
-import { Fragment, useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { games, allSlugs } from "@/games/registry";
 import { combinedStreak, getDayFor } from "@/lib/stats";
 import { useDayIndex, useStorageVersion } from "@/lib/hooks";
-import { AdSlot } from "./AdSlot";
 import { Countdown } from "./Countdown";
 import { StatsModal } from "./StatsModal";
 import { GameIcon } from "./GameIcon";
@@ -67,9 +66,8 @@ export function HomeGames() {
               <span className="text-sm text-muted">{sec.blurb}</span>
             </div>
             <div className="space-y-3">
-              {list.map((g, i) => (
-                <Fragment key={g.slug}>
-                  <Link href={`/${g.slug}`} className="chunky press group flex items-center gap-4 px-4 py-3.5">
+              {list.map((g) => (
+                  <Link key={g.slug} href={`/${g.slug}`} className="chunky press group flex items-center gap-4 px-4 py-3.5">
                     <GameIcon game={g} size={48} />
                     <div className="min-w-0 flex-1">
                       <div className="font-display text-[17px] font-semibold leading-tight">{g.name}</div>
@@ -85,8 +83,6 @@ export function HomeGames() {
                       </span>
                     )}
                   </Link>
-                  {si === 0 && i === 2 && <AdSlot placement="home" />}
-                </Fragment>
               ))}
             </div>
           </section>

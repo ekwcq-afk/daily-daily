@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { siteConfig } from "@config";
 import { formatShare } from "@/lib/share";
 import { games, getGame } from "@/games/registry";
@@ -34,7 +34,7 @@ async function fetchPuzzle(slug: string, date: string | undefined, guesses: unkn
   return json as PuzzleResponse;
 }
 
-export function GameShell({ slug }: { slug: string }) {
+export function GameShell({ slug, children }: { slug: string; children?: ReactNode }) {
   const game = getGame(slug)!;
   const Comp = useMemo(() => lazy(game.load), [game]);
   const dayIndex = useDayIndex(); // changes at midnight PT → reload
@@ -166,9 +166,8 @@ export function GameShell({ slug }: { slug: string }) {
   return (
     <>
       <Header title={game.name} subtitle={data ? `#${data.puzzle}` : undefined} onHelp={() => setHelpOpen(true)} onStats={() => setStatsOpen(true)} />
-      <main className="mx-auto max-w-xl space-y-5 px-4 pb-16 pt-4">
-        {/* No banner above skill games: fast tapping near an ad invites accidental clicks. */}
-        {game.group !== "skill" && <AdSlot placement="top" />}
+      <main className="mx-auto max-w-xl px-4 pb-16 pt-4">
+        <div className="space-y-5">
         {!ctx ? (
           error ? (
             <div className="chunky p-6 text-center">
@@ -219,7 +218,9 @@ export function GameShell({ slug }: { slug: string }) {
             <Link href={`/leaderboard?game=${slug}`} className="inline-block text-sm font-medium text-muted underline-offset-4 hover:underline">See today&apos;s leaderboard</Link>
           </section>
         )}
-        {data?.result && <AdSlot placement="result" />}
+        {data?.result && <AdSlot placement="result" className="pt-2" />}
+        </div>
+        {children}
       </main>
 
       <HowToPlayModal game={game} open={helpOpen} onClose={() => setHelpOpen(false)} />

@@ -3,6 +3,17 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  async redirects() {
+    return [
+      {
+        // One host for cookies, canonicals, and ads.txt. Applies to every path, including files the middleware matcher skips.
+        source: "/:path*",
+        has: [{ type: "host", value: "www.daily-deal.app" }],
+        destination: "https://daily-deal.app/:path*",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

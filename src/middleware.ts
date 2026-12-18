@@ -4,6 +4,15 @@ import { SUPABASE_ANON_KEY as key, SUPABASE_URL as url } from "@/lib/supabase/en
 
 /** Keeps the Supabase auth cookie fresh. No-op when Supabase isn't configured. */
 export async function middleware(request: NextRequest) {
+  const host = (request.headers.get("host") ?? "").split(":")[0].toLowerCase();
+  if (host === "www.daily-deal.app") {
+    const url = request.nextUrl.clone();
+    url.hostname = "daily-deal.app";
+    url.protocol = "https:";
+    url.port = "";
+    return NextResponse.redirect(url, 308);
+  }
+
   let response = NextResponse.next({ request });
   if (!url || !key) return response;
   // Only bother when the visitor has an auth cookie.
