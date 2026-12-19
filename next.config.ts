@@ -6,6 +6,7 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   async redirects() {
     // Keep shared game and archive links working, without redirecting previews.
+    // Canonical production host is www.morning-glory.io.
     return ["daily-deal.app", "www.daily-deal.app", "daily-daily-seven.vercel.app", "morning-glory.io"].map(host => ({
       source: "/:path*",
       has: [{ type: "host" as const, value: host.replaceAll(".", "\\.") }],

@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { siteConfig } from "@config";
 import { formatShare } from "@/lib/share";
 import { games, getGame } from "@/games/registry";
@@ -38,8 +38,9 @@ async function fetchPuzzle(slug: string, date: string | undefined, guesses: unkn
 /**
  * `archiveDate` (YYYY-MM-DD, a past day) turns on archive mode: that day's
  * puzzle, saved only on this device, never counted in streaks/stats/leaderboards.
+ * `children` is the server-rendered guide, rendered under the play area.
  */
-export function GameShell({ slug, archiveDate }: { slug: string; archiveDate?: string }) {
+export function GameShell({ slug, archiveDate, children }: { slug: string; archiveDate?: string; children?: ReactNode }) {
   const archive = Boolean(archiveDate);
   const game = getGame(slug)!;
   const Comp = useMemo(() => lazy(game.load), [game]);
@@ -205,10 +206,9 @@ export function GameShell({ slug, archiveDate }: { slug: string; archiveDate?: s
         onHelp={() => setHelpOpen(true)}
         onStats={archive ? undefined : () => setStatsOpen(true)}
       />
-      <main className="mx-auto max-w-xl space-y-5 px-4 pb-16 pt-4">
+      <main className="mx-auto max-w-xl px-4 pb-16 pt-4">
+        <div className="space-y-5">
         {archiveDate && <ArchiveBar slug={slug} date={archiveDate} playedLive={playedLive && !!data?.result} />}
-        {/* No banner above skill games: fast tapping near an ad invites accidental clicks. */}
-        {game.group !== "skill" && <AdSlot placement="top" />}
         {!ctx ? (
           error ? (
             <div className="chunky p-6 text-center">
@@ -283,7 +283,9 @@ export function GameShell({ slug, archiveDate }: { slug: string; archiveDate?: s
             </div>
           </section>
         )}
-        {data?.result && <AdSlot placement="result" />}
+        {!archive && data?.result && <AdSlot placement="result" className="pt-2" />}
+        </div>
+        {children}
       </main>
 
       <HowToPlayModal game={game} open={helpOpen} onClose={() => setHelpOpen(false)} />

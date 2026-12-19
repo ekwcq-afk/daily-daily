@@ -62,7 +62,7 @@ export function Header({ title, subtitle, onHelp, onStats }: Props) {
         <div className="min-w-0 flex-1 text-center">
           {title && (
             <>
-              <div className="truncate font-display text-[16px] font-semibold leading-tight sm:text-[17px]">{title}</div>
+              <h1 className="truncate font-display text-[16px] font-semibold leading-tight sm:text-[17px]">{title}</h1>
               {subtitle && <div className="text-[11px] font-medium tabular-nums text-muted">{subtitle}</div>}
             </>
           )}
