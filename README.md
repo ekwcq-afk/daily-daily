@@ -86,10 +86,10 @@ src/
 
 ### 3b. Auth URLs
 **Authentication → URL Configuration**
-- **Site URL:** your production URL, e.g. `https://morning-glory.io` (for now `http://localhost:3000` is fine)
+- **Site URL:** your production URL, e.g. `https://www.morning-glory.io` (for now `http://localhost:3000` is fine)
 - **Redirect URLs:** add all of these:
   - `http://localhost:3000/**`
-  - `https://morning-glory.io/**` (your Vercel URL)
+  - `https://www.morning-glory.io/**` (your Vercel URL)
   - `https://*-<your-vercel-team>.vercel.app/**` (so preview deployments can sign in)
 
 ### 3c. Magic-link email
@@ -115,7 +115,7 @@ Safari/Chrome. The link still works too, even on another device.
    - **Audience:** External. Click **Publish app**, or only test users will be able to sign in.
    - **Data access / scopes:** `openid`, `.../auth/userinfo.email`, `.../auth/userinfo.profile`. These basic scopes don't need Google verification.
 3. **Clients → Create client → Web application**:
-   - **Authorized JavaScript origins:** `http://localhost:3000`, `https://morning-glory.io`
+   - **Authorized JavaScript origins:** `http://localhost:3000`, `https://www.morning-glory.io`
    - **Authorized redirect URIs:** `https://<your-project-ref>.supabase.co/auth/v1/callback`. Supabase shows this exact URL on the Google provider page.
 4. Copy the **Client ID** and **Client secret** into Supabase → **Authentication → Sign In / Providers → Google**, turn it on and save.
 
@@ -133,8 +133,8 @@ Supabase pauses free projects after about a week with **no activity**. A live si
 
 1. Push this folder to a GitHub repo.
 2. Go to <https://vercel.com/new>, import the repo and keep the defaults (Framework: Next.js).
-3. Under **Environment Variables**, add everything from `.env.example`. Set `NEXT_PUBLIC_SITE_URL` to the URL Vercel gives you, e.g. `https://morning-glory.io`.
-4. Click **Deploy**. If you only learn the final URL after the first deploy, update `NEXT_PUBLIC_SITE_URL` and redeploy (**Deployments → … → Redeploy**). `NEXT_PUBLIC_*` values are baked in at build time.
+3. Set the required environment variables from `.env.example`. `NEXT_PUBLIC_SITE_URL` is for local development only.
+4. Confirm `productionUrl` in `site.config.ts` and click **Deploy**.
 5. Add that URL to the Supabase redirect URLs (§3b) and the Google JavaScript origins (§3d).
 
 > 💸 **Vercel's Hobby (free) plan is for non-commercial use only.** Showing ads counts as commercial use, so move to Vercel Pro when you switch AdSense on. Supabase's free tier has no such restriction.
@@ -153,7 +153,7 @@ Manual units only. Leave **Auto ads off**. Auto ads can cover the game controls.
 
 The AdSense script loads on the home page and game pages only. It is not included on sign-in, account, admin, policy, archive replays, or error pages. Until a slot id is set, that placement renders nothing in production (a dashed placeholder in `next dev`) and does not leave a blank box. Heights are reserved once a unit is configured, so the page does not jump when the ad paints.
 
-`www.morning-glory.io` 308-redirects to `https://morning-glory.io`, and `www.daily-deal.app` 308-redirects to `https://daily-deal.app` (see `next.config.ts` and `src/middleware.ts`). Add both hosts of whichever domain is live in Vercel. The apex is the canonical host for cookies, canonical tags, and `ads.txt`.
+Production links use `https://www.morning-glory.io`. Legacy hosts (`daily-deal.app`, `www.daily-deal.app`, `morning-glory.io`, and `daily-daily-seven.vercel.app`) 308-redirect there (see `next.config.ts` and `src/middleware.ts`). Add those hosts in Vercel. `www.morning-glory.io` is the canonical host for cookies, canonical tags, and `ads.txt`.
 
 When you're approved:
 1. Confirm `NEXT_PUBLIC_ADSENSE_CLIENT_ID` (or the fallback publisher id in `site.config.ts`) and that `public/ads.txt` is the line AdSense gives you.
@@ -166,13 +166,13 @@ When you're approved:
 ## 6. Custom domain (later)
 
 1. **Buy the domain** (Cloudflare, Namecheap, Porkbun, …).
-2. **Vercel → Project → Settings → Domains → Add** `dailydeal.com` and `www.dailydeal.com`. Vercel shows the DNS records to create: usually an `A` record for the apex and a `CNAME` for `www`. Add them at your registrar. HTTPS is set up automatically within minutes.
+2. **Vercel → Project → Settings → Domains → Add** `morning-glory.io` and `www.morning-glory.io`. Vercel shows the DNS records to create: usually an `A` record for the apex and a `CNAME` for `www`. Add them at your registrar. HTTPS is set up automatically within minutes.
 3. Update everything that stores your URL:
-   - Vercel env: `NEXT_PUBLIC_SITE_URL=https://dailydeal.com`, then **Redeploy**
-   - Supabase → Auth → URL Configuration: **Site URL** = new domain, and add `https://dailydeal.com/**` to Redirect URLs
-   - Google Cloud → Branding: add `dailydeal.com` to **Authorized domains**; Clients → add `https://dailydeal.com` to **JavaScript origins**
+   - Set `productionUrl` in `site.config.ts`, check the old hosts in `next.config.ts`, then redeploy.
+   - Supabase → Auth → URL Configuration: **Site URL** = new domain, and add `https://www.morning-glory.io/**` to Redirect URLs
+   - Google Cloud → Branding: add `morning-glory.io` to **Authorized domains**; Clients → add `https://www.morning-glory.io` to **JavaScript origins**
    - AdSense: add the site and update `ads.txt`
-4. **Email:** verify the domain in Resend (it gives you DNS records). Then put the SMTP details into Supabase (§3c) and send from something like `play@dailydeal.com`.
+4. **Email:** verify the domain in Resend (it gives you DNS records). Then put the SMTP details into Supabase (§3c) and send from something like `play@morning-glory.io`.
 5. *(Optional, paid)* Supabase's **custom auth domain** add-on makes the Google consent screen show your domain instead of `xyz.supabase.co`.
 
 ---

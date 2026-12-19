@@ -1,17 +1,16 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { createServerClient } from "@supabase/ssr";
+import { productionUrl } from "@config";
 import { SUPABASE_ANON_KEY as key, SUPABASE_URL as url } from "@/lib/supabase/env";
+
+const legacyHosts = new Set(["daily-deal.app", "www.daily-deal.app", "daily-daily-seven.vercel.app", "morning-glory.io"]);
 
 /** Keeps the Supabase auth cookie fresh. No-op when Supabase isn't configured. */
 export async function middleware(request: NextRequest) {
   const host = (request.headers.get("host") ?? "").split(":")[0].toLowerCase();
-  const apex = host === "www.morning-glory.io" ? "morning-glory.io" : host === "www.daily-deal.app" ? "daily-deal.app" : null;
-  if (apex) {
-    const url = request.nextUrl.clone();
-    url.hostname = apex;
-    url.protocol = "https:";
-    url.port = "";
-    return NextResponse.redirect(url, 308);
+  if (legacyHosts.has(host)) {
+    const dest = new URL(request.nextUrl.pathname + request.nextUrl.search, productionUrl);
+    return NextResponse.redirect(dest, 308);
   }
 
   let response = NextResponse.next({ request });

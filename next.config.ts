@@ -1,24 +1,18 @@
 import type { NextConfig } from "next";
+import { productionUrl } from "./site.config";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
   async redirects() {
-    return [
-      {
-        // One host for cookies, canonicals, and ads.txt. Applies to every path, including files the middleware matcher skips.
-        source: "/:path*",
-        has: [{ type: "host", value: "www.morning-glory.io" }],
-        destination: "https://morning-glory.io/:path*",
-        permanent: true,
-      },
-      {
-        source: "/:path*",
-        has: [{ type: "host", value: "www.daily-deal.app" }],
-        destination: "https://daily-deal.app/:path*",
-        permanent: true,
-      },
-    ];
+    // Keep shared game and archive links working, without redirecting previews.
+    // Canonical production host is www.morning-glory.io.
+    return ["daily-deal.app", "www.daily-deal.app", "daily-daily-seven.vercel.app", "morning-glory.io"].map(host => ({
+      source: "/:path*",
+      has: [{ type: "host" as const, value: host.replaceAll(".", "\\.") }],
+      destination: productionUrl + "/:path*",
+      permanent: true,
+    }));
   },
   async headers() {
     return [

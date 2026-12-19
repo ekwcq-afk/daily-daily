@@ -3,6 +3,8 @@
  *  SITE CONFIG — the ONE file to edit to rename / rebrand.
  * ─────────────────────────────────────────────────────────────
  */
+export const productionUrl = "https://www.morning-glory.io";
+
 export const siteConfig = {
   /** Brand name shown in the header, titles, share text, privacy page. */
   name: "Morning Glory",
@@ -10,11 +12,8 @@ export const siteConfig = {
   tagline: "Daily games for your morning coffee. Or wherever it takes you.",
   /** Emoji used as the logo mark and favicon-ish touches. */
   logoEmoji: "☕",
-  /**
-   * Public URL (no trailing slash). Used in share text, sitemap, metadata.
-   * www hosts are folded onto the apex so canonicals and cookies share one host.
-   */
-  url: canonicalSiteUrl(),
+  /** Public URL (no trailing slash). Used in share text, sitemap, metadata. */
+  url: process.env.NODE_ENV === "development" ? process.env.NEXT_PUBLIC_SITE_URL || productionUrl : productionUrl,
   /** Contact email shown on the privacy page. */
   contactEmail: "play@daily-deal.app",
 
@@ -50,25 +49,6 @@ export const siteConfig = {
     },
   },
 } as const;
-
-const apexHosts = new Set(["morning-glory.io", "daily-deal.app"]);
-
-/** Apex host for the production domains. Other hosts (localhost, previews) are left alone. */
-function canonicalSiteUrl() {
-  const fallback = "https://morning-glory.io";
-  const raw = process.env.NEXT_PUBLIC_SITE_URL?.trim() || fallback;
-  try {
-    const url = new URL(raw);
-    const host = url.hostname.replace(/^www\./, "");
-    if (apexHosts.has(host)) {
-      url.hostname = host;
-      url.protocol = "https:";
-    }
-    return url.origin;
-  } catch {
-    return fallback;
-  }
-}
 
 function slot(value: string | undefined) {
   return (value ?? "").trim();
