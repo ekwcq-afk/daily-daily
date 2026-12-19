@@ -3,6 +3,8 @@
  *  SITE CONFIG — the ONE file to edit to rename / rebrand.
  * ─────────────────────────────────────────────────────────────
  */
+export const productionUrl = "https://www.morning-glory.io";
+
 export const siteConfig = {
   /** Brand name shown in the header, titles, share text, privacy page. */
   name: "Morning Glory",
@@ -11,7 +13,7 @@ export const siteConfig = {
   /** Emoji used as the logo mark and favicon-ish touches. */
   logoEmoji: "☕",
   /** Public URL (no trailing slash). Used in share text, sitemap, metadata. */
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://morning-glory.io",
+  url: process.env.NODE_ENV === "development" ? process.env.NEXT_PUBLIC_SITE_URL || productionUrl : productionUrl,
   /** Contact email shown on the privacy page. */
   contactEmail: "play@daily-deal.app",
 
