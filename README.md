@@ -143,11 +143,11 @@ Supabase pauses free projects after about a week with **no activity**. A live si
 
 ## 5. Ads (Google AdSense)
 
-`<AdSlot placement="top" | "home" | "result" />` is placed in the top banner, between game cards on the home page, and under each result. Until AdSense is configured, each slot shows a dashed placeholder with a fixed height, so the layout won't shift when real ads load.
+`<AdSlot placement="top" | "home" | "result" />` is placed in the top banner, between game cards on the home page, and under each result. Empty slots are hidden on production and preview builds. Development shows placeholders for testing.
 
 When you're approved:
 1. Set `NEXT_PUBLIC_ADSENSE_CLIENT_ID=ca-pub-…` (env var) or `adsense.clientId` in `site.config.ts`.
-2. In AdSense, create three display ad units and paste their slot ids into `site.config.ts → adsense.slots`.
+2. In AdSense, create three display ad units and set their IDs in Vercel as `NEXT_PUBLIC_ADSENSE_SLOT_TOP`, `NEXT_PUBLIC_ADSENSE_SLOT_HOME` (after game six), and `NEXT_PUBLIC_ADSENSE_SLOT_RESULT`. Redeploy to apply changes.
 3. Replace `public/ads.txt` with the line AdSense gives you.
 4. For EEA/UK visitors, turn on Google's consent message (**AdSense → Privacy & messaging**). The privacy page already mentions it.
 

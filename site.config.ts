@@ -33,9 +33,9 @@ export const siteConfig = {
   adsense: {
     clientId: process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID || "ca-pub-2177659521743120",
     slots: {
-      top: "",
-      home: "",
-      result: "",
+      top: process.env.NEXT_PUBLIC_ADSENSE_SLOT_TOP || "",
+      home: process.env.NEXT_PUBLIC_ADSENSE_SLOT_HOME || "",
+      result: process.env.NEXT_PUBLIC_ADSENSE_SLOT_RESULT || "",
     } as Record<string, string>,
   },
 } as const;

@@ -12,7 +12,7 @@ type Placement = "top" | "home" | "result";
 
 const sizes: Record<Placement, string> = {
   top: "min-h-[60px] sm:min-h-[90px]",
-  home: "min-h-[120px]",
+  home: "min-h-[250px] md:min-h-[120px]",
   result: "min-h-[250px]",
 };
 
@@ -46,14 +46,15 @@ export function AdSlot({ placement, className = "" }: { placement: Placement; cl
     );
   }
   return (
-    <div className={`${sizes[placement]} ${className}`}>
+    <aside aria-label="Advertisement" className={`w-full min-w-0 ${className}`}>
+      <div className="mb-2 text-center text-xs text-muted">Advertisement</div>
       <ins
-        className="adsbygoogle block"
+        className={`adsbygoogle block ${sizes[placement]}`}
         data-ad-client={clientId}
         data-ad-slot={slot}
         data-ad-format="auto"
         data-full-width-responsive="true"
       />
-    </div>
+    </aside>
   );
 }
