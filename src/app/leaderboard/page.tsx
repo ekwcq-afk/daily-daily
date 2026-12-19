@@ -5,8 +5,14 @@ import { BoardView, parseBoardParams } from "@/components/BoardView";
 import { getBoard } from "@/lib/leaderboard";
 import { getUser } from "@/lib/supabase/server";
 import { getAdminSupabase } from "@/lib/supabase/admin";
+import { siteConfig } from "@config";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = { alternates: { canonical: "/leaderboard" }, title: "Leaderboards" };
+export const metadata: Metadata = pageMeta({
+  title: "Leaderboards",
+  description: `Today's scores and all-time boards for each ${siteConfig.name} game. Every finished game is worth 0 to 5 points, and a win is 3 or higher.`,
+  path: "/leaderboard",
+});
 export const dynamic = "force-dynamic";
 
 export default async function LeaderboardPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
@@ -25,8 +31,11 @@ export default async function LeaderboardPage({ searchParams }: { searchParams: 
   const user = await getUser().catch(() => null);
   return (
     <Page>
-      <div className="mb-5 flex items-end justify-between gap-3">
+      <div className="mb-5">
         <h1 className="font-display text-3xl font-semibold tracking-tight">Leaderboards</h1>
+        <p className="mt-2 text-sm leading-relaxed text-muted">
+          Each finished game scores 0 to 5 points. A win is 3 or higher. These boards are today and all-time, one game at a time. Sign in if you want a result to count here. A guest game stays on that device.
+        </p>
       </div>
       {failure ? (
         <div className="chunky p-6 text-center text-sm">

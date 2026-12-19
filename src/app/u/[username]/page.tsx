@@ -17,7 +17,9 @@ async function load(username: string) {
 
 export async function generateMetadata({ params }: { params: Promise<{ username: string }> }): Promise<Metadata> {
   const p = await load((await params).username);
-  return p ? { title: `${p.display_name || p.username} (@${p.username})`, description: `${p.username}'s ${siteConfig.name} stats and streaks` } : {};
+  return p
+    ? { title: `${p.display_name || p.username} (@${p.username})`, description: `${p.username}'s ${siteConfig.name} stats and streaks`, robots: { index: false, follow: false } }
+    : { robots: { index: false, follow: false } };
 }
 
 export default async function PublicProfilePage({ params }: { params: Promise<{ username: string }> }) {
