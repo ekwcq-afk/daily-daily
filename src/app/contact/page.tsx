@@ -49,7 +49,7 @@ export default function ContactPage() {
 
         <h2 className="pt-2 font-display text-xl font-semibold tracking-tight">Anything else</h2>
         <p>
-          Ideas are welcome, especially when they are specific. \"On the Dot&apos;s hidden timer is hard to track with a screen reader\" is something we can act on. A request to add a thirteenth game will get a reading, not a promise.
+          Ideas are welcome, especially when they are specific. &quot;On the Dot&apos;s hidden timer is hard to track with a screen reader&quot; is something we can act on. A request to add a thirteenth game will get a reading, not a promise.
         </p>
       </article>
     </Page>
