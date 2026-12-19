@@ -74,7 +74,7 @@ export default function Pricele() {
               i < view.photos.length ? (
                 <button key={i} onClick={() => setPhoto(i)} aria-label={`Photo ${i + 1}`}
                   className={`h-12 w-16 shrink-0 overflow-hidden rounded-lg border-2 ${i === current ? "border-ink" : "border-transparent opacity-70"}`}>
-                  <img src={view.photos[i]} alt="" className="h-full w-full object-cover" />
+                  <img src={view.photos[i]} alt={`Photo ${i + 1} of the home`} className="h-full w-full object-cover" />
                 </button>
               ) : (
                 <div key={i} className="grid h-12 w-16 shrink-0 place-items-center rounded-lg border border-dashed border-line text-lg" title="Unlocks after a miss">🔒</div>

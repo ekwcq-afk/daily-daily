@@ -24,7 +24,7 @@ export function ProfileView({ profile, stats }: { profile: PublicProfile; stats:
     <div className="space-y-4">
       <div className="flex items-center gap-4 px-1 pt-2">
         {profile.avatar_url ? (
-          <img src={profile.avatar_url} alt="" referrerPolicy="no-referrer" className="h-16 w-16 rounded-full object-cover ring-1 ring-line" />
+          <img src={profile.avatar_url} alt={`${name} avatar`} referrerPolicy="no-referrer" className="h-16 w-16 rounded-full object-cover ring-1 ring-line" />
         ) : (
           <div className="grid h-16 w-16 place-items-center rounded-full bg-ink/[0.06] font-display text-2xl font-semibold">{profile.username[0].toUpperCase()}</div>
         )}

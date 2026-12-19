@@ -51,6 +51,7 @@ export function StatsCard({ onClose }: { onClose: () => void }) {
   if (!user || !data) return null;
   const doneToday = Object.values(data.today).filter(Boolean).length;
   const name = profile?.display_name || profile?.username || user.email;
+  const avatarName = profile?.display_name || profile?.username;
   const dayLabel = (p: number) => {
     if (p === puzzle) return "Today";
     const d = new Date();
@@ -61,7 +62,7 @@ export function StatsCard({ onClose }: { onClose: () => void }) {
   return (
     <div role="dialog" aria-label="Your stats" className="chunky w-[min(22rem,calc(100vw-1.5rem))] space-y-4 p-4 text-left shadow-[var(--shadow-lift)] animate-rise">
       <div className="flex items-center gap-3">
-        <Avatar url={profile?.avatar_url} name={name} size={40} />
+        <Avatar url={profile?.avatar_url} name={avatarName} size={40} />
         <div className="min-w-0 flex-1">
           <div className="truncate font-display font-semibold">{name}</div>
           {profile?.username && <div className="truncate text-xs text-muted">@{profile.username}</div>}
