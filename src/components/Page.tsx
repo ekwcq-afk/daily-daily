@@ -6,7 +6,7 @@ export function Page({ children, wide = false }: { children: React.ReactNode; wi
   return (
     <>
       <Header />
-      <main className={`mx-auto px-4 pb-10 pt-6 ${wide ? "max-w-3xl" : "max-w-xl"}`}>{children}</main>
+      <main className={`mx-auto px-4 pb-10 pt-6 ${wide ? "max-w-5xl" : "max-w-3xl"}`}>{children}</main>
       <Footer />
     </>
   );

@@ -237,7 +237,7 @@ No database migration is needed, because all content lives in the generic `conte
 
 ## 9. Renaming the brand
 
-Edit `site.config.ts` (`name`, `tagline`, `logoEmoji`, `contactEmail`). Leave `storagePrefix` unchanged, or every guest loses their stats and streaks.
+Edit `site.config.ts` (`name`, `tagline`, `contactEmail`). Leave `storagePrefix` unchanged, or every guest loses their stats and streaks.
 
 If you change `timeZone`, also change `'America/Los_Angeles'` in the `user_game_stats` view in the SQL migration.
 

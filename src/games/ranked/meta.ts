@@ -4,7 +4,7 @@ export const ranked: GameMeta = {
   slug: "ranked",
   name: "Ranked",
   emoji: "📊",
-  tagline: "Put five things in the right order.",
+  tagline: "Put them in order.",
   gradient: "from-emerald-400 via-cyan-500 to-blue-500",
   howToPlay: [
     "Each day you get five things and one rule, like \"sort by population, biggest first\".",

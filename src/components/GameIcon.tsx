@@ -1,5 +1,17 @@
 import type { GameMeta } from "@/games/types";
 
-export function GameIcon({ game, size = 44 }: { game: Pick<GameMeta, "slug">; size?: number }) {
-  return <img className="shrink-0" src={`/brand/${game.slug}.png`} width={size} height={size} alt="" />;
+/** Pixel-art tile for a game, matching the Morning Glory homepage cards. */
+export function GameIcon({ game, size = 44 }: { game: Pick<GameMeta, "slug" | "name">; size?: number }) {
+  return (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src={`/brand/games/${game.slug}.png`}
+      alt=""
+      width={size}
+      height={size}
+      className="pixel shrink-0 object-contain"
+      style={{ width: size, height: size }}
+      aria-hidden
+    />
+  );
 }

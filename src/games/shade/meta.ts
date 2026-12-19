@@ -4,7 +4,7 @@ export const shade: GameMeta = {
   slug: "shade",
   name: "Shade",
   emoji: "🎨",
-  tagline: "A color flashes for 2 seconds. Rebuild it from memory.",
+  tagline: "Remember the color.",
   gradient: "from-violet-500 via-fuchsia-500 to-cyan-400",
   howToPlay: [
     "When you're ready, a color flashes on screen for 2 seconds.",

@@ -4,7 +4,7 @@ export const whoSaidIt: GameMeta = {
   slug: "who-said-it",
   name: "Who Said It",
   emoji: "🎤",
-  tagline: "Real quote from a famous name, or did AI make it up?",
+  tagline: "Real quote, or made up?",
   gradient: "from-fuchsia-500 via-pink-500 to-orange-400",
   howToPlay: [
     "You get 5 quotes a day.",

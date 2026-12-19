@@ -4,7 +4,7 @@ export const crowdGuess: GameMeta = {
   slug: "crowd-guess",
   name: "Crowd Guess",
   emoji: "👥",
-  tagline: "What percent of people…? One guess, how close can you get?",
+  tagline: "Read the room.",
   gradient: "from-sky-400 via-indigo-500 to-violet-500",
   howToPlay: [
     "Each day there's one \"what % of people…\" question from a real survey or dataset.",

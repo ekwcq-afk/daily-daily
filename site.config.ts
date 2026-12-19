@@ -10,12 +10,10 @@ export const siteConfig = {
   name: "Morning Glory",
   /** Short line under the logo on the home page. */
   tagline: "Daily games for your morning coffee. Or wherever it takes you.",
-  /** Emoji used as the logo mark and favicon-ish touches. */
-  logoEmoji: "☕",
   /** Public URL (no trailing slash). Used in share text, sitemap, metadata. */
   url: process.env.NODE_ENV === "development" ? process.env.NEXT_PUBLIC_SITE_URL || productionUrl : productionUrl,
   /** Contact email shown on the privacy page. */
-  contactEmail: "play@daily-deal.app",
+  contactEmail: "play@morning-glory.io",
 
   /** Puzzle #1 is this date (YYYY-MM-DD, in `timeZone`). */
   launchDate: "2026-12-01",

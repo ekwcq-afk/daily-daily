@@ -4,7 +4,7 @@ export const deadCenter: GameMeta = {
   slug: "dead-center",
   name: "Dead Center",
   emoji: "✛",
-  tagline: "Tap the exact center of three odd shapes.",
+  tagline: "Find the middle.",
   gradient: "from-fuchsia-400 via-purple-500 to-indigo-500",
   howToPlay: [
     "Three shapes a day. Tap the exact center of each one.",
