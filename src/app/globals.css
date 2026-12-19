@@ -184,33 +184,33 @@ body {
   margin: 1.4vw 0 0 .45vw;
 }
 .arcade { max-width: 1440px; margin: auto; padding: 0 clamp(16px, 2.2vw, 36px); }
-.daily-strip, .daily-strip button, .meter, .game-tile { display: flex; align-items: center; }
+.daily-strip, .streak-link, .game-tile { display: flex; align-items: center; }
 .daily-strip {
-  justify-content: space-between;
+  gap: 1.4rem;
   padding: 2.4vw 0 1.5vw;
   border-bottom: 2px solid var(--muted);
   margin-bottom: 2.4vw;
 }
 .daily-strip h2 { font-size: clamp(40px, 4.8vw, 74px); }
-.daily-strip button {
-  gap: .55em;
-  font: 700 clamp(15px, 1.6vw, 24px) "Pixelify Sans", monospace;
+.daily-strip > div { margin-right: auto; }
+.daily-strip p { color: var(--muted); font-weight: 600; }
+.streak-link {
+  gap: .4em;
+  min-height: 44px;
+  font: 700 clamp(16px, 1.6vw, 24px) "Pixelify Sans", monospace;
   cursor: pointer;
 }
-.daily-strip button:hover { color: var(--muted); }
-.daily-strip button > span:first-of-type {
-  margin-left: .5em;
-  padding-left: 1em;
-  border-left: 2px solid var(--muted);
+.streak-link:hover { color: var(--muted); }
+.share-site {
+  cursor: pointer;
+  background: #ff943f;
+  color: #351609;
+  border: 2px solid #441d0c;
+  border-radius: 8px;
+  box-shadow: 0 3px #602808;
+  padding: 9px 15px;
+  min-height: 44px;
 }
-.meter { gap: 3px; }
-.meter i {
-  width: 1em;
-  aspect-ratio: 1;
-  border: 2px solid var(--muted);
-  border-radius: 3px;
-}
-.filled { background: #ff762d; }
 .game-grid { display: grid; gap: clamp(18px, 2vw, 30px); grid-template-columns: repeat(3,minmax(0,1fr)); }
 .game-tile {
   gap: 4%;
@@ -231,20 +231,51 @@ body {
 .game-tile:active { transform: translateY(4px); box-shadow: 0 2px var(--ink); }
 .play-arrow { border: .5em solid transparent; border-left: .65em solid; border-right: none; }
 @media(max-width: 970px) {
-  .game-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
-  .meter { display: none; }
+  .game-grid { gap: 18px 12px; }
+  .game-tile {
+    position: relative;
+    padding: 15px 4px;
+    border-width: 2px;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 8px;
+    box-shadow: 0 4px var(--ink);
+    touch-action: manipulation;
+  }
+  .game-tile img { width: min(60%, 90px); }
+  .game-tile h3 { font-size: clamp(18px, 5.4vw, 32px); margin: 0; }
+  .game-tile .play-arrow { display: none; }
+  .game-tile > span[aria-label] { position: absolute; top: 4px; right: 4px; }
+  .game-tile > span[aria-label] svg { width: 14px; height: 14px; }
 }
 @media(max-width: 680px) {
   .sunrise { flex-direction: column; background: linear-gradient(#ffd4ae, #ffa98a 15%, #aebee1 37%); }
-  .morning-copy { padding: 4vw 0; text-align: center; }
+  .morning-copy { padding: 2vw 0 3vw; text-align: center; }
   .morning-copy::before, .morning-copy::after { display: none; }
-  .sunrise h1 { font-size: 18vw; text-shadow: .7vw 1.2vw #ffbd34; }
-  .sunrise p { font-size: 4vw; margin-top: 2vw; }
-  .sunrise img { width: 100%; max-height: 44vw; object-fit: cover; object-position: bottom; }
-  .daily-strip { align-items: flex-start; flex-direction: column; padding: 18px 0 12px; margin-bottom: 16px; gap: 6px; }
-  .daily-strip button { font-size: clamp(14px, 4.2vw, 19px); }
-  .daily-strip button img { width: 24px; }
-  .game-grid { grid-template-columns: 1fr; gap: 16px; }
-  .game-tile { padding: 12px 16px; border-width: 2px; box-shadow: 0 4px var(--ink); }
-  .game-tile img { width: 22%; max-width: 76px; }
+  .sunrise h1 { font-size: 16vw; text-shadow: .7vw 1.2vw #ffbd34; }
+  .sunrise p { font-size: max(14px, 4vw); margin-top: 1vw; }
+  .sunrise img { width: 100%; max-height: 38vw; object-fit: cover; object-position: center 84%; }
+  .arcade { padding-inline: 3vw; }
+  .daily-strip {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 2px 0;
+    padding: 12px 0 6px;
+    margin-bottom: 14px;
+  }
+  .daily-strip h2 { font-size: clamp(30px, 9vw, 40px); }
+  .daily-strip p { font-size: clamp(12px, 3.5vw, 16px); }
+  .streak-link { font-size: 16px; }
+  .streak-link img { width: 23px; }
+  .share-site { grid-column: 2; grid-row: 1 / 3; padding: 8px 10px; font-size: 14px; }
+  .game-grid { gap: 14px 2.3vw; }
+  .game-tile { padding: 10px 2px; gap: 6px; }
+  .game-tile .tile-detail {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
 }

@@ -8,7 +8,7 @@ import { formatSiteDate, pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
   title: "About",
-  description: `${siteConfig.name} is twelve free browser games with one shared puzzle each day at midnight Pacific time. How scoring, streaks, and accounts work.`,
+  description: `${siteConfig.name} is nine free browser games with one shared puzzle each day at midnight Pacific time. How scoring, streaks, and accounts work.`,
   path: "/about",
 });
 
@@ -31,7 +31,7 @@ export default function AboutPage() {
 
         <h2 className="pt-2 font-display text-xl font-semibold tracking-tight">The games</h2>
         <p>
-          Seven are skill games: {skill.map((g) => g.name).join(", ")}. They are timing, memory, and spatial judgment, generated for the day and scored on the server. Five are trivia: {trivia.map((g) => g.name).join(", ")}. Those use quotations, facts, photos, surveys, or dated events, and they show a source once you have answered.
+          Seven are skill games: {skill.map((g) => g.name).join(", ")}. They are timing, memory, and spatial judgment, generated for the day and scored on the server. Two are trivia: {trivia.map((g) => g.name).join(", ")}. Those use quotations or dated events, and they show a source once you have answered.
         </p>
         <ul className="space-y-3">
           {games.map((g) => (
@@ -52,12 +52,12 @@ export default function AboutPage() {
 
         <h2 className="pt-2 font-display text-xl font-semibold tracking-tight">Scoring</h2>
         <p>
-          Every finished game is worth 0 to 5 points. A win is 3, 4, or 5. The same bands paint the squares in a share, so a color and a result cannot disagree. Leaderboards rank those points. The exact threshold is different in each game. Shade wins at 70% match. On the Dot wins within a quarter of a second. How Old? and Halfway win only on an exact answer. The game page states the line you are playing to.
+          Every finished game is worth 0 to 5 points. A win is 3, 4, or 5. The same bands paint the squares in a share, so a color and a result cannot disagree. Leaderboards rank those points. The exact threshold is different in each game. Shade wins at 70% match. On the Dot wins within a quarter of a second. Halfway wins only on an exact year. The game page states the line you are playing to.
         </p>
 
         <h2 className="pt-2 font-display text-xl font-semibold tracking-tight">Streaks</h2>
         <p>
-          Each game keeps a streak of Pacific days you finish it. A loss still counts. Skipping a day breaks that game&apos;s streak. The number on the home page is stricter: it is the run of days you finished all {games.length}. If today is not complete yet, yesterday&apos;s run is still alive.
+          Finish any one daily game to keep the streak on the home page, win or lose. Everything after that is a bonus. Each game also keeps its own streak of Pacific days you finish it. A loss still counts. Skipping a day breaks that game&apos;s streak. If you have not finished a game today, yesterday&apos;s home streak is still alive.
         </p>
 
         <h2 className="pt-2 font-display text-xl font-semibold tracking-tight">Accounts</h2>
@@ -67,7 +67,7 @@ export default function AboutPage() {
 
         <h2 className="pt-2 font-display text-xl font-semibold tracking-tight">Where the puzzles come from</h2>
         <p>
-          Who Said It uses real quotations from Wikiquote, each with a source, beside lines written for the game. Those invented lines are labeled as such and are never attributed to a real person. Ranked uses facts from Wikidata and links the source on every answer. How Old? uses birth dates from Wikidata and openly licensed photos. Crowd Guess uses published survey and census figures, and only figures that have been checked against the source are allowed into the day. Halfway pairs dated events. The skill games are produced from the date, so two people playing the same day face the same sculpture, the same speeds, or the same shapes.
+          Who Said It uses real quotations from Wikiquote, each with a source, beside lines written for the game. Those invented lines are labeled as such and are never attributed to a real person. Halfway pairs dated events. The skill games are produced from the date, so two people playing the same day face the same sculpture, the same speeds, or the same shapes.
         </p>
         <p>
           If a sourced answer is wrong, <Link href="/contact" className={textLink}>write with the game and the date</Link> and we will correct it.

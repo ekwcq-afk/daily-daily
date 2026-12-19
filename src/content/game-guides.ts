@@ -168,63 +168,6 @@ export const gameGuides = {
       { q: "What is a win?", a: "Three or more correct out of five." },
     ],
   },
-  ranked: {
-    summary: "Put five facts in the right order. Correct spots lock in, you get three tries, and every answer links to its source.",
-    about: [
-      "Ranked gives you five items and one rule, such as ordering them by population, largest first, or by year, oldest first. You move them with the arrows and press Check. Any item already in the right position turns green and locks. The ones you missed stay movable.",
-      "You have three checks. The facts come from Wikidata, and once the puzzle is finished every value is shown with a link to its source. The items are shuffled the same way for everyone that day, and the shuffle is never the solved order already.",
-    ],
-    scoring: "Solving it wins. A solve on the first check is 5 points, the second check is 4, and the third is 3. If you never solve it, but one of your checks had at least three items in the right place, that is a close loss worth 1 point. Otherwise the day scores 0.",
-    tips: [
-      "Read the direction before you move anything. Largest-first and smallest-first are both used, and reversing a list you otherwise knew spends a check.",
-      "Put the items you are sure about at the extremes first, then spend the checks on the middle. A locked item does not need to be touched again.",
-      "A failed check is data. You learn which positions were right, and you only have to reorder what stayed out of place.",
-      "When two values feel close, do not disturb an order you trust just to test them. Check, read the locks, and swap that pair on the next try.",
-    ],
-    faq: [
-      { q: "Where do the numbers come from?", a: "Wikidata. After the puzzle ends, each answer links to the source used for that fact." },
-      { q: "Do correct items stay put?", a: "Yes. An item in the right position is locked there for the later checks." },
-      { q: "How many checks do I get?", a: "Three. You win if the list is fully sorted on any of them." },
-    ],
-  },
-  "how-old": {
-    summary: "Guess a famous person's age in the photo. Three tries, with older or younger after each. Only the exact age wins.",
-    about: [
-      "How Old? shows a photograph of a known person and the month it was taken. You guess that person's age in the picture, in whole years. After each guess the game says older or younger. You have three guesses.",
-      "The age is computed from a birth date and the date of the photograph. It is not how old the person is today, and it is not how old they look. Birth dates come from Wikidata. The photos are openly licensed, and the credit is on the puzzle. Only an exact age wins. A guess within two years is marked close, and it is still a loss.",
-    ],
-    scoring: "An exact age on the first guess is 5 points, on the second is 4, and on the third is 3. If you never hit the exact age, a best guess within two years is a close loss worth 1 point. Further off scores 0.",
-    tips: [
-      "Use the month printed with the photo. A picture from years ago is a different puzzle from a picture of the same person now.",
-      "Make the first guess your real estimate, not a probe. You only have three, and an exact hit is the only win.",
-      "\"Older\" means the person was older than your number, so add years. \"Younger\" means subtract.",
-      "Famous faces get stuck at one career peak. If you remember the decade they were photographed most, adjust for the date on this photo before you commit.",
-    ],
-    faq: [
-      { q: "Is the answer how old they look?", a: "No. It is their age, in completed years, on the day the photo was taken." },
-      { q: "Does within two years win?", a: "No. Within two years is a close loss. Only the exact age wins." },
-      { q: "What are the photos?", a: "Openly licensed photographs, with the credit shown on the puzzle. Birth dates are sourced from Wikidata." },
-    ],
-  },
-  "crowd-guess": {
-    summary: "One sourced question: what percent of people? You get a single guess, and the source is shown after you lock it in.",
-    about: [
-      "Crowd Guess asks one question of the form \"what percent of people…\", taken from a published survey or dataset. You slide to a whole number from 0 to 100 and lock it in. There is no second guess. After you commit, the figure is shown with its source, the year of the data, and a link.",
-      "The question is the same for everyone that day. Only figures that have been checked against their source enter the rotation. Read who the question is about before you answer. A percent of US adults and a percent of people worldwide are different puzzles, and the year matters.",
-    ],
-    scoring: "Within 2 percentage points is the top score, 5 points. Within 5 is 4 points. Within 10 still wins, at 3 points. Within 20 is a close loss worth 1 point, and further off scores 0.",
-    tips: [
-      "Find the group and the year in the question first. Most misses come from answering a broader, narrower, or newer question than the one that was asked.",
-      "Start from 50 and move only as far as you have a reason to. Very low and very high percents do happen, but they are less common than a first instinct suggests.",
-      "A headline figure about teens, or about one country, does not transfer to a different group. Match the population in the sentence.",
-      "You submit once. Pick a range of about 5 points you would defend, then put the slider in the middle of it.",
-    ],
-    faq: [
-      { q: "Can I change my answer?", a: "No. Locking the slider is the only guess." },
-      { q: "Where does the percent come from?", a: "A named source such as a research center, a pollster, or a census dataset. The source, year, and link are shown after you answer." },
-      { q: "What is a win?", a: "Within 10 percentage points of the published figure. Within 2 is the top score." },
-    ],
-  },
   halfway: {
     summary: "Two events, no years shown. Guess the year halfway between them. Four tries, and either year counts if the midpoint falls between.",
     about: [

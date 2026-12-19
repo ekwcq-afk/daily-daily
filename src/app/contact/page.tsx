@@ -25,7 +25,7 @@ export default function ContactPage() {
 
         <h2 className="pt-2 font-display text-xl font-semibold tracking-tight">A wrong answer</h2>
         <p>
-          Who Said It, Ranked, How Old?, Crowd Guess, and Halfway use published sources. If a fact, a quotation, a birth date, or a percent is wrong, email the game, the puzzle date, and the source you checked. We will correct it.
+          Who Said It and Halfway use published sources. If a quotation or a date is wrong, email the game, the puzzle date, and the source you checked. We will correct it.
         </p>
         <p>
           The skill games are generated from the date and scored on the server. A dispute about which tap should have counted is usually a rules question, which <Link href="/guide" className="underline underline-offset-4">How to play</Link> answers. A display that is actually broken is useful with the device and the browser named.

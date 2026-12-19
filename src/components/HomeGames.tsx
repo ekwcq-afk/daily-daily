@@ -9,6 +9,8 @@ import { StatsModal } from "./StatsModal";
 import { GameIcon } from "./GameIcon";
 import { Summary } from "./Summary";
 import { ArrowIcon, CheckIcon } from "./icons";
+import { productionUrl } from "@config";
+import { ShareButton } from "./ShareButton";
 import { ShareTotal } from "./ShareTotal";
 
 const hints: Record<string, string> = {
@@ -20,9 +22,6 @@ const hints: Record<string, string> = {
   "size-up": "Redraw from memory.",
   "dead-center": "Tap the exact center.",
   "who-said-it": "Real quote or AI?",
-  ranked: "Put five things in order.",
-  "how-old": "Guess their age.",
-  "crowd-guess": "Guess the percentage.",
   halfway: "Find the year in between.",
 };
 
@@ -37,22 +36,22 @@ export function HomeGames() {
   useEffect(() => {
     if (puzzle === null) return;
     setDone(Object.fromEntries(allSlugs.map((s) => [s, getDayFor(s, puzzle)?.result?.summary ?? null])));
-    setStreak(combinedStreak(allSlugs, puzzle));
+    setStreak(combinedStreak(puzzle));
   }, [puzzle, v]);
 
   const finished = Object.values(done).filter(Boolean).length;
   return (
     <>
       <div className="daily-strip">
-        <h2>Today&apos;s games</h2>
-        <button onClick={() => setStatsOpen(true)} aria-label={`View statistics, ${streak.current} day streak, ${finished} of ${games.length} played`}>
+        <div>
+          <h2>Today&apos;s games</h2>
+          <p>{finished ? "Streak safe. Seconds, anyone?" : "Finish any one to keep your streak."}</p>
+        </div>
+        <button className="streak-link" onClick={() => setStatsOpen(true)} aria-label={`View statistics, ${streak.current} day streak, ${finished} played`}>
           <img src="/brand/flame.png" alt="" width="32" height="32" />
           {streak.current} day streak
-          <span>{finished} / {games.length} played</span>
-          <span className="meter" aria-hidden>
-            {games.map(g => <i key={g.slug} className={done[g.slug] ? "filled" : ""} />)}
-          </span>
         </button>
+        <ShareButton text={productionUrl + "/?ref=share"} linkOnly label="Share" className="share-site" />
       </div>
       {finished > 0 && <ShareTotal className="mb-6" />}
       <div className="game-grid">
@@ -61,7 +60,7 @@ export function HomeGames() {
             <GameIcon game={g} size={112} />
             <div className="min-w-0 flex-1">
               <h3>{g.name}</h3>
-              <div>{done[g.slug] ? <Summary text={done[g.slug]!} size="sm" /> : hints[g.slug] ?? g.tagline}</div>
+              <div className="tile-detail">{done[g.slug] ? <Summary text={done[g.slug]!} size="sm" /> : hints[g.slug] ?? g.tagline}</div>
             </div>
             {done[g.slug] ? (
               <span aria-label="Played" className="rounded-full bg-good p-1 text-onbright"><CheckIcon className="size-5" /></span>

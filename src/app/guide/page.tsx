@@ -31,7 +31,7 @@ const faq = [
   },
   {
     q: "Does a loss break a streak?",
-    a: `Not on its own. Each game's streak is the run of Pacific days you finish that game, win or lose. Missing a day breaks it. The streak on the home page is stricter: it counts only days you finish all ${games.length}, and it stays alive today until the day actually ends.`,
+    a: "Not on its own. Finish any one daily game to keep the streak on the home page, win or lose. Each game also keeps its own streak of Pacific days you finish it. If you have not finished a game today, yesterday's home streak is still alive.",
   },
   {
     q: "Does this page spoil today's answer?",
@@ -41,7 +41,7 @@ const faq = [
 
 export const metadata: Metadata = pageMeta({
   title: "How to play",
-  description: `Rules, scoring, and tips for all twelve ${siteConfig.name} games, from On the Dot and Shade to Who Said It, Ranked, and Halfway.`,
+  description: `Rules, scoring, and tips for all nine ${siteConfig.name} games, from On the Dot and Shade to Who Said It and Halfway.`,
   path: "/guide",
 });
 

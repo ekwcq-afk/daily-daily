@@ -70,7 +70,7 @@ export default function PrivacyPage() {
 
         <h2 className="pt-2 font-display text-xl font-semibold tracking-tight">Content</h2>
         <p>
-          The games are for entertainment. Real quotes come from Wikiquote with their sources. Lines marked as written for the game are not quotations and are not attributed to any real person. Ranked facts come from Wikidata. How Old? pairs a birth date with the date of an openly licensed photo. Crowd Guess cites the survey or dataset after you answer. Tell us about a wrong sourced answer and we will correct it.
+          The games are for entertainment. Real quotes come from Wikiquote with their sources. Lines marked as written for the game are not quotations and are not attributed to any real person. Halfway pairs dated events. Tell us about a wrong sourced answer and we will correct it.
         </p>
 
         <h2 className="pt-2 font-display text-xl font-semibold tracking-tight">How long we keep it</h2>

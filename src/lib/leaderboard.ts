@@ -185,7 +185,7 @@ export interface ProfileStats {
 }
 
 /** Everything the profile page shows. */
-export async function getProfileStats(userId: string, slugs: string[]): Promise<ProfileStats> {
+export async function getProfileStats(userId: string): Promise<ProfileStats> {
   const db = getAdminSupabase()!;
   const [{ data: stats }, { data: plays }] = await Promise.all([
     db.from("user_game_stats").select("*").eq("user_id", userId),
@@ -199,22 +199,10 @@ export async function getProfileStats(userId: string, slugs: string[]): Promise<
     g.distribution[p.bucket] = (g.distribution[p.bucket] ?? 0) + 1;
   }
 
-  // Daily streak: days on which every game was finished.
-  const byDate = new Map<string, Set<string>>();
-  for (const p of plays ?? []) byDate.set(p.puzzle_date, (byDate.get(p.puzzle_date) ?? new Set()).add(p.game));
-  const full = (d: string) => slugs.every((s) => byDate.get(d)?.has(s));
-  const today = todayKey();
-  let d = full(today) ? today : addDays(today, -1);
-  let dailyStreak = 0;
-  while (full(d)) (dailyStreak++, (d = addDays(d, -1)));
-  let best = 0;
-  let run = 0;
-  let prev = "";
-  for (const date of [...byDate.keys()].sort()) {
-    run = full(date) ? (prev && addDays(prev, 1) === date && run ? run + 1 : 1) : 0;
-    best = Math.max(best, run);
-    prev = date;
-  }
+  // Count every day with a finished game, including previously retired games.
+  const dates = new Set<string>((plays ?? []).map(p => p.puzzle_date));
+  const dailyStreak = currentRun(dates, todayKey());
+  const best = bestRun(dates);
   const played = plays?.length ?? 0;
   const wins = plays?.filter((p) => p.solved).length ?? 0;
   return {

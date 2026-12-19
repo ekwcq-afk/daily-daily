@@ -27,7 +27,7 @@ export function HomeEditorial() {
           <li>One new puzzle per game, at midnight Pacific time.</li>
           <li>The same puzzle for every player on that date.</li>
           <li>Each finished game scores 0 to 5 points. A win is 3 or higher.</li>
-          <li>A game&apos;s own streak counts days you finish it, win or lose. The streak on this page counts days you finish all {games.length}.</li>
+          <li>Finish any one game to keep the streak on this page, win or lose. Each game also keeps its own streak.</li>
         </ul>
         <p>
           The skill games are {skill.map((g, i) => (
