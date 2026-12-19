@@ -80,7 +80,7 @@ export function BoardView({ game, board, rows, basePath, meId }: Props) {
               <li key={r.user.id} className={`flex items-center gap-3 px-4 py-3 ${me ? "bg-ink/[0.04]" : ""}`}>
                 <span className={`grid h-7 w-7 shrink-0 place-items-center rounded-full text-xs font-semibold tabular-nums ${i < 3 ? MEDAL[i] : "text-muted"}`}>{i + 1}</span>
                 {r.user.avatar_url ? (
-                  <img src={r.user.avatar_url} alt="" referrerPolicy="no-referrer" className="h-9 w-9 rounded-full object-cover ring-1 ring-line" />
+                  <img src={r.user.avatar_url} alt={`${r.user.display_name || r.user.username} avatar`} referrerPolicy="no-referrer" className="h-9 w-9 rounded-full object-cover ring-1 ring-line" />
                 ) : (
                   <span className="grid h-9 w-9 place-items-center rounded-full bg-ink/[0.06] text-sm font-semibold">{r.user.username[0].toUpperCase()}</span>
                 )}

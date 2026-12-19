@@ -6,10 +6,18 @@ import { useAuth } from "./AuthProvider";
 import { ThemeToggle } from "./ThemeToggle";
 import { UserIcon } from "./icons";
 
+/** Safe label for avatar images. Never use an email address in alt text. */
+export function avatarAlt(name?: string | null) {
+  const label = name?.trim() ?? "";
+  if (!label || label.includes("@")) return "User avatar";
+  return `${label} avatar`;
+}
+
 export function Avatar({ url, name, size = 32 }: { url?: string | null; name?: string | null; size?: number }) {
-  const letter = (name ?? "?").slice(0, 1).toUpperCase();
+  const safeName = name?.trim() && !name.includes("@") ? name.trim() : null;
+  const letter = (safeName ?? "?").slice(0, 1).toUpperCase();
   return url ? (
-    <img src={url} alt="" width={size} height={size} referrerPolicy="no-referrer" className="rounded-full border border-line object-cover" style={{ width: size, height: size }} />
+    <img src={url} alt={avatarAlt(safeName)} width={size} height={size} referrerPolicy="no-referrer" className="rounded-full border border-line object-cover" style={{ width: size, height: size }} />
   ) : (
     <span className="grid place-items-center rounded-full border border-line bg-close font-display font-bold text-onbright" style={{ width: size, height: size, fontSize: size * 0.45 }}>
       {letter}
@@ -72,12 +80,12 @@ export function UserMenu({ onOpen, open }: { onOpen?: () => void; open?: boolean
   if (onOpen)
     return (
       <button onClick={onOpen} aria-label="Your stats and profile" aria-expanded={open} className={`shrink-0 rounded-full transition ${open ? "ring-2 ring-ink/20 ring-offset-2 ring-offset-paper" : ""}`}>
-        <Avatar url={profile?.avatar_url} name={profile?.username ?? user.email} />
+        <Avatar url={profile?.avatar_url} name={profile?.username} />
       </button>
     );
   return (
     <Link href="/profile" aria-label="Your profile" className="shrink-0">
-      <Avatar url={profile?.avatar_url} name={profile?.username ?? user.email} />
+      <Avatar url={profile?.avatar_url} name={profile?.username} />
     </Link>
   );
 }

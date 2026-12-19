@@ -143,13 +143,23 @@ Supabase pauses free projects after about a week with **no activity**. A live si
 
 ## 5. Ads (Google AdSense)
 
-`<AdSlot placement="top" | "home" | "result" />` is placed in the top banner, between game cards on the home page, and under each result. Empty slots are hidden on production and preview builds. Development shows placeholders for testing.
+Manual units only. Leave **Auto ads off**. Auto ads can cover the game controls.
+
+| Placement | Where it renders | Env var |
+|---|---|---|
+| `top` | Inside the written guide under a game, after the opening paragraph. Never above or over the controls. | `NEXT_PUBLIC_ADSENSE_SLOT_TOP` |
+| `home` | In the editorial section under the home page game list. | `NEXT_PUBLIC_ADSENSE_SLOT_HOME` |
+| `result` | Under the result card, only after that round is finished. | `NEXT_PUBLIC_ADSENSE_SLOT_RESULT` |
+
+The AdSense script loads on the home page and game pages only. It is not included on sign-in, account, admin, policy, archive replays, or error pages. Until a slot id is set, that placement renders nothing in production (a dashed placeholder in `next dev`) and does not leave a blank box. Heights are reserved once a unit is configured, so the page does not jump when the ad paints.
+
+Production links use `https://www.morning-glory.io`. Legacy hosts (`daily-deal.app`, `www.daily-deal.app`, `morning-glory.io`, and `daily-daily-seven.vercel.app`) 308-redirect there (see `next.config.ts` and `src/middleware.ts`). Add those hosts in Vercel. `www.morning-glory.io` is the canonical host for cookies, canonical tags, and `ads.txt`.
 
 When you're approved:
-1. Set `NEXT_PUBLIC_ADSENSE_CLIENT_ID=ca-pub-…` (env var) or `adsense.clientId` in `site.config.ts`.
-2. In AdSense, create three display ad units and set their IDs in Vercel as `NEXT_PUBLIC_ADSENSE_SLOT_TOP`, `NEXT_PUBLIC_ADSENSE_SLOT_HOME` (after game six), and `NEXT_PUBLIC_ADSENSE_SLOT_RESULT`. Redeploy to apply changes.
-3. Replace `public/ads.txt` with the line AdSense gives you.
-4. For EEA/UK visitors, turn on Google's consent message (**AdSense → Privacy & messaging**). The privacy page already mentions it.
+1. Confirm `NEXT_PUBLIC_ADSENSE_CLIENT_ID` (or the fallback publisher id in `site.config.ts`) and that `public/ads.txt` is the line AdSense gives you.
+2. Create three display ad units and set the three env vars above, then redeploy.
+3. Turn on Google's consent message (**AdSense → Privacy & messaging**) for the EEA, UK, and Switzerland before personalized ads run there. The privacy policy describes that message.
+4. Keep Auto ads off.
 
 ---
 

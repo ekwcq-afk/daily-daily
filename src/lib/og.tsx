@@ -26,7 +26,7 @@ export function ogCard({ title, line, slug }: { title: string; line: string; slu
     (
       <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 72, background: "#fff1d3", color: "#361609", fontFamily: "sans-serif" }}>
         <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
-          <img src={OG_LOGO} width={64} height={64} style={{ borderRadius: 16 }} alt="" />
+          <img src={OG_LOGO} width={64} height={64} style={{ borderRadius: 16 }} alt={`${siteConfig.name} logo`} />
           <div style={{ fontSize: 34, fontWeight: 600, color: "#743d24" }}>{siteConfig.name}</div>
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>

@@ -56,13 +56,13 @@ export function Header({ title, subtitle, onHelp, onStats }: Props) {
         )}
         <Link href="/" onMouseEnter={hoverOpen} onMouseLeave={hoverClose} className="flex shrink-0 items-center gap-2 font-display text-[17px] font-semibold" aria-label={`${siteConfig.name} home`}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/logo-96.png" alt="" width={28} height={28} className="size-11" />
+          <img src="/brand/logo-96.png" alt="Morning Glory logo" width={28} height={28} className="size-11" />
           <span className={title ? "hidden sm:inline" : "wordmark"}>{siteConfig.name}</span>
         </Link>
         <div className="min-w-0 flex-1 text-center">
           {title && (
             <>
-              <div className="truncate font-display text-[16px] font-semibold leading-tight sm:text-[17px]">{title}</div>
+              <h1 className="truncate font-display text-[16px] font-semibold leading-tight sm:text-[17px]">{title}</h1>
               {subtitle && <div className="text-[11px] font-medium tabular-nums text-muted">{subtitle}</div>}
             </>
           )}
@@ -79,7 +79,7 @@ export function Header({ title, subtitle, onHelp, onStats }: Props) {
               <Link key={href} href={href} aria-current={pathname === href ? "page" : undefined}>{label}</Link>
             ))}
           </div>}
-          <Link href="/leaderboard" aria-label="Leaderboards" className={title ? "icon-btn" : "icon-btn md:hidden"}><img src="/brand/trophy.png" alt="" width="24" height="24" /></Link>
+          <Link href="/leaderboard" aria-label="Leaderboards" className={title ? "icon-btn" : "icon-btn md:hidden"}><img src="/brand/trophy.png" alt="Leaderboard trophy icon" width="24" height="24" /></Link>
           {/* On a phone the theme toggle lives in the profile card (or the sign-in menu). */}
           <span className={enabled ? "hidden sm:contents" : "contents"}>
             <ThemeToggle />

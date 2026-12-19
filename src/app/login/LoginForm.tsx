@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { siteConfig } from "@config";
@@ -106,7 +107,7 @@ export function LoginForm() {
       )}
       {error && <p className="mt-3 text-sm font-semibold text-bad">{error}</p>}
       <p className="mt-5 text-xs text-muted">
-        By signing in you agree to our <a href="/privacy" className="underline">privacy policy</a>. Guests can keep playing on {siteConfig.name} without an account.
+        By signing in you agree to the <Link href="/privacy" className="underline">privacy policy</Link> and <Link href="/terms" className="underline">terms</Link>. Guests can keep playing on {siteConfig.name} without an account.
       </p>
     </div>
   );

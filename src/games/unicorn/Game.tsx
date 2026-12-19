@@ -82,7 +82,7 @@ export default function Unicorn() {
 
       {view.answer && (
         <div className="chunky p-5 text-center animate-pop">
-          {view.answer.logoUrl ? <img src={view.answer.logoUrl} alt="" className="mx-auto mb-2 h-12 w-12 rounded-lg bg-white object-contain p-1" /> : <div className="text-4xl">🦄</div>}
+          {view.answer.logoUrl ? <img src={view.answer.logoUrl} alt={`${view.answer.name} logo`} className="mx-auto mb-2 h-12 w-12 rounded-lg bg-white object-contain p-1" /> : <div className="text-4xl">🦄</div>}
           <div className="font-display text-3xl font-bold">{view.answer.name}</div>
           <div className="mt-1 text-sm font-semibold opacity-90">{view.answer.oneLiner}</div>
         </div>
