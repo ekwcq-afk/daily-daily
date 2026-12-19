@@ -63,7 +63,7 @@ export function UserMenu({ onOpen, open }: { onOpen?: () => void; open?: boolean
   if (!user)
     return (
       <>
-        <Link href="/login" className="press hidden rounded-full bg-ink px-3.5 py-1.5 text-sm font-semibold text-paper sm:inline-block">
+        <Link href="/login" className="press sign-in hidden rounded-full bg-ink px-3.5 py-1.5 text-sm font-semibold text-paper sm:inline-block">
           Sign in
         </Link>
         <PhoneMenu />

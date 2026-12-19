@@ -13,7 +13,7 @@ export function Footer() {
         <Link href="/privacy" className="hover:text-ink">Privacy</Link>
         <Link href="/terms" className="hover:text-ink">Terms</Link>
       </nav>
-      © {new Date().getFullYear()} {siteConfig.name}. Free daily games, just for fun.
+      © {new Date().getFullYear()} {siteConfig.name}. Wash your hands.
     </footer>
   );
 }

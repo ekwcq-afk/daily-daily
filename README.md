@@ -1,4 +1,4 @@
-# Daily Deal 🎲
+# Morning Glory ☕
 
 Wordle-style daily games under one brand, with accounts, leaderboards and friend leagues.
 
@@ -86,17 +86,17 @@ src/
 
 ### 3b. Auth URLs
 **Authentication → URL Configuration**
-- **Site URL:** your production URL, e.g. `https://daily-deal.app` (for now `http://localhost:3000` is fine)
+- **Site URL:** your production URL, e.g. `https://morning-glory.io` (for now `http://localhost:3000` is fine)
 - **Redirect URLs:** add all of these:
   - `http://localhost:3000/**`
-  - `https://daily-deal.app/**` (your Vercel URL)
+  - `https://morning-glory.io/**` (your Vercel URL)
   - `https://*-<your-vercel-team>.vercel.app/**` (so preview deployments can sign in)
 
 ### 3c. Magic-link email
 **Authentication → Emails → Templates.** In both **Magic Link** and **Confirm signup**, change the link to:
 
 ```html
-<p>Your Daily Deal sign-in code:</p>
+<p>Your Morning Glory sign-in code:</p>
 <p style="font-size:28px;font-weight:600;letter-spacing:6px">{{ .Token }}</p>
 <p>Type it on the sign-in page, or <a href="{{ .SiteURL }}/auth/callback?token_hash={{ .TokenHash }}&type=email">tap here to sign in</a>.</p>
 ```
@@ -108,14 +108,14 @@ Safari/Chrome. The link still works too, even on another device.
 > ⚠️ **Email delivery on the free tier:** Supabase's built-in email server only sends to your own team's addresses and is heavily rate-limited, so it's for testing only. Before launch, set up custom SMTP under **Authentication → Emails → SMTP Settings**. [Resend](https://resend.com) has a free tier (3,000 emails/month). It needs a domain you own (see §6). Google sign-in doesn't depend on email, so it works from day one.
 
 ### 3d. Google sign-in
-1. Go to the [Google Cloud Console](https://console.cloud.google.com/) and create a project (e.g. "Daily Deal").
+1. Go to the [Google Cloud Console](https://console.cloud.google.com/) and create a project (e.g. "Morning Glory").
 2. **Google Auth Platform → Branding** (older consoles: *APIs & Services → OAuth consent screen*):
    - App name, support email and logo.
    - **Authorized domains:** `<your-project-ref>.supabase.co` and, later, your own domain.
    - **Audience:** External. Click **Publish app**, or only test users will be able to sign in.
    - **Data access / scopes:** `openid`, `.../auth/userinfo.email`, `.../auth/userinfo.profile`. These basic scopes don't need Google verification.
 3. **Clients → Create client → Web application**:
-   - **Authorized JavaScript origins:** `http://localhost:3000`, `https://daily-deal.app`
+   - **Authorized JavaScript origins:** `http://localhost:3000`, `https://morning-glory.io`
    - **Authorized redirect URIs:** `https://<your-project-ref>.supabase.co/auth/v1/callback`. Supabase shows this exact URL on the Google provider page.
 4. Copy the **Client ID** and **Client secret** into Supabase → **Authentication → Sign In / Providers → Google**, turn it on and save.
 
@@ -133,7 +133,7 @@ Supabase pauses free projects after about a week with **no activity**. A live si
 
 1. Push this folder to a GitHub repo.
 2. Go to <https://vercel.com/new>, import the repo and keep the defaults (Framework: Next.js).
-3. Under **Environment Variables**, add everything from `.env.example`. Set `NEXT_PUBLIC_SITE_URL` to the URL Vercel gives you, e.g. `https://daily-deal.app`.
+3. Under **Environment Variables**, add everything from `.env.example`. Set `NEXT_PUBLIC_SITE_URL` to the URL Vercel gives you, e.g. `https://morning-glory.io`.
 4. Click **Deploy**. If you only learn the final URL after the first deploy, update `NEXT_PUBLIC_SITE_URL` and redeploy (**Deployments → … → Redeploy**). `NEXT_PUBLIC_*` values are baked in at build time.
 5. Add that URL to the Supabase redirect URLs (§3b) and the Google JavaScript origins (§3d).
 
@@ -143,11 +143,11 @@ Supabase pauses free projects after about a week with **no activity**. A live si
 
 ## 5. Ads (Google AdSense)
 
-`<AdSlot placement="top" | "home" | "result" />` is placed in the top banner, between game cards on the home page, and under each result. Until AdSense is configured, each slot shows a dashed placeholder with a fixed height, so the layout won't shift when real ads load.
+`<AdSlot placement="top" | "home" | "result" />` is placed in the top banner, between game cards on the home page, and under each result. Empty slots are hidden on production and preview builds. Development shows placeholders for testing.
 
 When you're approved:
 1. Set `NEXT_PUBLIC_ADSENSE_CLIENT_ID=ca-pub-…` (env var) or `adsense.clientId` in `site.config.ts`.
-2. In AdSense, create three display ad units and paste their slot ids into `site.config.ts → adsense.slots`.
+2. In AdSense, create three display ad units and set their IDs in Vercel as `NEXT_PUBLIC_ADSENSE_SLOT_TOP`, `NEXT_PUBLIC_ADSENSE_SLOT_HOME` (after game six), and `NEXT_PUBLIC_ADSENSE_SLOT_RESULT`. Redeploy to apply changes.
 3. Replace `public/ads.txt` with the line AdSense gives you.
 4. For EEA/UK visitors, turn on Google's consent message (**AdSense → Privacy & messaging**). The privacy page already mentions it.
 

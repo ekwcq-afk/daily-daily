@@ -1,18 +1,17 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import { Analytics } from "@vercel/analytics/next";
-import { Inter, Inter_Tight } from "next/font/google";
+import "@fontsource/jersey-10/latin-400.css";
+import "@fontsource/pixelify-sans/latin-700.css";
+import "@fontsource-variable/dm-sans/index.css";
 import { siteConfig } from "@config";
 import { AuthProvider } from "@/components/AuthProvider";
 import "./globals.css";
 
-const display = Inter_Tight({ subsets: ["latin"], weight: ["500", "600", "700"], variable: "--font-display-face", display: "swap" });
-const body = Inter({ subsets: ["latin"], variable: "--font-body-face", display: "swap" });
-
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: { default: `${siteConfig.name}: free daily games`, template: `%s · ${siteConfig.name}` },
-  description: "Twelve quick daily games, free and about a minute each: skill games like On the Dot, Shade, Sweet Spot and Balance, plus trivia like Who Said It, Ranked, Crowd Guess and Halfway. Every game gets a new puzzle each day.",
+  description: "Daily games for your morning coffee. Or wherever it takes you. Twelve quick daily games, free and about a minute each: skill games like On the Dot, Shade, Sweet Spot and Balance, plus trivia like Who Said It, Ranked, Crowd Guess and Halfway. Every game gets a new puzzle each day.",
   alternates: { canonical: "/" },
   applicationName: siteConfig.name,
   openGraph: { title: siteConfig.name, description: siteConfig.tagline, url: siteConfig.url, siteName: siteConfig.name, type: "website" },
@@ -23,8 +22,8 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f6f6f3" },
-    { media: "(prefers-color-scheme: dark)", color: "#0b0c10" },
+    { media: "(prefers-color-scheme: light)", color: "#fff3d8" },
+    { media: "(prefers-color-scheme: dark)", color: "#231417" },
   ],
 };
 
@@ -33,7 +32,7 @@ const themeScript = `(function(){try{var t=localStorage.getItem('${siteConfig.st
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${body.variable}`} suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         {siteConfig.adsense.clientId && (

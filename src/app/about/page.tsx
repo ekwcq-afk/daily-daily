@@ -17,7 +17,7 @@ export default function AboutPage() {
       <article className="chunky space-y-4 p-6 leading-relaxed [&_h2]:mt-6 [&_h2]:font-display [&_h2]:text-xl [&_h2]:font-semibold">
         <h1 className="font-display text-3xl font-semibold tracking-tight">About {n}</h1>
         <p>
-          {n} is a small collection of free daily games. Each one takes about a minute, there&apos;s a new puzzle for every game each day at
+          {n} is a collection of free games for the time between your first sip and your first sit. Each takes about a minute. There&apos;s a new puzzle for every game each day at
           midnight Pacific time, and everyone gets the same puzzle, so you can compare results with friends.
         </p>
 

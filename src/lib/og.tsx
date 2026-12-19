@@ -21,17 +21,17 @@ const COLORS: Record<string, [string, string]> = {
 
 /** A clean share card: game name, one line, and the site name. */
 export function ogCard({ title, line, slug }: { title: string; line: string; slug?: string }) {
-  const [a, b] = (slug && COLORS[slug]) || ["#111318", "#3b3f4a"];
+  const [a, b] = (slug && COLORS[slug]) || ["#361609", "#ff762d"];
   return new ImageResponse(
     (
-      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 72, background: "#f6f6f3", color: "#111318", fontFamily: "sans-serif" }}>
+      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 72, background: "#fff1d3", color: "#361609", fontFamily: "sans-serif" }}>
         <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
           <img src={OG_LOGO} width={64} height={64} style={{ borderRadius: 16 }} alt="" />
-          <div style={{ fontSize: 34, fontWeight: 600, color: "#6b6f7a" }}>{siteConfig.name}</div>
+          <div style={{ fontSize: 34, fontWeight: 600, color: "#743d24" }}>{siteConfig.name}</div>
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
           <div style={{ fontSize: 112, fontWeight: 700, letterSpacing: -4, lineHeight: 1 }}>{title}</div>
-          <div style={{ fontSize: 40, color: "#4b4f5a", maxWidth: 950 }}>{line}</div>
+          <div style={{ fontSize: 40, color: "#623019", maxWidth: 950 }}>{line}</div>
         </div>
         <div style={{ display: "flex", height: 14, borderRadius: 7, background: `linear-gradient(90deg, ${a}, ${b})` }} />
       </div>

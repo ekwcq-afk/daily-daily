@@ -5,13 +5,13 @@
  */
 export const siteConfig = {
   /** Brand name shown in the header, titles, share text, privacy page. */
-  name: "Daily Deal",
+  name: "Morning Glory",
   /** Short line under the logo on the home page. */
-  tagline: "Quick games. New puzzles every day.",
+  tagline: "Daily games for your morning coffee. Or wherever it takes you.",
   /** Emoji used as the logo mark and favicon-ish touches. */
-  logoEmoji: "🎲",
+  logoEmoji: "☕",
   /** Public URL (no trailing slash). Used in share text, sitemap, metadata. */
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://daily-deal.app",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://morning-glory.io",
   /** Contact email shown on the privacy page. */
   contactEmail: "play@daily-deal.app",
 
@@ -35,9 +35,9 @@ export const siteConfig = {
   adsense: {
     clientId: process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID || "ca-pub-2177659521743120",
     slots: {
-      top: "",
-      home: "",
-      result: "",
+      top: process.env.NEXT_PUBLIC_ADSENSE_SLOT_TOP || "",
+      home: process.env.NEXT_PUBLIC_ADSENSE_SLOT_HOME || "",
+      result: process.env.NEXT_PUBLIC_ADSENSE_SLOT_RESULT || "",
     } as Record<string, string>,
   },
 } as const;
