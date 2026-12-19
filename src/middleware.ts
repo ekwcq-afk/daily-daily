@@ -5,9 +5,10 @@ import { SUPABASE_ANON_KEY as key, SUPABASE_URL as url } from "@/lib/supabase/en
 /** Keeps the Supabase auth cookie fresh. No-op when Supabase isn't configured. */
 export async function middleware(request: NextRequest) {
   const host = (request.headers.get("host") ?? "").split(":")[0].toLowerCase();
-  if (host === "www.daily-deal.app") {
+  const apex = host === "www.morning-glory.io" ? "morning-glory.io" : host === "www.daily-deal.app" ? "daily-deal.app" : null;
+  if (apex) {
     const url = request.nextUrl.clone();
-    url.hostname = "daily-deal.app";
+    url.hostname = apex;
     url.protocol = "https:";
     url.port = "";
     return NextResponse.redirect(url, 308);

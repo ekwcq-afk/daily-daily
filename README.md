@@ -1,4 +1,4 @@
-# Daily Deal 🎲
+# Morning Glory ☕
 
 Wordle-style daily games under one brand, with accounts, leaderboards and friend leagues.
 
@@ -86,17 +86,17 @@ src/
 
 ### 3b. Auth URLs
 **Authentication → URL Configuration**
-- **Site URL:** your production URL, e.g. `https://daily-deal.app` (for now `http://localhost:3000` is fine)
+- **Site URL:** your production URL, e.g. `https://morning-glory.io` (for now `http://localhost:3000` is fine)
 - **Redirect URLs:** add all of these:
   - `http://localhost:3000/**`
-  - `https://daily-deal.app/**` (your Vercel URL)
+  - `https://morning-glory.io/**` (your Vercel URL)
   - `https://*-<your-vercel-team>.vercel.app/**` (so preview deployments can sign in)
 
 ### 3c. Magic-link email
 **Authentication → Emails → Templates.** In both **Magic Link** and **Confirm signup**, change the link to:
 
 ```html
-<p>Your Daily Deal sign-in code:</p>
+<p>Your Morning Glory sign-in code:</p>
 <p style="font-size:28px;font-weight:600;letter-spacing:6px">{{ .Token }}</p>
 <p>Type it on the sign-in page, or <a href="{{ .SiteURL }}/auth/callback?token_hash={{ .TokenHash }}&type=email">tap here to sign in</a>.</p>
 ```
@@ -108,14 +108,14 @@ Safari/Chrome. The link still works too, even on another device.
 > ⚠️ **Email delivery on the free tier:** Supabase's built-in email server only sends to your own team's addresses and is heavily rate-limited, so it's for testing only. Before launch, set up custom SMTP under **Authentication → Emails → SMTP Settings**. [Resend](https://resend.com) has a free tier (3,000 emails/month). It needs a domain you own (see §6). Google sign-in doesn't depend on email, so it works from day one.
 
 ### 3d. Google sign-in
-1. Go to the [Google Cloud Console](https://console.cloud.google.com/) and create a project (e.g. "Daily Deal").
+1. Go to the [Google Cloud Console](https://console.cloud.google.com/) and create a project (e.g. "Morning Glory").
 2. **Google Auth Platform → Branding** (older consoles: *APIs & Services → OAuth consent screen*):
    - App name, support email and logo.
    - **Authorized domains:** `<your-project-ref>.supabase.co` and, later, your own domain.
    - **Audience:** External. Click **Publish app**, or only test users will be able to sign in.
    - **Data access / scopes:** `openid`, `.../auth/userinfo.email`, `.../auth/userinfo.profile`. These basic scopes don't need Google verification.
 3. **Clients → Create client → Web application**:
-   - **Authorized JavaScript origins:** `http://localhost:3000`, `https://daily-deal.app`
+   - **Authorized JavaScript origins:** `http://localhost:3000`, `https://morning-glory.io`
    - **Authorized redirect URIs:** `https://<your-project-ref>.supabase.co/auth/v1/callback`. Supabase shows this exact URL on the Google provider page.
 4. Copy the **Client ID** and **Client secret** into Supabase → **Authentication → Sign In / Providers → Google**, turn it on and save.
 
@@ -133,7 +133,7 @@ Supabase pauses free projects after about a week with **no activity**. A live si
 
 1. Push this folder to a GitHub repo.
 2. Go to <https://vercel.com/new>, import the repo and keep the defaults (Framework: Next.js).
-3. Under **Environment Variables**, add everything from `.env.example`. Set `NEXT_PUBLIC_SITE_URL` to the URL Vercel gives you, e.g. `https://daily-deal.app`.
+3. Under **Environment Variables**, add everything from `.env.example`. Set `NEXT_PUBLIC_SITE_URL` to the URL Vercel gives you, e.g. `https://morning-glory.io`.
 4. Click **Deploy**. If you only learn the final URL after the first deploy, update `NEXT_PUBLIC_SITE_URL` and redeploy (**Deployments → … → Redeploy**). `NEXT_PUBLIC_*` values are baked in at build time.
 5. Add that URL to the Supabase redirect URLs (§3b) and the Google JavaScript origins (§3d).
 
@@ -143,7 +143,7 @@ Supabase pauses free projects after about a week with **no activity**. A live si
 
 ## 5. Ads (Google AdSense)
 
-Manual units only. Leave **Auto ads off**. Auto ads can cover the game controls, and the review asked for placements that do not.
+Manual units only. Leave **Auto ads off**. Auto ads can cover the game controls.
 
 | Placement | Where it renders | Env var |
 |---|---|---|
@@ -151,13 +151,13 @@ Manual units only. Leave **Auto ads off**. Auto ads can cover the game controls,
 | `home` | In the editorial section under the home page game list. | `NEXT_PUBLIC_ADSENSE_SLOT_HOME` |
 | `result` | Under the result card, only after that round is finished. | `NEXT_PUBLIC_ADSENSE_SLOT_RESULT` |
 
-The AdSense script loads on the home page and game pages only. It is not included on sign-in, account, admin, policy, or error pages. Until a slot id is set, that placement renders nothing in production (a dashed placeholder in `next dev`) and does not leave a blank box. Heights are reserved once a unit is configured, so the page does not jump when the ad paints.
+The AdSense script loads on the home page and game pages only. It is not included on sign-in, account, admin, policy, archive replays, or error pages. Until a slot id is set, that placement renders nothing in production (a dashed placeholder in `next dev`) and does not leave a blank box. Heights are reserved once a unit is configured, so the page does not jump when the ad paints.
 
-`www.daily-deal.app` 308-redirects to `https://daily-deal.app` (see `next.config.ts` and `src/middleware.ts`). Add both hosts in Vercel. The apex is the canonical host for cookies, canonical tags, and `ads.txt`.
+`www.morning-glory.io` 308-redirects to `https://morning-glory.io`, and `www.daily-deal.app` 308-redirects to `https://daily-deal.app` (see `next.config.ts` and `src/middleware.ts`). Add both hosts of whichever domain is live in Vercel. The apex is the canonical host for cookies, canonical tags, and `ads.txt`.
 
 When you're approved:
 1. Confirm `NEXT_PUBLIC_ADSENSE_CLIENT_ID` (or the fallback publisher id in `site.config.ts`) and that `public/ads.txt` is the line AdSense gives you.
-2. Create three display ad units and set the three env vars above, then redeploy. You can paste the ids into `site.config.ts` instead if you prefer them in git.
+2. Create three display ad units and set the three env vars above, then redeploy.
 3. Turn on Google's consent message (**AdSense → Privacy & messaging**) for the EEA, UK, and Switzerland before personalized ads run there. The privacy policy describes that message.
 4. Keep Auto ads off.
 

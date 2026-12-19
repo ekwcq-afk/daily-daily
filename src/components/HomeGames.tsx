@@ -8,13 +8,23 @@ import { Countdown } from "./Countdown";
 import { StatsModal } from "./StatsModal";
 import { GameIcon } from "./GameIcon";
 import { Summary } from "./Summary";
-import { ArrowIcon, CheckIcon, FlameIcon } from "./icons";
+import { ArrowIcon, CheckIcon } from "./icons";
 import { ShareTotal } from "./ShareTotal";
 
-const SECTIONS = [
-  { key: "skill", title: "Skill", blurb: "Quick tests of eye and timing" },
-  { key: "trivia", title: "Trivia", blurb: "How much do you know?" },
-] as const;
+const hints: Record<string, string> = {
+  ten: "Stop the hidden timer.",
+  shade: "Remember the color.",
+  "sweet-spot": "Hit the green.",
+  balance: "Find the tipping point.",
+  "blind-catch": "Time the catch.",
+  "size-up": "Redraw from memory.",
+  "dead-center": "Tap the exact center.",
+  "who-said-it": "Real quote or AI?",
+  ranked: "Put five things in order.",
+  "how-old": "Guess their age.",
+  "crowd-guess": "Guess the percentage.",
+  halfway: "Find the year in between.",
+};
 
 export function HomeGames() {
   const day = useDayIndex();
@@ -31,69 +41,40 @@ export function HomeGames() {
   }, [puzzle, v]);
 
   const finished = Object.values(done).filter(Boolean).length;
-  const pct = games.length ? (finished / games.length) * 100 : 0;
-
   return (
     <>
-      <button onClick={() => setStatsOpen(true)} className="chunky press mb-6 block w-full px-5 py-4 text-left">
-        <div className="flex items-center justify-between">
-          <div className="flex items-center gap-3">
-            <span className={`grid h-10 w-10 place-items-center rounded-full ${streak.current ? "bg-orange-500/10 text-orange-500" : "bg-ink/[0.05] text-muted"}`}>
-              <FlameIcon />
-            </span>
-            <div>
-              <div className="font-display text-lg font-semibold tabular-nums">{streak.current}-day streak</div>
-              <div className="text-sm text-muted">
-                {finished === games.length ? "All done today. See you tomorrow." : `${finished} of ${games.length} played today`}
-              </div>
-            </div>
-          </div>
-          <span className="text-sm font-medium text-muted">Stats</span>
-        </div>
-        <div className="mt-4 h-1.5 overflow-hidden rounded-full bg-ink/[0.06]">
-          <div className="h-full rounded-full bg-ink transition-all duration-500" style={{ width: `${pct}%` }} />
-        </div>
-      </button>
+      <div className="daily-strip">
+        <h2>Today&apos;s games</h2>
+        <button onClick={() => setStatsOpen(true)} aria-label={`View statistics, ${streak.current} day streak, ${finished} of ${games.length} played`}>
+          <img src="/brand/flame.png" alt="" width="32" height="32" />
+          {streak.current} day streak
+          <span>{finished} / {games.length} played</span>
+          <span className="meter" aria-hidden>
+            {games.map(g => <i key={g.slug} className={done[g.slug] ? "filled" : ""} />)}
+          </span>
+        </button>
+      </div>
       {finished > 0 && <ShareTotal className="mb-6" />}
-
-      {SECTIONS.map((sec, si) => {
-        const list = games.filter((g) => (g.group ?? "skill") === sec.key);
-        if (!list.length) return null;
-        return (
-          <section key={sec.key} className={si ? "mt-8" : ""}>
-            <div className="mb-3 flex items-baseline justify-between px-1">
-              <h2 className="font-display text-lg font-semibold">{sec.title}</h2>
-              <span className="text-sm text-muted">{sec.blurb}</span>
+      <div className="game-grid">
+        {games.map((g) => (
+          <Link key={g.slug} href={`/${g.slug}`} className="game-tile">
+            <GameIcon game={g} size={112} />
+            <div className="min-w-0 flex-1">
+              <h3>{g.name}</h3>
+              <div>{done[g.slug] ? <Summary text={done[g.slug]!} size="sm" /> : hints[g.slug] ?? g.tagline}</div>
             </div>
-            <div className="space-y-3">
-              {list.map((g) => (
-                  <Link key={g.slug} href={`/${g.slug}`} className="chunky press group flex items-center gap-4 px-4 py-3.5">
-                    <GameIcon game={g} size={48} />
-                    <div className="min-w-0 flex-1">
-                      <div className="font-display text-[17px] font-semibold leading-tight">{g.name}</div>
-                      <div className="mt-0.5 truncate text-sm text-muted">{done[g.slug] ? <Summary text={done[g.slug]!} size="sm" /> : g.tagline}</div>
-                    </div>
-                    {done[g.slug] ? (
-                      <span className="grid h-8 w-8 place-items-center rounded-full bg-good/15 text-good" aria-label="Played">
-                        <CheckIcon className="h-4 w-4" />
-                      </span>
-                    ) : (
-                      <span className="flex items-center gap-1 rounded-full bg-ink px-3.5 py-1.5 text-sm font-semibold text-paper transition-transform group-hover:translate-x-0.5">
-                        Play <ArrowIcon className="h-3.5 w-3.5" />
-                      </span>
-                    )}
-                  </Link>
-              ))}
-            </div>
-          </section>
-        );
-      })}
+            {done[g.slug] ? (
+              <span aria-label="Played" className="rounded-full bg-good p-1 text-onbright"><CheckIcon className="size-5" /></span>
+            ) : <span className="play-arrow" aria-hidden />}
+          </Link>
+        ))}
+      </div>
 
       <Link href="/archive" className="chunky press mt-8 flex items-center gap-4 px-4 py-3.5">
-        <span className="grid h-12 w-12 shrink-0 place-items-center rounded-[13px] bg-ink/[0.06] text-2xl" aria-hidden>🗓️</span>
+        <span className="grid h-12 w-12 shrink-0 place-items-center rounded-[13px] bg-ink/[0.06] text-2xl" aria-hidden><img src="/brand/roll.png" alt="" width="40" height="40" /></span>
         <span className="min-w-0 flex-1">
           <span className="block font-display text-[17px] font-semibold leading-tight">Archive</span>
-          <span className="mt-0.5 block truncate text-sm text-muted">Missed a day? Play every past puzzle.</span>
+          <span className="mt-0.5 block truncate text-sm text-muted">Still sitting? Try a past puzzle.</span>
         </span>
         <ArrowIcon className="h-4 w-4 text-muted" />
       </Link>

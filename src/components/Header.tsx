@@ -1,4 +1,5 @@
 "use client";
+import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { siteConfig } from "@config";
@@ -6,7 +7,7 @@ import { ThemeToggle } from "./ThemeToggle";
 import { UserMenu } from "./UserMenu";
 import { StatsCard } from "./StatsCard";
 import { useAuth } from "./AuthProvider";
-import { ChartIcon, HelpIcon, TrophyIcon } from "./icons";
+import { ChartIcon, HelpIcon } from "./icons";
 
 interface Props {
   /** Shown in the middle (game name). Omit on non-game pages. */
@@ -17,6 +18,7 @@ interface Props {
 }
 
 export function Header({ title, subtitle, onHelp, onStats }: Props) {
+  const pathname = usePathname();
   const { enabled, user } = useAuth();
   // Stats card for signed-in players: hover the logo (mouse) or tap the avatar.
   const [card, setCard] = useState<null | "logo" | "avatar">(null);
@@ -41,8 +43,8 @@ export function Header({ title, subtitle, onHelp, onStats }: Props) {
   useEffect(() => () => clearTimeout(timer.current), []);
 
   return (
-    <header className="sticky top-0 z-30 border-b border-line bg-paper/75 backdrop-blur-xl backdrop-saturate-150">
-      <div ref={wrap} className="relative mx-auto flex h-14 max-w-xl items-center gap-2 px-3">
+    <header className="sticky top-0 z-30 border-b-2 border-line bg-paper">
+      <div ref={wrap} className="relative mx-auto flex h-16 max-w-[1440px] items-center gap-2 px-3">
         {card && (
           <div
             className={`absolute top-full z-40 mt-2 ${card === "logo" ? "left-3" : "right-3"}`}
@@ -54,8 +56,8 @@ export function Header({ title, subtitle, onHelp, onStats }: Props) {
         )}
         <Link href="/" onMouseEnter={hoverOpen} onMouseLeave={hoverClose} className="flex shrink-0 items-center gap-2 font-display text-[17px] font-semibold" aria-label={`${siteConfig.name} home`}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/logo-96.png" alt="" width={28} height={28} className="h-7 w-7 rounded-lg ring-1 ring-black/5 dark:ring-white/15" />
-          <span className={title ? "hidden sm:inline" : ""}>{siteConfig.name}</span>
+          <img src="/brand/logo-96.png" alt="" width={28} height={28} className="size-11" />
+          <span className={title ? "hidden sm:inline" : "wordmark"}>{siteConfig.name}</span>
         </Link>
         <div className="min-w-0 flex-1 text-center">
           {title && (
@@ -72,7 +74,12 @@ export function Header({ title, subtitle, onHelp, onStats }: Props) {
           {onStats && (
             <button onClick={onStats} aria-label="Statistics" className="icon-btn"><ChartIcon /></button>
           )}
-          <Link href="/leaderboard" aria-label="Leaderboards" className="icon-btn"><TrophyIcon /></Link>
+          {!title && <div className="desktop-links">
+            {Object.entries({ "/": "Games", "/leaderboard": "Leaderboard", "/archive": "Archive" }).map(([href, label]) => (
+              <Link key={href} href={href} aria-current={pathname === href ? "page" : undefined}>{label}</Link>
+            ))}
+          </div>}
+          <Link href="/leaderboard" aria-label="Leaderboards" className={title ? "icon-btn" : "icon-btn md:hidden"}><img src="/brand/trophy.png" alt="" width="24" height="24" /></Link>
           {/* On a phone the theme toggle lives in the profile card (or the sign-in menu). */}
           <span className={enabled ? "hidden sm:contents" : "contents"}>
             <ThemeToggle />

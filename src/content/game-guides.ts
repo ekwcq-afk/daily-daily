@@ -22,7 +22,7 @@ export const gameGuides = {
       "On the Dot is a stopwatch you cannot see the whole way through. The day's target is a whole number of seconds from 4 to 10. You start the clock, watch it count, and then the digits hide while time keeps running. You tap Stop when you think the hidden clock has hit the target.",
       "You get three tries, and only the closest one is kept. The target is the same for every player that day, so a result like a few hundredths of a second means the same thing to a friend. Refreshing the page while a try is running spends that try. The clock is not something you can rewind.",
     ],
-    scoring: "Within 0.05 seconds is a strong score, 4 or 5 points. Within 0.25 seconds still wins, at 3 points. Between that and half a second is a close loss worth 1 point, and anything further scores 0. As on every Daily Deal game, a win is 3 or higher.",
+    scoring: "Within 0.05 seconds is a strong score, 4 or 5 points. Within 0.25 seconds still wins, at 3 points. Between that and half a second is a close loss worth 1 point, and anything further scores 0. As on every Morning Glory game, a win is 3 or higher.",
     tips: [
       "Settle on a counting rhythm before the digits hide, and keep that same rhythm after they do. Changing tempo is what makes the last seconds drift.",
       "Use the first try as a measurement. The target stays fixed all day, and the result tells you how early or late you were.",
@@ -41,7 +41,7 @@ export const gameGuides = {
       "Shade asks you to remember a color. When you choose to start, one color fills the screen for two seconds and then it is gone. You rebuild it with three sliders: hue, saturation, and brightness. There is no second look and no second submission.",
       "The percent is not how little you moved the sliders. It measures how alike the two colors look, so a small error in a sensitive part of the hue wheel can cost more than a larger move somewhere else. The color is shared by everyone that day and changes at midnight Pacific time.",
     ],
-    scoring: "90% or better is a strong score. 70% or better still wins. From 50% up to the win line is a close loss worth 1 point, and below 50% scores 0. The single attempt is the whole game, scored from 0 to 5 like the rest of Daily Deal.",
+    scoring: "90% or better is a strong score. 70% or better still wins. From 50% up to the win line is a close loss worth 1 point, and below 50% scores 0. The single attempt is the whole game, scored from 0 to 5 like the rest of Morning Glory.",
     tips: [
       "Name the color before it disappears. A phrase like \"dusty teal\" or \"warm brick\" is easier to hold than three numbers.",
       "Find the hue first. Saturation and brightness are much easier to judge once the family of the color is right.",
@@ -60,7 +60,7 @@ export const gameGuides = {
       "Sweet Spot is a stop-the-needle game. A needle swings along a bar, and you tap while it is inside the green zone. Every hit shrinks the next zone and speeds the needle up. The first miss ends that run.",
       "You get three runs against the same sequence of zones. The sequence is generated from the date, so everyone faces the same speeds. Your longest run is the one that counts. Leaving in the middle of a run submits it as it stands, so a reload is not an undo.",
     ],
-    scoring: "The score is the length of your best run. 15 hits or more is a strong score. 10 or more still wins, the 3-point line used across Daily Deal. A run of 5 to 9 is a close loss worth 1 point, and a shorter run scores 0.",
+    scoring: "The score is the length of your best run. 15 hits or more is a strong score. 10 or more still wins, the 3-point line used across Morning Glory. A run of 5 to 9 is a close loss worth 1 point, and a shorter run scores 0.",
     tips: [
       "Watch one full swing before the first tap so you know today's starting speed.",
       "Tap as the needle enters the zone. On the later hits the zone is too small to wait until it looks centered.",

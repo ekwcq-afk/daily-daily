@@ -5,14 +5,14 @@
  */
 export const siteConfig = {
   /** Brand name shown in the header, titles, share text, privacy page. */
-  name: "Daily Deal",
+  name: "Morning Glory",
   /** Short line under the logo on the home page. */
-  tagline: "Quick games. New puzzles every day.",
+  tagline: "Daily games for your morning coffee. Or wherever it takes you.",
   /** Emoji used as the logo mark and favicon-ish touches. */
-  logoEmoji: "🎲",
+  logoEmoji: "☕",
   /**
    * Public URL (no trailing slash). Used in share text, sitemap, metadata.
-   * www.daily-deal.app is folded onto the apex so canonicals and cookies share one host.
+   * www hosts are folded onto the apex so canonicals and cookies share one host.
    */
   url: canonicalSiteUrl(),
   /** Contact email shown on the privacy page. */
@@ -32,8 +32,7 @@ export const siteConfig = {
   /**
    * Google AdSense. The publisher id is public (it appears in every ad request).
    * Slot ids stay empty until the site is approved. Empty slots render nothing
-   * in production, so there is no blank box. Set the env vars and redeploy,
-   * or replace the fallback strings below.
+   * in production, so there is no blank box. Set the env vars and redeploy.
    *
    *   top    — inside the written guide under a game, never over the controls
    *   home   — in the editorial section under the home page game list
@@ -52,14 +51,17 @@ export const siteConfig = {
   },
 } as const;
 
-/** Apex host for the production domain. Other hosts (localhost, previews) are left alone. */
+const apexHosts = new Set(["morning-glory.io", "daily-deal.app"]);
+
+/** Apex host for the production domains. Other hosts (localhost, previews) are left alone. */
 function canonicalSiteUrl() {
-  const fallback = "https://daily-deal.app";
+  const fallback = "https://morning-glory.io";
   const raw = process.env.NEXT_PUBLIC_SITE_URL?.trim() || fallback;
   try {
     const url = new URL(raw);
-    if (url.hostname === "www.daily-deal.app") {
-      url.hostname = "daily-deal.app";
+    const host = url.hostname.replace(/^www\./, "");
+    if (apexHosts.has(host)) {
+      url.hostname = host;
       url.protocol = "https:";
     }
     return url.origin;

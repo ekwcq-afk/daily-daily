@@ -1,13 +1,12 @@
 import type { Metadata, Viewport } from "next";
 import { Analytics } from "@vercel/analytics/next";
-import { Inter, Inter_Tight } from "next/font/google";
+import "@fontsource/jersey-10/latin-400.css";
+import "@fontsource/pixelify-sans/latin-700.css";
+import "@fontsource-variable/dm-sans/index.css";
 import { siteConfig } from "@config";
 import { AuthProvider } from "@/components/AuthProvider";
 import { homeDescription } from "@/lib/seo";
 import "./globals.css";
-
-const display = Inter_Tight({ subsets: ["latin"], weight: ["500", "600", "700"], variable: "--font-display-face", display: "swap" });
-const body = Inter({ subsets: ["latin"], variable: "--font-body-face", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -22,8 +21,8 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f6f6f3" },
-    { media: "(prefers-color-scheme: dark)", color: "#0b0c10" },
+    { media: "(prefers-color-scheme: light)", color: "#fff3d8" },
+    { media: "(prefers-color-scheme: dark)", color: "#231417" },
   ],
 };
 
@@ -32,7 +31,7 @@ const themeScript = `(function(){try{var t=localStorage.getItem('${siteConfig.st
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${body.variable}`} suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         {siteConfig.adsense.clientId && <meta name="google-adsense-account" content={siteConfig.adsense.clientId} />}

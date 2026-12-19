@@ -23,7 +23,7 @@ export default function AboutPage() {
       <article className="chunky space-y-4 p-6 text-[15px] leading-relaxed">
         <h1 className="font-display text-3xl font-semibold tracking-tight">About {n}</h1>
         <p>
-          {n} is an independent site of {games.length} free browser games. Each one takes about a minute. There is no download, no account required to play, and nothing to buy. The games are the product. The pages around them explain how they work.
+          {n} is a collection of free games for the time between your first sip and your first sit. Each one takes about a minute. There is no download, no account required to play, and nothing to buy.
         </p>
         <p>
           A new puzzle for every game arrives at midnight Pacific time. Puzzle number 1 was {formatSiteDate(siteConfig.launchDate)}. Everyone who plays on a given date gets the same puzzle, which is the point: you can compare a result with a friend without first explaining a different board.

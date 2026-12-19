@@ -8,6 +8,12 @@ const nextConfig: NextConfig = {
       {
         // One host for cookies, canonicals, and ads.txt. Applies to every path, including files the middleware matcher skips.
         source: "/:path*",
+        has: [{ type: "host", value: "www.morning-glory.io" }],
+        destination: "https://morning-glory.io/:path*",
+        permanent: true,
+      },
+      {
+        source: "/:path*",
         has: [{ type: "host", value: "www.daily-deal.app" }],
         destination: "https://daily-deal.app/:path*",
         permanent: true,

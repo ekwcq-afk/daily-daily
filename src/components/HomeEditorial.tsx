@@ -11,9 +11,9 @@ export function HomeEditorial() {
   const skill = games.filter((g) => (g.group ?? "skill") === "skill");
   const trivia = games.filter((g) => g.group === "trivia");
   return (
-    <section className="mt-12 border-t border-line pt-10">
+    <section className="mx-auto mt-12 max-w-2xl border-t border-line pt-10">
       <article className="chunky space-y-4 p-5 text-[15px] leading-relaxed sm:p-6">
-        <h2 className="font-display text-xl font-semibold tracking-tight">What Daily Deal is</h2>
+        <h2 className="font-display text-xl font-semibold tracking-tight">What {siteConfig.name} is</h2>
         <p>
           {siteConfig.name} is a set of {games.length} short browser games. Each one is built to be finished in about a minute, compared with a friend, and left until tomorrow. You play on the game's own page, and the puzzle for the day is the same for every visitor.
         </p>

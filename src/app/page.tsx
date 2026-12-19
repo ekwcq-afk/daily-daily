@@ -5,7 +5,6 @@ import { Footer } from "@/components/Footer";
 import { HomeGames } from "@/components/HomeGames";
 import { HomeEditorial } from "@/components/HomeEditorial";
 import { AdSenseScript } from "@/components/AdSenseScript";
-import { TodayLabel } from "@/components/TodayLabel";
 import { games } from "@/games/registry";
 import { homeDescription } from "@/lib/seo";
 
@@ -20,15 +19,15 @@ export default function Home() {
     <>
       <AdSenseScript />
       <Header />
-      <main className="mx-auto max-w-xl px-4 pt-4">
-        <section className="mb-8">
-          <TodayLabel />
-          <h1 className="mt-1 font-display text-4xl font-semibold tracking-tight sm:text-5xl">Today&apos;s games</h1>
-          <p className="mt-2 text-muted">{siteConfig.tagline}</p>
-          <p className="mt-2 max-w-md text-sm leading-relaxed text-muted">
-            {games.length} free games. One new puzzle each, at midnight Pacific. Everyone plays the same one.
-          </p>
-        </section>
+      <section className="sunrise">
+        <div className="morning-copy">
+          <h1>{siteConfig.name}</h1>
+          <p>Daily games for your morning coffee.<br />Or wherever it takes you.</p>
+        </div>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/brand/sunrise.webp" alt="A smiling coffee mug perched on a tiny porcelain throne at sunrise" width="1600" height="922" fetchPriority="high" />
+      </section>
+      <main className="arcade">
         <HomeGames />
         <HomeEditorial />
       </main>

@@ -12,8 +12,8 @@ type Placement = keyof typeof siteConfig.adsense.slots;
 
 /** Reserved height so a filled unit does not shove the page down after paint. */
 const reserved: Record<Placement, { className: string; minHeight: number }> = {
-  top: { className: "min-h-[90px]", minHeight: 90 },
-  home: { className: "min-h-[120px]", minHeight: 120 },
+  top: { className: "min-h-[60px] sm:min-h-[90px]", minHeight: 90 },
+  home: { className: "min-h-[250px] md:min-h-[120px]", minHeight: 120 },
   result: { className: "min-h-[250px]", minHeight: 250 },
 };
 
@@ -49,11 +49,11 @@ export function AdSlot({ placement, className = "" }: { placement: Placement; cl
   }
 
   return (
-    <aside aria-label="Advertisement" className={className}>
-      <p className="mb-1.5 text-center text-[10px] font-medium uppercase tracking-[0.14em] text-muted">Advertisement</p>
+    <aside aria-label="Advertisement" className={`w-full min-w-0 ${className}`}>
+      <p className="mb-2 text-center text-xs text-muted">Advertisement</p>
       <div className={box.className}>
         <ins
-          className="adsbygoogle"
+          className="adsbygoogle block"
           style={{ display: "block", minHeight: box.minHeight }}
           data-ad-client={clientId}
           data-ad-slot={slot}

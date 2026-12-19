@@ -9,7 +9,7 @@ export function formatSiteDate(iso: string) {
 
 /** Default description for the home page and any public page that does not set its own. */
 export const homeDescription =
-  "Twelve free browser games, one new puzzle each at midnight Pacific time. Everyone plays the same puzzle. No download and no account required.";
+  "Morning Glory is twelve free browser games, one new puzzle each at midnight Pacific time. Everyone plays the same puzzle. No download and no account required.";
 
 /** Title, description, canonical, and social tags for one public page. */
 export function pageMeta({ title, description, path }: { title: string; description: string; path: string }): Metadata {

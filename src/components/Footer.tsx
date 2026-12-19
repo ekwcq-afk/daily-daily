@@ -20,7 +20,7 @@ export function Footer() {
           <Link key={href} href={href} className="hover:text-ink">{label}</Link>
         ))}
       </nav>
-      © {new Date().getFullYear()} {siteConfig.name}. Free daily games, just for fun.
+      © {new Date().getFullYear()} {siteConfig.name}. Wash your hands.
     </footer>
   );
 }

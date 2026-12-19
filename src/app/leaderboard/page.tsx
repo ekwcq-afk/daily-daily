@@ -5,11 +5,12 @@ import { BoardView, parseBoardParams } from "@/components/BoardView";
 import { getBoard } from "@/lib/leaderboard";
 import { getUser } from "@/lib/supabase/server";
 import { getAdminSupabase } from "@/lib/supabase/admin";
+import { siteConfig } from "@config";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
   title: "Leaderboards",
-  description: "Today's scores and all-time boards for each Daily Deal game. Every finished game is worth 0 to 5 points, and a win is 3 or higher.",
+  description: `Today's scores and all-time boards for each ${siteConfig.name} game. Every finished game is worth 0 to 5 points, and a win is 3 or higher.`,
   path: "/leaderboard",
 });
 export const dynamic = "force-dynamic";

@@ -41,7 +41,7 @@ const faq = [
 
 export const metadata: Metadata = pageMeta({
   title: "How to play",
-  description: "Rules, scoring, and tips for all twelve Daily Deal games, from On the Dot and Shade to Who Said It, Ranked, and Halfway.",
+  description: `Rules, scoring, and tips for all twelve ${siteConfig.name} games, from On the Dot and Shade to Who Said It, Ranked, and Halfway.`,
   path: "/guide",
 });
 
