@@ -4,7 +4,7 @@ export const blindCatch: GameMeta = {
   slug: "blind-catch",
   name: "Blind Catch",
   emoji: "🎯",
-  tagline: "The ball rolls behind a wall. Tap when it reaches the flag.",
+  tagline: "Time the catch.",
   gradient: "from-red-400 via-rose-500 to-pink-500",
   howToPlay: [
     "Tap to roll the ball. It disappears behind the wall.",

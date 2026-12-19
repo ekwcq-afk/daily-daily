@@ -4,7 +4,7 @@ export const balance: GameMeta = {
   slug: "balance",
   name: "Balance",
   emoji: "⚖️",
-  tagline: "Find the exact point where the sculpture balances.",
+  tagline: "Find the tipping point.",
   gradient: "from-amber-300 via-orange-400 to-rose-400",
   howToPlay: [
     "Each day there's a new hanging sculpture. Tap below it where you think it balances.",

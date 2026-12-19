@@ -5,15 +5,13 @@
  */
 export const siteConfig = {
   /** Brand name shown in the header, titles, share text, privacy page. */
-  name: "Daily Deal",
+  name: "Morning Glory",
   /** Short line under the logo on the home page. */
-  tagline: "Quick games. New puzzles every day.",
-  /** Emoji used as the logo mark and favicon-ish touches. */
-  logoEmoji: "🎲",
+  tagline: "Daily games for your morning coffee. Or wherever it takes you.",
   /** Public URL (no trailing slash). Used in share text, sitemap, metadata. */
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://daily-deal.app",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://morning-glory.io",
   /** Contact email shown on the privacy page. */
-  contactEmail: "play@daily-deal.app",
+  contactEmail: "play@morning-glory.io",
 
   /** Puzzle #1 is this date (YYYY-MM-DD, in `timeZone`). */
   launchDate: "2026-12-01",

@@ -4,7 +4,7 @@ export const halfway: GameMeta = {
   slug: "halfway",
   name: "Halfway",
   emoji: "⏳",
-  tagline: "Which year is exactly halfway between two events?",
+  tagline: "Find the midpoint.",
   gradient: "from-amber-300 via-orange-400 to-rose-500",
   howToPlay: [
     "Each day you get two famous events, without their years.",

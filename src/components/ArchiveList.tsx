@@ -33,7 +33,7 @@ export function ArchiveList({ days }: { days: ArchiveDay[] }) {
         return (
           <li key={d.date} id={`d${d.puzzle}`} className="chunky scroll-mt-20 p-4">
             <div className="mb-3 flex items-baseline justify-between gap-3">
-              <span className="font-display font-semibold">{shortDate(d.date)}</span>
+              <span className="font-semibold">{shortDate(d.date)}</span>
               <span className="text-xs tabular-nums text-muted">
                 #{d.puzzle}
                 {finished > 0 && ` · ${finished}/${d.slugs.length} played`}

@@ -4,7 +4,7 @@ export const sweetSpot: GameMeta = {
   slug: "sweet-spot",
   name: "Sweet Spot",
   emoji: "🟢",
-  tagline: "Stop the needle in the green. It gets faster every hit.",
+  tagline: "Hit the green.",
   gradient: "from-lime-300 via-emerald-400 to-teal-500",
   howToPlay: [
     "Tap to stop the swinging needle inside the green zone.",

@@ -16,7 +16,7 @@ export function ShareButton({ text, label = "Share result", className = "" }: { 
     if (r !== "shared") setTimeout(() => setNote(null), 2000);
   }
   return (
-    <button onClick={go} className={`press inline-flex items-center gap-2 rounded-2xl bg-ink px-6 py-3 font-display text-base font-semibold text-paper ${className}`}>
+    <button onClick={go} className={`press btn-accent inline-flex items-center gap-2 rounded-xl px-6 py-3 font-display text-base ${className}`}>
       {note ?? (<><ShareIcon /> {label}</>)}
     </button>
   );

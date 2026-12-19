@@ -4,7 +4,7 @@ export const ten: GameMeta = {
   slug: "ten",
   name: "On the Dot",
   emoji: "⏱️",
-  tagline: "Stop a hidden timer on the exact second.",
+  tagline: "Stop the hidden timer.",
   gradient: "from-amber-400 via-orange-500 to-rose-500",
   howToPlay: [
     "Each day has a new target between 4 and 10 seconds.",

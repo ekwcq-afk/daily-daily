@@ -4,7 +4,7 @@ export const sizeUp: GameMeta = {
   slug: "size-up",
   name: "Size Up",
   emoji: "📏",
-  tagline: "A shape flashes for 2 seconds. Redraw it at the same size.",
+  tagline: "Redraw from memory.",
   gradient: "from-sky-400 via-blue-500 to-indigo-500",
   howToPlay: [
     "Three shapes a day. Each one flashes for 2 seconds, once.",

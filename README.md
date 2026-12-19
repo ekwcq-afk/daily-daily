@@ -1,4 +1,4 @@
-# Daily Deal 🎲
+# Morning Glory ☕
 
 Wordle-style daily games under one brand, with accounts, leaderboards and friend leagues.
 
@@ -86,17 +86,17 @@ src/
 
 ### 3b. Auth URLs
 **Authentication → URL Configuration**
-- **Site URL:** your production URL, e.g. `https://daily-deal.app` (for now `http://localhost:3000` is fine)
+- **Site URL:** your production URL, e.g. `https://morning-glory.io` (for now `http://localhost:3000` is fine)
 - **Redirect URLs:** add all of these:
   - `http://localhost:3000/**`
-  - `https://daily-deal.app/**` (your Vercel URL)
+  - `https://morning-glory.io/**` (your Vercel URL)
   - `https://*-<your-vercel-team>.vercel.app/**` (so preview deployments can sign in)
 
 ### 3c. Magic-link email
 **Authentication → Emails → Templates.** In both **Magic Link** and **Confirm signup**, change the link to:
 
 ```html
-<p>Your Daily Deal sign-in code:</p>
+<p>Your Morning Glory sign-in code:</p>
 <p style="font-size:28px;font-weight:600;letter-spacing:6px">{{ .Token }}</p>
 <p>Type it on the sign-in page, or <a href="{{ .SiteURL }}/auth/callback?token_hash={{ .TokenHash }}&type=email">tap here to sign in</a>.</p>
 ```
@@ -108,14 +108,14 @@ Safari/Chrome. The link still works too, even on another device.
 > ⚠️ **Email delivery on the free tier:** Supabase's built-in email server only sends to your own team's addresses and is heavily rate-limited, so it's for testing only. Before launch, set up custom SMTP under **Authentication → Emails → SMTP Settings**. [Resend](https://resend.com) has a free tier (3,000 emails/month). It needs a domain you own (see §6). Google sign-in doesn't depend on email, so it works from day one.
 
 ### 3d. Google sign-in
-1. Go to the [Google Cloud Console](https://console.cloud.google.com/) and create a project (e.g. "Daily Deal").
+1. Go to the [Google Cloud Console](https://console.cloud.google.com/) and create a project (e.g. "Morning Glory").
 2. **Google Auth Platform → Branding** (older consoles: *APIs & Services → OAuth consent screen*):
    - App name, support email and logo.
    - **Authorized domains:** `<your-project-ref>.supabase.co` and, later, your own domain.
    - **Audience:** External. Click **Publish app**, or only test users will be able to sign in.
    - **Data access / scopes:** `openid`, `.../auth/userinfo.email`, `.../auth/userinfo.profile`. These basic scopes don't need Google verification.
 3. **Clients → Create client → Web application**:
-   - **Authorized JavaScript origins:** `http://localhost:3000`, `https://daily-deal.app`
+   - **Authorized JavaScript origins:** `http://localhost:3000`, `https://morning-glory.io`
    - **Authorized redirect URIs:** `https://<your-project-ref>.supabase.co/auth/v1/callback`. Supabase shows this exact URL on the Google provider page.
 4. Copy the **Client ID** and **Client secret** into Supabase → **Authentication → Sign In / Providers → Google**, turn it on and save.
 
@@ -133,7 +133,7 @@ Supabase pauses free projects after about a week with **no activity**. A live si
 
 1. Push this folder to a GitHub repo.
 2. Go to <https://vercel.com/new>, import the repo and keep the defaults (Framework: Next.js).
-3. Under **Environment Variables**, add everything from `.env.example`. Set `NEXT_PUBLIC_SITE_URL` to the URL Vercel gives you, e.g. `https://daily-deal.app`.
+3. Under **Environment Variables**, add everything from `.env.example`. Set `NEXT_PUBLIC_SITE_URL` to the URL Vercel gives you, e.g. `https://morning-glory.io`.
 4. Click **Deploy**. If you only learn the final URL after the first deploy, update `NEXT_PUBLIC_SITE_URL` and redeploy (**Deployments → … → Redeploy**). `NEXT_PUBLIC_*` values are baked in at build time.
 5. Add that URL to the Supabase redirect URLs (§3b) and the Google JavaScript origins (§3d).
 
@@ -156,13 +156,13 @@ When you're approved:
 ## 6. Custom domain (later)
 
 1. **Buy the domain** (Cloudflare, Namecheap, Porkbun, …).
-2. **Vercel → Project → Settings → Domains → Add** `dailydeal.com` and `www.dailydeal.com`. Vercel shows the DNS records to create: usually an `A` record for the apex and a `CNAME` for `www`. Add them at your registrar. HTTPS is set up automatically within minutes.
+2. **Vercel → Project → Settings → Domains → Add** `morning-glory.io` and `www.morning-glory.io`. Vercel shows the DNS records to create: usually an `A` record for the apex and a `CNAME` for `www`. Add them at your registrar. HTTPS is set up automatically within minutes.
 3. Update everything that stores your URL:
-   - Vercel env: `NEXT_PUBLIC_SITE_URL=https://dailydeal.com`, then **Redeploy**
-   - Supabase → Auth → URL Configuration: **Site URL** = new domain, and add `https://dailydeal.com/**` to Redirect URLs
-   - Google Cloud → Branding: add `dailydeal.com` to **Authorized domains**; Clients → add `https://dailydeal.com` to **JavaScript origins**
+   - Vercel env: `NEXT_PUBLIC_SITE_URL=https://morning-glory.io`, then **Redeploy**
+   - Supabase → Auth → URL Configuration: **Site URL** = new domain, and add `https://morning-glory.io/**` to Redirect URLs
+   - Google Cloud → Branding: add `morning-glory.io` to **Authorized domains**; Clients → add `https://morning-glory.io` to **JavaScript origins**
    - AdSense: add the site and update `ads.txt`
-4. **Email:** verify the domain in Resend (it gives you DNS records). Then put the SMTP details into Supabase (§3c) and send from something like `play@dailydeal.com`.
+4. **Email:** verify the domain in Resend (it gives you DNS records). Then put the SMTP details into Supabase (§3c) and send from something like `play@morning-glory.io`.
 5. *(Optional, paid)* Supabase's **custom auth domain** add-on makes the Google consent screen show your domain instead of `xyz.supabase.co`.
 
 ---
@@ -237,7 +237,7 @@ No database migration is needed, because all content lives in the generic `conte
 
 ## 9. Renaming the brand
 
-Edit `site.config.ts` (`name`, `tagline`, `logoEmoji`, `contactEmail`). Leave `storagePrefix` unchanged, or every guest loses their stats and streaks.
+Edit `site.config.ts` (`name`, `tagline`, `contactEmail`). Leave `storagePrefix` unchanged, or every guest loses their stats and streaks.
 
 If you change `timeZone`, also change `'America/Los_Angeles'` in the `user_game_stats` view in the SQL migration.
 

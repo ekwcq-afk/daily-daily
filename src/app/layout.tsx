@@ -1,13 +1,12 @@
 import type { Metadata, Viewport } from "next";
-import Script from "next/script";
 import { Analytics } from "@vercel/analytics/next";
-import { Inter, Inter_Tight } from "next/font/google";
+import { Nunito, Pixelify_Sans } from "next/font/google";
 import { siteConfig } from "@config";
 import { AuthProvider } from "@/components/AuthProvider";
 import "./globals.css";
 
-const display = Inter_Tight({ subsets: ["latin"], weight: ["500", "600", "700"], variable: "--font-display-face", display: "swap" });
-const body = Inter({ subsets: ["latin"], variable: "--font-body-face", display: "swap" });
+const display = Pixelify_Sans({ subsets: ["latin"], weight: ["500", "600", "700"], variable: "--font-display-face", display: "swap" });
+const body = Nunito({ subsets: ["latin"], variable: "--font-body-face", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -23,8 +22,8 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f6f6f3" },
-    { media: "(prefers-color-scheme: dark)", color: "#0b0c10" },
+    { media: "(prefers-color-scheme: light)", color: "#f6efe0" },
+    { media: "(prefers-color-scheme: dark)", color: "#1b120e" },
   ],
 };
 
@@ -35,7 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${display.variable} ${body.variable}`} suppressHydrationWarning>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} suppressHydrationWarning />
         {siteConfig.adsense.clientId && (
           <>
             <meta name="google-adsense-account" content={siteConfig.adsense.clientId} />

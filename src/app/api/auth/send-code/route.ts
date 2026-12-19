@@ -46,13 +46,13 @@ export async function POST(req: Request) {
   const code = data.properties.email_otp;
   const link = `${siteConfig.url}/auth/callback?token_hash=${encodeURIComponent(data.properties.hashed_token)}&type=email&next=${encodeURIComponent(next)}`;
 
-  const html = `<div style="font-family:-apple-system,Segoe UI,Roboto,sans-serif;max-width:420px;margin:0 auto;padding:24px;color:#111318">
+  const html = `<div style="font-family:Georgia,serif;max-width:420px;margin:0 auto;padding:24px;color:#2c1a12;background:#f6efe0">
   <h2 style="margin:0 0 8px;font-size:22px">Sign in to ${esc(siteConfig.name)}</h2>
-  <p style="margin:0 0 12px;color:#6b6f7a">Your sign-in code:</p>
+  <p style="margin:0 0 12px;color:#7a5644">Your sign-in code:</p>
   <p style="margin:0 0 20px;font-size:32px;font-weight:700;letter-spacing:8px">${esc(code)}</p>
-  <p style="margin:0 0 20px;color:#6b6f7a">Type it on the sign-in page, or tap the button. Both work once and expire in an hour.</p>
-  <a href="${esc(link)}" style="display:inline-block;background:#111318;color:#fff;text-decoration:none;padding:12px 20px;border-radius:12px;font-weight:600">Sign in</a>
-  <p style="margin:20px 0 0;font-size:13px;color:#6b6f7a">Didn't ask for this? You can ignore this email.</p>
+  <p style="margin:0 0 20px;color:#7a5644">Type it on the sign-in page, or tap the button. Both work once and expire in an hour.</p>
+  <a href="${esc(link)}" style="display:inline-block;background:#e86a1a;color:#fff8ef;text-decoration:none;padding:12px 20px;border-radius:10px;font-weight:700;border:2px solid #2c1a12">Sign in</a>
+  <p style="margin:20px 0 0;font-size:13px;color:#7a5644">Didn't ask for this? You can ignore this email.</p>
 </div>`;
 
   const res = await fetch("https://api.resend.com/emails", {

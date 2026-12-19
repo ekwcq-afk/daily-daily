@@ -6,7 +6,7 @@ import { getBoard } from "@/lib/leaderboard";
 import { getUser } from "@/lib/supabase/server";
 import { getAdminSupabase } from "@/lib/supabase/admin";
 
-export const metadata: Metadata = { alternates: { canonical: "/leaderboard" }, title: "Leaderboards" };
+export const metadata: Metadata = { alternates: { canonical: "/leaderboard" }, title: "Leaderboard" };
 export const dynamic = "force-dynamic";
 
 export default async function LeaderboardPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
@@ -26,7 +26,7 @@ export default async function LeaderboardPage({ searchParams }: { searchParams: 
   return (
     <Page>
       <div className="mb-5 flex items-end justify-between gap-3">
-        <h1 className="font-display text-3xl font-semibold tracking-tight">Leaderboards</h1>
+        <h1 className="font-display text-3xl font-bold tracking-tight">Leaderboard</h1>
       </div>
       {failure ? (
         <div className="chunky p-6 text-center text-sm">
