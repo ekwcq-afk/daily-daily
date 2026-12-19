@@ -5,7 +5,6 @@ import { Page, SetupNotice } from "@/components/Page";
 import { ProfileView } from "@/components/ProfileView";
 import { getAdminSupabase } from "@/lib/supabase/admin";
 import { getProfileStats, type PublicProfile } from "@/lib/leaderboard";
-import { allSlugs } from "@/games/registry";
 
 export const dynamic = "force-dynamic";
 
@@ -25,7 +24,7 @@ export default async function PublicProfilePage({ params }: { params: Promise<{ 
   if (!getAdminSupabase()) return <Page><SetupNotice /></Page>;
   const profile = await load((await params).username);
   if (!profile) notFound();
-  const stats = await getProfileStats(profile.id, allSlugs);
+  const stats = await getProfileStats(profile.id);
   return (
     <Page>
       <ProfileView profile={profile} stats={stats} />

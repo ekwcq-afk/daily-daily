@@ -38,13 +38,12 @@ export default function AboutPage() {
 
         <h2>Streaks and stats</h2>
         <p>
-          Your stats and streaks are saved on your device. Sign in to keep them across devices and appear on the leaderboards. Streaks count the days you play, so a hard puzzle never breaks one.
+          Your stats and streaks are saved on your device. Sign in to keep them across devices and appear on the leaderboards. Finish any one daily game to keep your streak, win or lose. Everything after that is a bonus.
         </p>
 
         <h2>Where the content comes from</h2>
         <p>
-          Real quotes are taken from Wikiquote with their sources; the fakes are written by AI and never attributed to real people. Ranked uses facts
-          from Wikidata, and every answer links to its source. If you spot a mistake, let us know and we&apos;ll correct it.
+          Real quotes are taken from Wikiquote with their sources; the fakes are written by AI and never attributed to real people. If you spot a mistake, let us know and we&apos;ll correct it.
         </p>
 
         <h2>Contact</h2>

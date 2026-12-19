@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { Fragment, useEffect, useState } from "react";
+import { productionUrl } from "@config";
 import { games, allSlugs } from "@/games/registry";
 import { combinedStreak, getDayFor } from "@/lib/stats";
 import { useDayIndex, useStorageVersion } from "@/lib/hooks";
@@ -9,6 +10,7 @@ import { Countdown } from "./Countdown";
 import { StatsModal } from "./StatsModal";
 import { GameIcon } from "./GameIcon";
 import { Summary } from "./Summary";
+import { ShareButton } from "./ShareButton";
 import { ShareTotal } from "./ShareTotal";
 
 export function HomeGames() {
@@ -22,7 +24,7 @@ export function HomeGames() {
   useEffect(() => {
     if (puzzle === null) return;
     setDone(Object.fromEntries(allSlugs.map((s) => [s, getDayFor(s, puzzle)?.result?.summary ?? null])));
-    setStreak(combinedStreak(allSlugs, puzzle));
+    setStreak(combinedStreak(puzzle));
   }, [puzzle, v]);
 
   const finished = Object.values(done).filter(Boolean).length;
@@ -30,26 +32,38 @@ export function HomeGames() {
   return (
     <>
       <div className="mb-5 flex flex-col gap-3 border-b-[3px] border-ink pb-4 sm:flex-row sm:items-center sm:justify-between">
-        <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">Today&apos;s games</h2>
-        <button onClick={() => setStatsOpen(true)} className="flex flex-wrap items-center gap-3 text-left">
-          <span className="flex items-center gap-2 font-display text-lg font-semibold tabular-nums">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/brand/flame.png" alt="" width={28} height={28} className="pixel h-7 w-7" />
-            {streak.current} day streak
-          </span>
-          <span className="hidden h-6 w-px bg-ink/30 sm:block" aria-hidden />
-          <span className="flex items-center gap-2 text-sm font-semibold tabular-nums text-muted">
-            {finished} / {games.length} played
-            <span className="flex gap-1" aria-hidden>
-              {games.map((g) => (
-                <span
-                  key={g.slug}
-                  className={`h-3.5 w-3.5 border-2 border-ink ${done[g.slug] ? "bg-accent" : "bg-card"}`}
-                />
-              ))}
+        <div>
+          <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">Today&apos;s games</h2>
+          <p className="mt-1 text-sm font-semibold text-muted">
+            {finished ? "Streak safe. Seconds, anyone?" : "Finish any one to keep your streak."}
+          </p>
+        </div>
+        <div className="flex flex-wrap items-center gap-3">
+          <button
+            onClick={() => setStatsOpen(true)}
+            className="flex flex-wrap items-center gap-3 text-left"
+            aria-label={`View statistics, ${streak.current} day streak, ${finished} of ${games.length} played`}
+          >
+            <span className="flex items-center gap-2 font-display text-lg font-semibold tabular-nums">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/brand/flame.png" alt="" width={28} height={28} className="pixel h-7 w-7" />
+              {streak.current} day streak
             </span>
-          </span>
-        </button>
+            <span className="hidden h-6 w-px bg-ink/30 sm:block" aria-hidden />
+            <span className="flex items-center gap-2 text-sm font-semibold tabular-nums text-muted">
+              {finished} / {games.length} played
+              <span className="flex gap-1" aria-hidden>
+                {games.map((g) => (
+                  <span
+                    key={g.slug}
+                    className={`h-3.5 w-3.5 border-2 border-ink ${done[g.slug] ? "bg-accent" : "bg-card"}`}
+                  />
+                ))}
+              </span>
+            </span>
+          </button>
+          <ShareButton text={productionUrl + "/?ref=share"} linkOnly label="Share" className="!px-4 !py-2 text-sm" />
+        </div>
       </div>
       {finished > 0 && <ShareTotal className="mb-6" />}
 

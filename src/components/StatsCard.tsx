@@ -32,7 +32,7 @@ export function StatsCard({ onClose }: { onClose: () => void }) {
     const history = getHistory();
     const totals = allSlugs.map(getStats).reduce((a, s) => ({ played: a.played + s.played, wins: a.wins + s.wins }), { played: 0, wins: 0 });
     setData({
-      streak: combinedStreak(allSlugs, puzzle),
+      streak: combinedStreak(puzzle),
       today: Object.fromEntries(allSlugs.map((s) => [s, !!getDayFor(s, puzzle)?.result])),
       // Up to 7 days, never before puzzle #1 (launch day).
       week: Array.from({ length: 7 }, (_, i) => puzzle - 6 + i)
@@ -89,9 +89,9 @@ export function StatsCard({ onClose }: { onClose: () => void }) {
       <div>
         <div className="mb-2 flex items-baseline justify-between text-xs">
           <span className="font-medium text-muted">Today</span>
-          <span className="tabular-nums text-muted">{doneToday} of {games.length} played</span>
+          <span className="tabular-nums text-muted">{doneToday} played</span>
         </div>
-        <div className="grid grid-cols-6 gap-1.5">
+        <div className="grid grid-cols-9 gap-1.5">
           {games.map((g) => (
             <Link key={g.slug} href={`/${g.slug}`} onClick={onClose} title={g.name} aria-label={`${g.name}${data.today[g.slug] ? ", played" : ""}`} className={`relative transition ${data.today[g.slug] ? "" : "opacity-35 grayscale hover:opacity-80 hover:grayscale-0"}`}>
               <GameIcon game={g} size={28} />
@@ -107,7 +107,7 @@ export function StatsCard({ onClose }: { onClose: () => void }) {
           {data.week.map((d) => (
             <div key={d.puzzle} className="flex max-w-10 flex-1 flex-col items-center gap-1">
               <div className="flex h-12 w-full items-end overflow-hidden rounded-md bg-ink/[0.05]">
-                <div className={`w-full rounded-md ${d.n === games.length ? "bg-good" : "bg-ink/30"}`} style={{ height: `${(d.n / games.length) * 100}%` }} />
+                <div className={`w-full rounded-md ${d.n > 0 ? "bg-good" : "bg-ink/30"}`} style={{ height: `${(d.n / games.length) * 100}%` }} />
               </div>
               <span className={`text-[10px] tabular-nums ${d.puzzle === puzzle ? "font-semibold" : "text-muted"}`}>{dayLabel(d.puzzle)}</span>
             </div>

@@ -262,12 +262,12 @@ export function GameShell({ slug, archiveDate }: { slug: string; archiveDate?: s
             )}
             <div className="border-t border-line pt-4">
               {upNext && upNext.length === 0 ? (
-                <p className="text-sm font-medium">All {games.length} done today. Your daily streak is safe. 🔥</p>
+                <p className="text-sm font-medium">You played the whole menu. See you tomorrow!</p>
               ) : (
                 <>
                   <div className="mb-3 flex items-baseline justify-between text-sm">
-                    <span className="font-medium text-muted">Up next</span>
-                    {upNext && <span className="text-muted">{upNext.length} left today</span>}
+                    <span className="font-medium text-muted">🔥 Streak safe!</span>
+                    <span className="text-muted">Room for another?</span>
                   </div>
                   <div className="space-y-2">
                     {(upNext ?? others.map((g) => g.slug)).slice(0, 4).map((g) => (

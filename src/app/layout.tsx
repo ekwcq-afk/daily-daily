@@ -11,7 +11,7 @@ const body = Nunito({ subsets: ["latin"], variable: "--font-body-face", display:
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: { default: `${siteConfig.name}: free daily games`, template: `%s · ${siteConfig.name}` },
-  description: "Twelve quick daily games, free and about a minute each: skill games like On the Dot, Shade, Sweet Spot and Balance, plus trivia like Who Said It, Ranked, Crowd Guess and Halfway. Every game gets a new puzzle each day.",
+  description: "Daily games for your morning coffee. Or wherever it takes you. Nine quick daily games, free and about a minute each: skill games like On the Dot, Shade, Sweet Spot and Balance, plus trivia like Who Said It and Halfway. Every game gets a new puzzle each day.",
   alternates: { canonical: "/" },
   applicationName: siteConfig.name,
   openGraph: { title: siteConfig.name, description: siteConfig.tagline, url: siteConfig.url, siteName: siteConfig.name, type: "website" },

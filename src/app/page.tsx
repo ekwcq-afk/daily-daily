@@ -45,12 +45,12 @@ export default function Home() {
         <section className="chunky mt-10 space-y-3 p-5 text-sm leading-relaxed">
           <h2 className="font-display text-2xl font-bold">About {siteConfig.name}</h2>
           <p>
-            {siteConfig.name} is a set of twelve free daily games. Each one takes about a minute, a new puzzle drops every day at midnight Pacific time,
+            {siteConfig.name} is a set of nine free daily games. Each one takes about a minute, a new puzzle drops every day at midnight Pacific time,
             and everyone gets the same puzzle, so you can compare results with friends over coffee.
           </p>
           <p>
-            Skill games include On the Dot, Shade, Sweet Spot, Balance, Blind Catch, Size Up and Dead Center. Trivia games include Who Said It, Ranked,
-            How Old?, Crowd Guess and Halfway. Finish every game in a day to keep the daily streak going.
+            Skill games include On the Dot, Shade, Sweet Spot, Balance, Blind Catch, Size Up and Dead Center. Trivia games include Who Said It and Halfway.
+            Finish any one daily game to keep your streak, win or lose. Everything after that is a bonus.
           </p>
           <ul className="grid gap-2 sm:grid-cols-2">
             {games.map((g) => (

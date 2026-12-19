@@ -8,7 +8,6 @@ import { ShareButton } from "@/components/ShareButton";
 import { getServerSupabase, getUser, isAdmin } from "@/lib/supabase/server";
 import { getProfileStats, type PublicProfile } from "@/lib/leaderboard";
 import { accountsEnabled } from "@/lib/supabase/env";
-import { allSlugs } from "@/games/registry";
 import { ProfileForm } from "./ProfileForm";
 
 export const metadata: Metadata = { title: "Your profile", robots: { index: false } };
@@ -21,7 +20,7 @@ export default async function ProfilePage() {
   const sb = (await getServerSupabase())!;
   const { data: profile } = await sb.from("profiles").select("id, username, display_name, avatar_url").eq("id", user.id).single<PublicProfile>();
   if (!profile) return <Page><p>Profile not found — try signing out and in again.</p></Page>;
-  const stats = await getProfileStats(user.id, allSlugs);
+  const stats = await getProfileStats(user.id);
   const publicUrl = `${siteConfig.url}/u/${profile.username}`;
 
   return (

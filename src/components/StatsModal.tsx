@@ -63,7 +63,7 @@ export function StatsModal({ open, onClose, game, puzzle, result, share }: Props
 
   const s = game ? (all[game.slug] ?? emptyStats()) : null;
   const totals = Object.values(all).reduce((a, x) => ({ played: a.played + x.played, wins: a.wins + x.wins }), { played: 0, wins: 0 });
-  const combo = open ? combinedStreak(allSlugs, today) : { current: 0, max: 0 };
+  const combo = open ? combinedStreak(today) : { current: 0, max: 0 };
   const pct = (w: number, p: number) => (p ? Math.round((w / p) * 100) : 0);
 
   return (
@@ -90,7 +90,7 @@ export function StatsModal({ open, onClose, game, puzzle, result, share }: Props
           <Stat value={combo.max} label="Best" />
         </div>
         <p className="mt-3 text-xs leading-relaxed text-muted">
-          Streaks count days in a row you play, win or lose. Your daily streak counts days you finished all {games.length} games.
+          Finish any one daily game to keep your streak. Win or lose, it counts.
         </p>
         {!game && (
           <ul className="mt-4 divide-y divide-line">
