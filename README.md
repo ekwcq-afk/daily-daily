@@ -86,10 +86,10 @@ src/
 
 ### 3b. Auth URLs
 **Authentication → URL Configuration**
-- **Site URL:** your production URL, e.g. `https://morning-glory.io` (for now `http://localhost:3000` is fine)
+- **Site URL:** your production URL, e.g. `https://www.morning-glory.io` (for now `http://localhost:3000` is fine)
 - **Redirect URLs:** add all of these:
   - `http://localhost:3000/**`
-  - `https://morning-glory.io/**` (your Vercel URL)
+  - `https://www.morning-glory.io/**` (your Vercel URL)
   - `https://*-<your-vercel-team>.vercel.app/**` (so preview deployments can sign in)
 
 ### 3c. Magic-link email
@@ -115,7 +115,7 @@ Safari/Chrome. The link still works too, even on another device.
    - **Audience:** External. Click **Publish app**, or only test users will be able to sign in.
    - **Data access / scopes:** `openid`, `.../auth/userinfo.email`, `.../auth/userinfo.profile`. These basic scopes don't need Google verification.
 3. **Clients → Create client → Web application**:
-   - **Authorized JavaScript origins:** `http://localhost:3000`, `https://morning-glory.io`
+   - **Authorized JavaScript origins:** `http://localhost:3000`, `https://www.morning-glory.io`
    - **Authorized redirect URIs:** `https://<your-project-ref>.supabase.co/auth/v1/callback`. Supabase shows this exact URL on the Google provider page.
 4. Copy the **Client ID** and **Client secret** into Supabase → **Authentication → Sign In / Providers → Google**, turn it on and save.
 
@@ -133,8 +133,8 @@ Supabase pauses free projects after about a week with **no activity**. A live si
 
 1. Push this folder to a GitHub repo.
 2. Go to <https://vercel.com/new>, import the repo and keep the defaults (Framework: Next.js).
-3. Under **Environment Variables**, add everything from `.env.example`. Set `NEXT_PUBLIC_SITE_URL` to the URL Vercel gives you, e.g. `https://morning-glory.io`.
-4. Click **Deploy**. If you only learn the final URL after the first deploy, update `NEXT_PUBLIC_SITE_URL` and redeploy (**Deployments → … → Redeploy**). `NEXT_PUBLIC_*` values are baked in at build time.
+3. Set the required environment variables from `.env.example`. `NEXT_PUBLIC_SITE_URL` is for local development only.
+4. Confirm `productionUrl` in `site.config.ts` and click **Deploy**.
 5. Add that URL to the Supabase redirect URLs (§3b) and the Google JavaScript origins (§3d).
 
 > 💸 **Vercel's Hobby (free) plan is for non-commercial use only.** Showing ads counts as commercial use, so move to Vercel Pro when you switch AdSense on. Supabase's free tier has no such restriction.
@@ -158,9 +158,9 @@ When you're approved:
 1. **Buy the domain** (Cloudflare, Namecheap, Porkbun, …).
 2. **Vercel → Project → Settings → Domains → Add** `morning-glory.io` and `www.morning-glory.io`. Vercel shows the DNS records to create: usually an `A` record for the apex and a `CNAME` for `www`. Add them at your registrar. HTTPS is set up automatically within minutes.
 3. Update everything that stores your URL:
-   - Vercel env: `NEXT_PUBLIC_SITE_URL=https://morning-glory.io`, then **Redeploy**
-   - Supabase → Auth → URL Configuration: **Site URL** = new domain, and add `https://morning-glory.io/**` to Redirect URLs
-   - Google Cloud → Branding: add `morning-glory.io` to **Authorized domains**; Clients → add `https://morning-glory.io` to **JavaScript origins**
+   - Set `productionUrl` in `site.config.ts`, check the old hosts in `next.config.ts`, then redeploy.
+   - Supabase → Auth → URL Configuration: **Site URL** = new domain, and add `https://www.morning-glory.io/**` to Redirect URLs
+   - Google Cloud → Branding: add `morning-glory.io` to **Authorized domains**; Clients → add `https://www.morning-glory.io` to **JavaScript origins**
    - AdSense: add the site and update `ads.txt`
 4. **Email:** verify the domain in Resend (it gives you DNS records). Then put the SMTP details into Supabase (§3c) and send from something like `play@morning-glory.io`.
 5. *(Optional, paid)* Supabase's **custom auth domain** add-on makes the Google consent screen show your domain instead of `xyz.supabase.co`.
