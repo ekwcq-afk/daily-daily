@@ -5,11 +5,11 @@ export function formatShare(lines: string[], url: string): string {
 
 export type ShareOutcome = "shared" | "copied" | "failed";
 
-export async function shareText(text: string): Promise<ShareOutcome> {
+export async function shareText(text: string, linkOnly = false): Promise<ShareOutcome> {
   const isTouch = typeof window !== "undefined" && window.matchMedia?.("(pointer: coarse)").matches;
   if (isTouch && typeof navigator.share === "function") {
     try {
-      await navigator.share({ text });
+      await navigator.share(linkOnly ? { url: text } : { text });
       return "shared";
     } catch (e) {
       if ((e as Error)?.name === "AbortError") return "shared"; // user closed the sheet

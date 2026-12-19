@@ -112,16 +112,16 @@ export function todayShareText(puzzle: number): string | null {
     lines.push(`${g.name} #${puzzle} ${result.summary}`);
   }
   if (!played) return null;
-  return formatShare([`${siteConfig.name} #${puzzle} · ${played}/${games.length} · ${points} pts`, ...lines], siteConfig.url);
+  return formatShare([`${siteConfig.name} #${puzzle} · ${played} played · ${points} pts`, ...lines], siteConfig.url);
 }
 
 /**
- * Combined streak = consecutive days on which EVERY game was finished.
+ * Combined streak = consecutive days on which at least one game was finished.
  * If today isn't complete yet, the streak is still alive from yesterday.
  */
-export function combinedStreak(allSlugs: string[], todayPuzzle: number) {
+export function combinedStreak(todayPuzzle: number) {
   const history = getHistory();
-  const complete = (p: number) => allSlugs.every((s) => history[p]?.includes(s));
+  const complete = (p: number) => (history[p]?.length ?? 0) > 0;
   let current = 0;
   let p = complete(todayPuzzle) ? todayPuzzle : todayPuzzle - 1;
   while (p >= 1 && complete(p)) (current++, p--);

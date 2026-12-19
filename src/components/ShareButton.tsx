@@ -8,10 +8,10 @@ const ShareIcon = () => (
   </svg>
 );
 
-export function ShareButton({ text, label = "Share result", className = "" }: { text: string; label?: string; className?: string }) {
+export function ShareButton({ text, linkOnly = false, label = "Share result", className = "" }: { text: string; linkOnly?: boolean; label?: string; className?: string }) {
   const [note, setNote] = useState<string | null>(null);
   async function go() {
-    const r = await shareText(text);
+    const r = await shareText(text, linkOnly);
     setNote(r === "copied" ? "Copied" : r === "failed" ? "Couldn't copy" : null);
     if (r !== "shared") setTimeout(() => setNote(null), 2000);
   }

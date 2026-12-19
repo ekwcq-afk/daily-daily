@@ -2,7 +2,7 @@
  * Client-safe game list (no answers). To add a game, see README → "Adding a game".
  * Order here = order on the home page (within its Skill / Trivia section).
  *
- * Not in the lineup right now (code and data kept): pricele/, unicorn/, how-many/.
+ * Not in the lineup right now (code and data kept): pricele/, unicorn/, how-many/, ranked/, how-old/, crowd-guess/.
  * To bring one back, add it here and in server-registry.ts.
  */
 import type { GameDefinition } from "./types";
@@ -14,9 +14,6 @@ import { blindCatch } from "./blind-catch/meta";
 import { deadCenter } from "./dead-center/meta";
 import { sweetSpot } from "./sweet-spot/meta";
 import { whoSaidIt } from "./who-said-it/meta";
-import { ranked } from "./ranked/meta";
-import { howOld } from "./how-old/meta";
-import { crowdGuess } from "./crowd-guess/meta";
 import { halfway } from "./halfway/meta";
 
 export const games: GameDefinition[] = [
@@ -28,9 +25,6 @@ export const games: GameDefinition[] = [
   { ...sizeUp, load: () => import("./size-up/Game") },
   { ...deadCenter, load: () => import("./dead-center/Game") },
   { ...whoSaidIt, load: () => import("./who-said-it/Game") },
-  { ...ranked, load: () => import("./ranked/Game") },
-  { ...howOld, load: () => import("./how-old/Game") },
-  { ...crowdGuess, load: () => import("./crowd-guess/Game") },
   { ...halfway, load: () => import("./halfway/Game") },
 ];
 
