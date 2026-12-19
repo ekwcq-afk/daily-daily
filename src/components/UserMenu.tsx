@@ -9,7 +9,7 @@ import { UserIcon } from "./icons";
 export function Avatar({ url, name, size = 32 }: { url?: string | null; name?: string | null; size?: number }) {
   const letter = (name ?? "?").slice(0, 1).toUpperCase();
   return url ? (
-    <img src={url} alt="" width={size} height={size} referrerPolicy="no-referrer" className="rounded-full border border-line object-cover" style={{ width: size, height: size }} />
+    <img src={url} alt={name ? `${name} avatar` : "Player avatar"} width={size} height={size} referrerPolicy="no-referrer" className="rounded-full border border-line object-cover" style={{ width: size, height: size }} />
   ) : (
     <span className="grid place-items-center rounded-full border border-line bg-close font-display font-bold text-onbright" style={{ width: size, height: size, fontSize: size * 0.45 }}>
       {letter}
